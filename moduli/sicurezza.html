@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sicurezza Informatica - Corso Tecnico Informatico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="module-header" style="background: linear-gradient(135deg, #212529 0%, #000000 100%);">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb text-white">
+                    <li class="breadcrumb-item"><a href="../index.html" class="text-white">Home</a></li>
+                    <li class="breadcrumb-item active text-white" aria-current="page">Sicurezza Informatica</li>
+                </ol>
+            </nav>
+            <h1><i class="bi bi-shield-lock"></i> Sicurezza Informatica</h1>
+            <p class="lead">Crittografia, antivirus, sicurezza informatica e Kali Linux per penetration testing</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="module-content">
+            <h2 class="section-title"><i class="bi bi-key-fill"></i> 1. Crittografia</h2>
+            
+            <h3><i class="bi bi-clock-history text-warning"></i> 1.1 Storia della Crittografia</h3>
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <p>La crittografia ha una storia millenaria, dai cifrari antichi fino alle moderne tecniche matematiche avanzate utilizzate oggi.</p>
+                    
+                    <div class="highlight-box">
+                        <h5><i class="bi bi-calendar-event text-info"></i> Momenti Storici Importanti:</h5>
+                        <ul>
+                            <li><i class="bi bi-hourglass-split text-secondary"></i> <strong>Antichità:</strong> Cifrario di Cesare, scitala spartana</li>
+                            <li><i class="bi bi-shield-check text-danger"></i> <strong>Seconda Guerra Mondiale:</strong> Macchina Enigma, decifrazione da Alan Turing</li>
+                            <li><i class="bi bi-cpu text-primary"></i> <strong>1970s:</strong> Standard DES (Data Encryption Standard)</li>
+                            <li><i class="bi bi-lock-fill text-success"></i> <strong>2000s:</strong> AES (Advanced Encryption Standard)</li>
+                            <li><i class="bi bi-stars text-warning"></i> <strong>2026:</strong> Crittografia post-quantistica</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-warning">
+                        <div class="card-body text-center">
+                            <i class="bi bi-key-fill text-warning" style="font-size: 5rem;"></i>
+                            <p class="mt-3 mb-0"><strong>Crittografia</strong></p>
+                            <small class="text-muted">Protezione Dati</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video Crittografia -->
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0"><i class="bi bi-play-circle"></i> Video: Cos'è la Crittografia</h5>
+                </div>
+                <div class="card-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/jhXCTbFnK8o" title="What is Encryption" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-2 text-muted"><small>Spiegazione semplice e completa della crittografia</small></p>
+                </div>
+            </div>
+
+            <h3><i class="bi bi-diagram-2 text-primary"></i> 1.2 Tipi di Crittografia</h3>
+            
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <div class="card border-primary h-100">
+                        <div class="card-header bg-primary text-white">
+                            <h4 class="mb-0"><i class="bi bi-arrow-left-right"></i> Crittografia Simmetrica</h4>
+                        </div>
+                        <div class="card-body">
+                            <p>Stessa chiave per cifrare e decifrare:</p>
+                            <ul class="features-list">
+                                <li><i class="bi bi-shield-check text-success"></i> <strong>AES-256:</strong> Standard attuale, molto sicuro</li>
+                                <li><i class="bi bi-x-circle text-danger"></i> <strong>DES:</strong> Obsoleto, non utilizzare</li>
+                                <li><i class="bi bi-exclamation-triangle text-warning"></i> <strong>3DES:</strong> Legacy, in fase di deprecazione</li>
+                                <li><i class="bi bi-lightning-charge text-info"></i> <strong>ChaCha20:</strong> Alternativa moderna, veloce</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-success h-100">
+                        <div class="card-header bg-success text-white">
+                            <h4 class="mb-0"><i class="bi bi-key"></i> Crittografia Asimmetrica</h4>
+                        </div>
+                        <div class="card-body">
+                            <p>Coppia di chiavi (pubblica e privata):</p>
+                            <ul class="features-list">
+                                <li><i class="bi bi-globe text-primary"></i> <strong>RSA:</strong> Diffuso, chiavi lunghe necessarie</li>
+                                <li><i class="bi bi-speedometer2 text-info"></i> <strong>ECC (Elliptic Curve):</strong> Più efficiente, chiavi più corte</li>
+                                <li><i class="bi bi-arrow-repeat text-warning"></i> <strong>Diffie-Hellman:</strong> Scambio chiavi</li>
+                                <li><i class="bi bi-pen text-success"></i> <strong>EdDSA:</strong> Firma digitale moderna</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Diagramma Crittografia -->
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="bi bi-diagram-3"></i> Confronto Crittografia Simmetrica vs Asimmetrica</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row text-center">
+                        <div class="col-md-5 mb-3">
+                            <div class="card border-primary">
+                                <div class="card-body">
+                                    <i class="bi bi-arrow-left-right-fill text-primary" style="font-size: 3rem;"></i>
+                                    <p class="mt-2 mb-1"><strong>Simmetrica</strong></p>
+                                    <small>1 Chiave Condivisa</small>
+                                    <div class="mt-3">
+                                        <small>Chiave: ABC123</small><br>
+                                        <i class="bi bi-arrow-down"></i><br>
+                                        <small>Messaggio Criptato</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-2 d-flex align-items-center justify-content-center">
+                            <i class="bi bi-arrow-left-right text-muted" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="col-md-5 mb-3">
+                            <div class="card border-success">
+                                <div class="card-body">
+                                    <i class="bi bi-key-fill text-success" style="font-size: 3rem;"></i>
+                                    <p class="mt-2 mb-1"><strong>Asimmetrica</strong></p>
+                                    <small>2 Chiavi (Pubblica/Privata)</small>
+                                    <div class="mt-3">
+                                        <small>Chiave Pubblica: XYZ789</small><br>
+                                        <i class="bi bi-arrow-down"></i><br>
+                                        <small>Messaggio Criptato</small><br>
+                                        <i class="bi bi-arrow-down"></i><br>
+                                        <small>Chiave Privata: ABC123</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>1.3 Applicazioni Crittografia (2026)</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Applicazione</th>
+                        <th>Tecnologia</th>
+                        <th>Uso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>HTTPS/TLS</strong></td>
+                        <td>AES, RSA, ECC</td>
+                        <td>Comunicazioni web sicure</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Bitcoin/Crypto</strong></td>
+                        <td>ECDSA, SHA-256</td>
+                        <td>Blockchain, transazioni</td>
+                    </tr>
+                    <tr>
+                        <td><strong>VPN</strong></td>
+                        <td>AES, RSA</td>
+                        <td>Tunnel criptati</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Email (PGP/GPG)</strong></td>
+                        <td>RSA, ECC</td>
+                        <td>Email criptate</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Full Disk Encryption</strong></td>
+                        <td>AES-256</td>
+                        <td>BitLocker, FileVault, LUKS</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>1.4 Crittografia Post-Quantistica (2026)</h3>
+            <p>Con l'avvento dei computer quantistici, nuovi algoritmi resistenti ai quantistici stanno emergendo:</p>
+            <ul class="features-list">
+                <li><strong>NIST Standardization:</strong> Algoritmi selezionati nel 2024</li>
+                <li><strong>Lattice-based:</strong> Kyber, Dilithium</li>
+                <li><strong>Hash-based:</strong> SPHINCS+</li>
+                <li><strong>Transizione graduale:</strong> Implementazione in corso</li>
+            </ul>
+
+            <h2 class="section-title">2. Malware: Tipologie Dettagliate</h2>
+            
+            <h3>2.1 Virus</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0"><i class="bi bi-exclamation-triangle"></i> Virus</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Programma che si replica attaccandosi a file eseguibili o documenti. Richiede intervento umano per diffondersi.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ol>
+                        <li>Si attacca a un file legittimo (.exe, .doc, .pdf)</li>
+                        <li>Quando il file viene aperto, il virus si attiva</li>
+                        <li>Si replica infettando altri file</li>
+                        <li>Esegue il payload dannoso</li>
+                    </ol>
+                    
+                    <h6>Tipi di Virus:</h6>
+                    <ul>
+                        <li><strong>File Infector:</strong> Infetta file eseguibili</li>
+                        <li><strong>Boot Sector:</strong> Infetta settore di avvio</li>
+                        <li><strong>Macro Virus:</strong> Usa macro in documenti Office</li>
+                        <li><strong>Polymorphic:</strong> Cambia codice per evitare rilevamento</li>
+                        <li><strong>Metamorphic:</strong> Riscrive completamente il codice</li>
+                    </ul>
+                    
+                    <h6>Esempi Storici:</h6>
+                    <ul>
+                        <li><strong>Melissa (1999):</strong> Diffuso via email, infettava Word</li>
+                        <li><strong>ILOVEYOU (2000):</strong> Worm/virus, causò danni per miliardi</li>
+                        <li><strong>Code Red (2001):</strong> Sfruttava vulnerabilità IIS</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>2.2 Worm</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0"><i class="bi bi-bug"></i> Worm</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Programma che si replica autonomamente senza bisogno di file host. Si diffonde attraverso reti sfruttando vulnerabilità.</p>
+                    
+                    <h6>Caratteristiche:</h6>
+                    <ul>
+                        <li>✅ Si replica autonomamente</li>
+                        <li>✅ Non richiede intervento umano</li>
+                        <li>✅ Si diffonde rapidamente</li>
+                        <li>✅ Può portare payload dannosi (ransomware, backdoor)</li>
+                    </ul>
+                    
+                    <h6>Metodi di Diffusione:</h6>
+                    <ul>
+                        <li>Email (allegati, link)</li>
+                        <li>Vulnerabilità di rete</li>
+                        <li>USB infetti</li>
+                        <li>Condivisioni di rete</li>
+                        <li>Messaggistica istantanea</li>
+                    </ul>
+                    
+                    <h6>Esempi Moderni:</h6>
+                    <ul>
+                        <li><strong>WannaCry (2017):</strong> Ransomware-worm, sfruttava EternalBlue</li>
+                        <li><strong>Conficker (2008):</strong> Infettò milioni di PC Windows</li>
+                        <li><strong>Stuxnet (2010):</strong> Worm avanzato per sabotaggio industriale</li>
+                        <li><strong>Mirai (2016):</strong> Botnet che infetta dispositivi IoT</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>2.3 Trojan (Cavallo di Troia)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="bi bi-shield-exclamation"></i> Trojan</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Software dannoso che si maschera da programma legittimo per ingannare gli utenti.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ol>
+                        <li>Si presenta come software utile (crack, keygen, "aggiornamento")</li>
+                        <li>L'utente lo installa volontariamente</li>
+                        <li>Esegue funzioni legittime apparenti</li>
+                        <li>In background esegue azioni dannose</li>
+                    </ol>
+                    
+                    <h6>Tipi di Trojan:</h6>
+                    <ul>
+                        <li><strong>Backdoor Trojan:</strong> Apre porte per accesso remoto</li>
+                        <li><strong>Banking Trojan:</strong> Ruba credenziali bancarie</li>
+                        <li><strong>Downloader Trojan:</strong> Scarica altri malware</li>
+                        <li><strong>DDoS Trojan:</strong> Trasforma PC in bot per attacchi</li>
+                        <li><strong>Fake AV Trojan:</strong> Simula antivirus falso</li>
+                        <li><strong>Ransom Trojan:</strong> Blocca sistema e chiede riscatto</li>
+                    </ul>
+                    
+                    <h6>Esempi:</h6>
+                    <ul>
+                        <li><strong>Zeus/Zbot:</strong> Banking trojan, rubava credenziali</li>
+                        <li><strong>Emotet:</strong> Downloader trojan, distributore di malware</li>
+                        <li><strong>TrickBot:</strong> Banking trojan avanzato</li>
+                        <li><strong>Remote Access Trojan (RAT):</strong> Controllo remoto completo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>2.4 Ransomware</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0"><i class="bi bi-lock-fill"></i> Ransomware</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Malware che cripta i file della vittima e richiede un pagamento (riscatto) per decriptarli.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ol>
+                        <li>Infezione (email, exploit, download)</li>
+                        <li>Criptazione file importanti (documenti, foto, database)</li>
+                        <li>Mostra messaggio con istruzioni pagamento</li>
+                        <li>Richiede pagamento in criptovaluta (Bitcoin, Monero)</li>
+                        <li>Promette chiave di decriptazione dopo pagamento</li>
+                    </ol>
+                    
+                    <h6>Tipi di Ransomware:</h6>
+                    <ul>
+                        <li><strong>Crypto-Ransomware:</strong> Cripta file (più comune)</li>
+                        <li><strong>Locker Ransomware:</strong> Blocca accesso al sistema</li>
+                        <li><strong>Scareware:</strong> Falso allarme, non cripta realmente</li>
+                        <li><strong>Doxware/Leakware:</strong> Minaccia di pubblicare dati</li>
+                    </ul>
+                    
+                    <h6>Famiglie Principali (2026):</h6>
+                    <ul>
+                        <li><strong>LockBit:</strong> Ransomware-as-a-Service, molto diffuso</li>
+                        <li><strong>BlackCat/ALPHV:</strong> Scritto in Rust, doppia estorsione</li>
+                        <li><strong>Black Basta:</strong> Doppia estorsione</li>
+                        <li><strong>Cl0p:</strong> Sfrutta vulnerabilità software</li>
+                        <li><strong>WannaCry:</strong> Storico, sfruttava EternalBlue</li>
+                    </ul>
+                    
+                    <h6>Doppia Estorsione:</h6>
+                    <p>Tecnica moderna dove gli attaccanti:</p>
+                    <ol>
+                        <li>Criptano i file</li>
+                        <li>Rubano i dati prima di criptare</li>
+                        <li>Minacciano di pubblicare i dati se non viene pagato</li>
+                    </ol>
+                </div>
+            </div>
+
+            <h3>2.5 Spyware</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-secondary text-white">
+                    <h5 class="mb-0"><i class="bi bi-eye"></i> Spyware</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Software che raccoglie informazioni su un utente senza il suo consenso.</p>
+                    
+                    <h6>Cosa Raccoglie:</h6>
+                    <ul>
+                        <li>Credenziali di accesso</li>
+                        <li>Informazioni bancarie</li>
+                        <li>Storia navigazione web</li>
+                        <li>Email e messaggi</li>
+                        <li>Screenshot dello schermo</li>
+                        <li>Keystrokes (tastiera)</li>
+                        <li>File personali</li>
+                    </ul>
+                    
+                    <h6>Tipi di Spyware:</h6>
+                    <ul>
+                        <li><strong>Keylogger:</strong> Registra tutto ciò che digiti</li>
+                        <li><strong>Password Stealer:</strong> Ruba password salvate</li>
+                        <li><strong>Banking Trojan:</strong> Intercetta transazioni bancarie</li>
+                        <li><strong>Info Stealer:</strong> Ruba informazioni personali</li>
+                        <li><strong>Tracking Cookie:</strong> Traccia attività online</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>2.6 Adware</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0"><i class="bi bi-megaphone"></i> Adware</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Software che mostra pubblicità indesiderate, spesso incluso in software "gratuito".</p>
+                    
+                    <h6>Caratteristiche:</h6>
+                    <ul>
+                        <li>Mostra popup pubblicitari</li>
+                        <li>Modifica homepage browser</li>
+                        <li>Installa toolbar indesiderate</li>
+                        <li>Ridirige ricerche web</li>
+                        <li>Rallenta sistema</li>
+                    </ul>
+                    
+                    <h6>Differenza da Spyware:</h6>
+                    <p>L'adware è principalmente fastidioso, mentre lo spyware è più pericoloso (ruba dati).</p>
+                </div>
+            </div>
+
+            <h3>2.7 Rootkit</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0"><i class="bi bi-shield-slash"></i> Rootkit</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Software che ottiene accesso privilegiato (root/admin) e nasconde la sua presenza nel sistema.</p>
+                    
+                    <h6>Caratteristiche:</h6>
+                    <ul>
+                        <li>Ottiene privilegi amministratore</li>
+                        <li>Nasconde processi, file, chiavi registro</li>
+                        <li>Difficile da rilevare</li>
+                        <li>Può installare backdoor</li>
+                        <li>Può disabilitare antivirus</li>
+                    </ul>
+                    
+                    <h6>Tipi di Rootkit:</h6>
+                    <ul>
+                        <li><strong>Kernel Rootkit:</strong> A livello kernel OS (più pericoloso)</li>
+                        <li><strong>User-Mode Rootkit:</strong> A livello applicazione</li>
+                        <li><strong>Bootkit:</strong> Infetta bootloader</li>
+                        <li><strong>Firmware Rootkit:</strong> Nel firmware hardware</li>
+                    </ul>
+                    
+                    <h6>Esempi:</h6>
+                    <ul>
+                        <li><strong>TDSS/TDL4:</strong> Rootkit kernel molto avanzato</li>
+                        <li><strong>ZeroAccess:</strong> Botnet rootkit</li>
+                        <li><strong>Stuxnet:</strong> Rootkit industriale</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>2.8 Altri Tipi di Malware</h3>
+            
+            <h4>Fileless Malware</h4>
+            <div class="highlight-box">
+                <p><strong>Definizione:</strong> Malware che non crea file sul disco, usa solo memoria RAM e strumenti legittimi del sistema.</p>
+                <p><strong>Vantaggi per attaccanti:</strong> Difficile da rilevare, non lascia tracce su disco.</p>
+                <p><strong>Esempi:</strong> PowerShell-based malware, WMI-based attacks</p>
+            </div>
+
+            <h4>Bot e Botnet</h4>
+            <div class="highlight-box">
+                <p><strong>Definizione:</strong> PC infetto controllato remotamente. Una botnet è una rete di bot.</p>
+                <p><strong>Usi:</strong> DDoS attacks, spam, mining criptovalute, furto dati</p>
+                <p><strong>Esempi:</strong> Mirai (IoT botnet), Zeus botnet</p>
+            </div>
+
+            <h4>Backdoor</h4>
+            <div class="highlight-box">
+                <p><strong>Definizione:</strong> Accesso segreto al sistema che bypassa sicurezza normale.</p>
+                <p><strong>Scopo:</strong> Accesso futuro per attaccanti</p>
+            </div>
+
+            <h4>Logic Bomb</h4>
+            <div class="highlight-box">
+                <p><strong>Definizione:</strong> Codice che si attiva quando si verificano condizioni specifiche (data, evento).</p>
+                <p><strong>Esempio:</strong> Si attiva il 1° gennaio o quando un dipendente viene licenziato</p>
+            </div>
+
+            <h2 class="section-title">3. Antivirus e Protezione</h2>
+
+            <h3>3.1 Antivirus e EDR (2026)</h3>
+            
+            <h4>Antivirus Tradizionali</h4>
+            <ul class="features-list">
+                <li><strong>Windows Defender:</strong> Integrato Windows, efficace</li>
+                <li><strong>Kaspersky:</strong> Alta protezione</li>
+                <li><strong>Bitdefender:</strong> Buone prestazioni</li>
+                <li><strong>Norton:</strong> Protezione completa</li>
+                <li><strong>Avast/AVG:</strong> Versioni gratuite disponibili</li>
+            </ul>
+
+            <h4>EDR (Endpoint Detection and Response)</h4>
+            <p>Soluzioni avanzate per aziende (2026):</p>
+            <ul class="features-list">
+                <li><strong>CrowdStrike Falcon:</strong> Cloud-based EDR</li>
+                <li><strong>Microsoft Defender for Endpoint:</strong> Integrazione Azure</li>
+                <li><strong>SentinelOne:</strong> AI-powered protection</li>
+                <li><strong>Sophos Intercept X:</strong> Protezione avanzata</li>
+                <li>Monitoraggio comportamentale</li>
+                <li>Rilevamento avanzato minacce</li>
+            </ul>
+
+            <h3>3.2 Come Funzionano gli Antivirus</h3>
+            
+            <h4>Metodi di Rilevamento</h4>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Signature-Based Detection</h5>
+                    <ul>
+                        <li>Confronta file con database firme malware</li>
+                        <li>Veloce e accurato per malware noti</li>
+                        <li>Non rileva malware nuovi (zero-day)</li>
+                        <li>Richiede aggiornamenti costanti</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Heuristic Analysis</h5>
+                    <ul>
+                        <li>Analizza comportamento sospetto</li>
+                        <li>Rileva malware sconosciuti</li>
+                        <li>Può generare falsi positivi</li>
+                        <li>Più lento della signature</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row mt-3">
+                <div class="col-md-6">
+                    <h5>Behavioral Analysis</h5>
+                    <ul>
+                        <li>Monitora comportamento in tempo reale</li>
+                        <li>Sandbox per test isolati</li>
+                        <li>Rileva azioni sospette</li>
+                        <li>Usato da EDR avanzati</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Cloud-Based Detection</h5>
+                    <ul>
+                        <li>Analisi nel cloud</li>
+                        <li>Database condiviso</li>
+                        <li>Rilevamento più rapido</li>
+                        <li>Meno carico sul PC</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>3.3 Best Practices Sicurezza</h3>
+            <div class="highlight-box">
+                <h5>Regole Fondamentali:</h5>
+                <ul>
+                    <li>Mantieni OS e software aggiornati</li>
+                    <li>Usa antivirus aggiornato</li>
+                    <li>Non aprire email sospette</li>
+                    <li>Evita download da fonti non attendibili</li>
+                    <li>Usa password forti e uniche</li>
+                    <li>Abilita firewall</li>
+                    <li>Backup regolari</li>
+                    <li>Usa autenticazione a due fattori (2FA)</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">4. Tipologie di Attacchi Hacker</h2>
+            
+            <h3>4.1 Attacchi di Social Engineering</h3>
+            
+            <h4>Phishing</h4>
+            <div class="card mb-4">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0"><i class="bi bi-envelope-exclamation"></i> Phishing</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Attacco che usa email/SMS fraudolenti per rubare credenziali o informazioni sensibili.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ol>
+                        <li>Attaccante invia email che sembra legittima (banca, servizio)</li>
+                        <li>Email contiene link a sito falso</li>
+                        <li>Vittima inserisce credenziali sul sito falso</li>
+                        <li>Attaccante ruba credenziali</li>
+                    </ol>
+                    
+                    <h6>Tipi di Phishing:</h6>
+                    <ul>
+                        <li><strong>Email Phishing:</strong> Email generiche a molti destinatari</li>
+                        <li><strong>Spear Phishing:</strong> Target specifico, personalizzato</li>
+                        <li><strong>Whaling:</strong> Target dirigenti/CEO</li>
+                        <li><strong>Smishing:</strong> Phishing via SMS</li>
+                        <li><strong>Vishing:</strong> Phishing via telefono</li>
+                        <li><strong>Pharming:</strong> Reindirizza traffico a sito falso</li>
+                    </ul>
+                    
+                    <h6>Indicatori di Phishing:</h6>
+                    <ul>
+                        <li>Email urgente che richiede azione immediata</li>
+                        <li>Errori grammaticali/ortografici</li>
+                        <li>Indirizzo email sospetto</li>
+                        <li>Link che non corrisponde al testo</li>
+                        <li>Richiesta di credenziali via email</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h4>Altri Attacchi Social Engineering</h4>
+            <ul class="features-list">
+                <li><strong>Pretexting:</strong> Crea scenario falso per ottenere informazioni</li>
+                <li><strong>Baiting:</strong> Offre qualcosa di attraente (USB infetto)</li>
+                <li><strong>Quid Pro Quo:</strong> Offre servizio in cambio di informazioni</li>
+                <li><strong>Tailgating:</strong> Segue persona autorizzata in area sicura</li>
+            </ul>
+
+            <h3>4.2 Attacchi DDoS (Distributed Denial of Service)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0"><i class="bi bi-exclamation-triangle-fill"></i> DDoS</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Attacco che sovraccarica un server/servizio con traffico per renderlo inaccessibile.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ol>
+                        <li>Attaccante controlla botnet (migliaia di dispositivi infetti)</li>
+                        <li>Botnet invia richieste massive al target</li>
+                        <li>Server viene sovraccaricato</li>
+                        <li>Servizio diventa inaccessibile per utenti legittimi</li>
+                    </ol>
+                    
+                    <h6>Tipi di Attacchi DDoS:</h6>
+                    <ul>
+                        <li><strong>Volume-Based:</strong> Sovraccarica banda (UDP flood, ICMP flood)</li>
+                        <li><strong>Protocol-Based:</strong> Sfrutta vulnerabilità protocolli (SYN flood)</li>
+                        <li><strong>Application-Based:</strong> Attacca livello applicazione (HTTP flood)</li>
+                    </ul>
+                    
+                    <h6>Esempi Storici:</h6>
+                    <ul>
+                        <li><strong>Mirai Botnet (2016):</strong> Attaccò Dyn DNS, down di molti siti</li>
+                        <li><strong>GitHub (2018):</strong> 1.35 Tbps di traffico</li>
+                        <li><strong>Amazon AWS (2020):</strong> 2.3 Tbps di traffico</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>4.3 SQL Injection</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="bi bi-database-exclamation"></i> SQL Injection</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Attacco che inserisce codice SQL malizioso in input di applicazioni web per accedere a database.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ol>
+                        <li>Applicazione web usa input utente in query SQL</li>
+                        <li>Attaccante inserisce codice SQL malizioso</li>
+                        <li>Database esegue codice</li>
+                        <li>Attaccante ottiene accesso non autorizzato</li>
+                    </ol>
+                    
+                    <h6>Esempio Semplice:</h6>
+                    <div class="code-block">
+                        <strong>Query normale:</strong><br>
+                        SELECT * FROM users WHERE username = 'mario' AND password = '1234'<br><br>
+                        
+                        <strong>Input attaccante:</strong><br>
+                        Username: admin' --<br>
+                        Password: (qualsiasi)<br><br>
+                        
+                        <strong>Query risultante:</strong><br>
+                        SELECT * FROM users WHERE username = 'admin' --' AND password = ''<br><br>
+                        
+                        -- commenta il resto, attaccante accede come admin!
+                    </div>
+                    
+                    <h6>Danni Possibili:</h6>
+                    <ul>
+                        <li>Accesso non autorizzato</li>
+                        <li>Furto dati (credenziali, carte di credito)</li>
+                        <li>Modifica/cancellazione dati</li>
+                        <li>Bypass autenticazione</li>
+                    </ul>
+                    
+                    <h6>Prevenzione:</h6>
+                    <ul>
+                        <li>Prepared statements</li>
+                        <li>Input validation</li>
+                        <li>Least privilege per database</li>
+                        <li>WAF (Web Application Firewall)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>4.4 Cross-Site Scripting (XSS)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0"><i class="bi bi-code-slash"></i> XSS</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Attacco che inietta script dannosi in pagine web visualizzate da altri utenti.</p>
+                    
+                    <h6>Tipi di XSS:</h6>
+                    <ul>
+                        <li><strong>Stored XSS:</strong> Script salvato nel database, eseguito quando altri visitano</li>
+                        <li><strong>Reflected XSS:</strong> Script riflesso immediatamente nella risposta</li>
+                        <li><strong>DOM-based XSS:</strong> Modifica DOM del browser</li>
+                    </ul>
+                    
+                    <h6>Danni Possibili:</h6>
+                    <ul>
+                        <li>Furto cookie/sessioni</li>
+                        <li>Keylogging</li>
+                        <li>Phishing</li>
+                        <li>Defacement sito</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>4.5 Man-in-the-Middle (MITM)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0"><i class="bi bi-people"></i> Man-in-the-Middle</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Attaccante si interpone tra due parti che comunicano per intercettare/modificare traffico.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ol>
+                        <li>Attaccante si posiziona tra vittima e server</li>
+                        <li>Intercetta comunicazioni</li>
+                        <li>Può leggere/modificare dati</li>
+                        <li>Vittima non si accorge</li>
+                    </ol>
+                    
+                    <h6>Metodi:</h6>
+                    <ul>
+                        <li><strong>ARP Spoofing:</strong> Impersona gateway</li>
+                        <li><strong>Wi-Fi Evil Twin:</strong> Access point falso</li>
+                        <li><strong>SSL Stripping:</strong> Degrada HTTPS a HTTP</li>
+                        <li><strong>DNS Spoofing:</strong> Reindirizza a siti falsi</li>
+                    </ul>
+                    
+                    <h6>Prevenzione:</h6>
+                    <ul>
+                        <li>HTTPS sempre</li>
+                        <li>VPN</li>
+                        <li>Verifica certificati</li>
+                        <li>Evita reti Wi-Fi pubbliche non sicure</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>4.6 Altri Attacchi Comuni</h3>
+            
+            <h4>Brute Force Attack</h4>
+            <div class="highlight-box">
+                <p><strong>Definizione:</strong> Prova tutte le combinazioni possibili di password fino a trovare quella corretta.</p>
+                <p><strong>Prevenzione:</strong> Password complesse, rate limiting, CAPTCHA, account lockout</p>
+            </div>
+
+            <h4>Zero-Day Exploit</h4>
+            <div class="highlight-box">
+                <p><strong>Definizione:</strong> Sfrutta vulnerabilità sconosciuta al vendor, nessuna patch disponibile.</p>
+                <p><strong>Pericolosità:</strong> Molto alta, nessuna difesa immediata</p>
+            </div>
+
+            <h4>Credential Stuffing</h4>
+            <div class="highlight-box">
+                <p><strong>Definizione:</strong> Usa credenziali rubate da una violazione per accedere ad altri account.</p>
+                <p><strong>Prevenzione:</strong> Password uniche per ogni servizio, 2FA</p>
+            </div>
+
+            <h4>Session Hijacking</h4>
+            <div class="highlight-box">
+                <p><strong>Definizione:</strong> Ruba cookie di sessione per impersonare utente autenticato.</p>
+                <p><strong>Prevenzione:</strong> HTTPS, cookie sicuri, timeout sessioni</p>
+            </div>
+
+            <h4>DNS Spoofing</h4>
+            <div class="highlight-box">
+                <p><strong>Definizione:</strong> Modifica risposte DNS per reindirizzare a siti falsi.</p>
+                <p><strong>Prevenzione:</strong> DNSSEC, DNS over HTTPS</p>
+            </div>
+
+            <h2 class="section-title">5. Firewall: Tipologie Approfondite</h2>
+            
+            <h3>5.1 Panoramica Firewall</h3>
+            <p>I firewall sono dispositivi o software che filtrano il traffico di rete basandosi su regole di sicurezza. Hanno evoluto attraverso diverse generazioni.</p>
+
+            <h3>5.2 Packet Filtering Firewall (Prima Generazione)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">Packet Filtering</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Il tipo più basilare di firewall, esamina ogni pacchetto individualmente.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ul>
+                        <li>Analizza header pacchetti (IP sorgente/destinazione, porta, protocollo)</li>
+                        <li>Applica regole stateless (non ricorda connessioni precedenti)</li>
+                        <li>Permette o nega basandosi su regole</li>
+                    </ul>
+                    
+                    <h6>Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Molto veloce</li>
+                        <li>✅ Basso overhead</li>
+                        <li>✅ Economico</li>
+                        <li>✅ Trasparente agli utenti</li>
+                    </ul>
+                    
+                    <h6>Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Non ispeziona contenuto pacchetti</li>
+                        <li>⚠️ Vulnerabile a IP spoofing</li>
+                        <li>⚠️ Non tiene traccia dello stato connessioni</li>
+                        <li>⚠️ Difficile configurare regole complesse</li>
+                    </ul>
+                    
+                    <h6>Uso:</h6>
+                    <p>Router base, prima linea di difesa, reti semplici</p>
+                </div>
+            </div>
+
+            <h3>5.3 Circuit-Level Gateway (Seconda Generazione)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0">Circuit-Level Gateway</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Opera a livello sessione, verifica validità connessioni TCP.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ul>
+                        <li>Monitora handshake TCP (SYN, SYN-ACK, ACK)</li>
+                        <li>Verifica che la sessione sia legittima</li>
+                        <li>Permette traffico solo se sessione valida</li>
+                        <li>Non ispeziona contenuto dati</li>
+                    </ul>
+                    
+                    <h6>Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Nasconde informazioni di rete</li>
+                        <li>✅ Più sicuro di packet filtering</li>
+                        <li>✅ Efficace per connessioni outbound</li>
+                    </ul>
+                    
+                    <h6>Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Non ispeziona contenuto</li>
+                        <li>⚠️ Può permettere traffico dannoso</li>
+                        <li>⚠️ Meno comune oggi</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>5.4 Stateful Inspection Firewall (Terza Generazione)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">Stateful Inspection</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall che tiene traccia dello stato delle connessioni di rete.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ul>
+                        <li>Mantiene tabella stato connessioni attive</li>
+                        <li>Ricorda connessioni stabilite</li>
+                        <li>Permette risposte a connessioni outbound senza regole esplicite</li>
+                        <li>Blocca traffico non correlato a connessioni esistenti</li>
+                    </ul>
+                    
+                    <h6>Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Più sicuro di packet filtering</li>
+                        <li>✅ Migliore performance di proxy</li>
+                        <li>✅ Gestisce connessioni dinamiche (FTP, VoIP)</li>
+                        <li>✅ Meno regole necessarie</li>
+                    </ul>
+                    
+                    <h6>Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Più lento di packet filtering</li>
+                        <li>⚠️ Consuma più risorse (memoria)</li>
+                        <li>⚠️ Vulnerabile a DoS (troppe connessioni)</li>
+                    </ul>
+                    
+                    <h6>Uso:</h6>
+                    <p>Standard per firewall moderni, reti aziendali</p>
+                    
+                    <h6>Esempio:</h6>
+                    <div class="code-block">
+                        PC interno → Firewall → Internet<br>
+                        Firewall ricorda: "PC ha fatto richiesta a server web"<br>
+                        Risposta server → Firewall la permette automaticamente<br>
+                        Traffico non correlato → Bloccato
+                    </div>
+                </div>
+            </div>
+
+            <h3>5.5 Application Layer Firewall / Proxy Firewall</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0">Application Layer / Proxy</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall che opera a livello applicazione, agisce come intermediario tra client e server.</p>
+                    
+                    <h6>Come Funziona:</h6>
+                    <ul>
+                        <li>Termina connessioni (client si connette a proxy, proxy si connette a server)</li>
+                        <li>Ispeziona contenuto completo (non solo header)</li>
+                        <li>Può filtrare contenuto specifico applicazioni</li>
+                        <li>Può cacheare contenuti</li>
+                    </ul>
+                    
+                    <h6>Tipi:</h6>
+                    <ul>
+                        <li><strong>Forward Proxy:</strong> Per client (outbound)</li>
+                        <li><strong>Reverse Proxy:</strong> Per server (inbound)</li>
+                        <li><strong>Application-Specific:</strong> HTTP proxy, FTP proxy, etc.</li>
+                    </ul>
+                    
+                    <h6>Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Ispezione approfondita contenuto</li>
+                        <li>✅ Nasconde IP interni</li>
+                        <li>✅ Filtraggio granulare applicazioni</li>
+                        <li>✅ Può bloccare contenuti specifici</li>
+                        <li>✅ Logging dettagliato</li>
+                    </ul>
+                    
+                    <h6>Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Più lento (processa ogni pacchetto)</li>
+                        <li>⚠️ Maggiore overhead</li>
+                        <li>⚠️ Può essere bottleneck</li>
+                        <li>⚠️ Non supporta tutte le applicazioni</li>
+                    </ul>
+                    
+                    <h6>Uso:</h6>
+                    <p>Ambienti che richiedono controllo granulare, web filtering, caching</p>
+                </div>
+            </div>
+
+            <h3>5.6 Next-Generation Firewall (NGFW) - Quarta Generazione</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0">Next-Generation Firewall (NGFW)</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall avanzato che combina funzionalità tradizionali con tecnologie moderne (2026 standard).</p>
+                    
+                    <h6>Funzionalità Avanzate:</h6>
+                    <ul>
+                        <li><strong>Deep Packet Inspection (DPI):</strong> Ispezione approfondita contenuto</li>
+                        <li><strong>Intrusion Prevention System (IPS):</strong> Blocca attacchi attivamente</li>
+                        <li><strong>Application Awareness:</strong> Identifica applicazioni specifiche</li>
+                        <li><strong>SSL/TLS Inspection:</strong> Decripta e ispeziona traffico criptato</li>
+                        <li><strong>Threat Intelligence:</strong> Integrazione con feed minacce</li>
+                        <li><strong>Identity Awareness:</strong> Filtraggio basato su utente</li>
+                        <li><strong>URL Filtering:</strong> Blocca categorie siti web</li>
+                        <li><strong>Antivirus Integration:</strong> Scansione malware integrata</li>
+                        <li><strong>Sandboxing:</strong> Test file sospetti in ambiente isolato</li>
+                    </ul>
+                    
+                    <h6>Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Protezione completa e integrata</li>
+                        <li>✅ Gestione centralizzata sicurezza</li>
+                        <li>✅ Visibilità completa traffico</li>
+                        <li>✅ Protezione avanzata minacce</li>
+                        <li>✅ Compliance facilitata</li>
+                    </ul>
+                    
+                    <h6>Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Costoso</li>
+                        <li>⚠️ Complesso da configurare</li>
+                        <li>⚠️ Richiede competenze avanzate</li>
+                        <li>⚠️ Può impattare performance</li>
+                    </ul>
+                    
+                    <h6>Vendor Principali (2026):</h6>
+                    <ul>
+                        <li><strong>Palo Alto Networks:</strong> Leader NGFW</li>
+                        <li><strong>Fortinet FortiGate:</strong> Unified Threat Management</li>
+                        <li><strong>Cisco ASA/Firepower:</strong> Soluzione enterprise</li>
+                        <li><strong>Check Point:</strong> NGFW avanzato</li>
+                        <li><strong>SonicWall:</strong> SMB e enterprise</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>5.7 Cloud Firewall / Firewall-as-a-Service (FaaS)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-secondary text-white">
+                    <h5 class="mb-0">Cloud Firewall</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall ospitato nel cloud, gestito come servizio.</p>
+                    
+                    <h6>Caratteristiche:</h6>
+                    <ul>
+                        <li>Scalabilità automatica</li>
+                        <li>Gestione centralizzata</li>
+                        <li>Protezione distribuita</li>
+                        <li>Pay-per-use</li>
+                        <li>Aggiornamenti automatici</li>
+                    </ul>
+                    
+                    <h6>Uso:</h6>
+                    <p>Protezione cloud resources, filiali remote, SD-WAN</p>
+                    
+                    <h6>Esempi:</h6>
+                    <ul>
+                        <li>AWS Network Firewall</li>
+                        <li>Azure Firewall</li>
+                        <li>Google Cloud Firewall</li>
+                        <li>Zscaler Cloud Firewall</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>5.8 Web Application Firewall (WAF)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">WAF</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall specializzato per proteggere applicazioni web.</p>
+                    
+                    <h6>Protegge da:</h6>
+                    <ul>
+                        <li>SQL Injection</li>
+                        <li>Cross-Site Scripting (XSS)</li>
+                        <li>Cross-Site Request Forgery (CSRF)</li>
+                        <li>DDoS applicazione</li>
+                        <li>Bot maliziosi</li>
+                    </ul>
+                    
+                    <h6>Tipi:</h6>
+                    <ul>
+                        <li><strong>Network-based WAF:</strong> Hardware appliance</li>
+                        <li><strong>Host-based WAF:</strong> Software sul server</li>
+                        <li><strong>Cloud-based WAF:</strong> Servizio cloud</li>
+                    </ul>
+                    
+                    <h6>Esempi:</h6>
+                    <ul>
+                        <li>Cloudflare WAF</li>
+                        <li>AWS WAF</li>
+                        <li>Imperva WAF</li>
+                        <li>ModSecurity (open source)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>5.9 Confronto Tipologie Firewall</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Livello OSI</th>
+                        <th>Sicurezza</th>
+                        <th>Performance</th>
+                        <th>Costo</th>
+                        <th>Uso Tipico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Packet Filtering</strong></td>
+                        <td>3 (Rete)</td>
+                        <td>Bassa</td>
+                        <td>Molto Alta</td>
+                        <td>Basso</td>
+                        <td>Router base, prima linea</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Circuit-Level</strong></td>
+                        <td>5 (Sessione)</td>
+                        <td>Media</td>
+                        <td>Alta</td>
+                        <td>Basso</td>
+                        <td>Legacy, meno comune</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Stateful</strong></td>
+                        <td>3-4 (Rete-Trasporto)</td>
+                        <td>Media-Alta</td>
+                        <td>Alta</td>
+                        <td>Medio</td>
+                        <td>Standard moderno</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Application/Proxy</strong></td>
+                        <td>7 (Applicazione)</td>
+                        <td>Alta</td>
+                        <td>Media</td>
+                        <td>Medio-Alto</td>
+                        <td>Controllo granulare</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NGFW</strong></td>
+                        <td>Multi-livello</td>
+                        <td>Molto Alta</td>
+                        <td>Media-Alta</td>
+                        <td>Alto</td>
+                        <td>Enterprise, protezione avanzata</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cloud Firewall</strong></td>
+                        <td>Multi-livello</td>
+                        <td>Alta</td>
+                        <td>Alta</td>
+                        <td>Variabile</td>
+                        <td>Cloud, distribuito</td>
+                    </tr>
+                    <tr>
+                        <td><strong>WAF</strong></td>
+                        <td>7 (Applicazione)</td>
+                        <td>Alta (web)</td>
+                        <td>Media-Alta</td>
+                        <td>Medio-Alto</td>
+                        <td>Applicazioni web</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>5.10 Best Practices Firewall</h3>
+            <div class="highlight-box">
+                <h5>Regole Fondamentali:</h5>
+                <ul>
+                    <li><strong>Default Deny:</strong> Blocca tutto di default, permetti solo esplicitamente</li>
+                    <li><strong>Principio Least Privilege:</strong> Accesso minimo necessario</li>
+                    <li><strong>Regole Specifiche Prima:</strong> Regole più specifiche prima di quelle generali</li>
+                    <li><strong>Review Regolare:</strong> Revisiona e rimuovi regole obsolete</li>
+                    <li><strong>Logging:</strong> Abilita logging per audit e troubleshooting</li>
+                    <li><strong>Aggiornamenti:</strong> Mantieni firmware/software aggiornati</li>
+                    <li><strong>Test:</strong> Testa regole prima di applicarle in produzione</li>
+                    <li><strong>Documentazione:</strong> Documenta tutte le regole e il loro scopo</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">6. Kali Linux e Penetration Testing</h2>
+            
+            <h3>6.1 Cos'è Kali Linux</h3>
+            <p>Kali Linux è una distribuzione Linux basata su Debian, progettata specificamente per test di penetrazione e sicurezza informatica.</p>
+
+            <h3>6.2 Caratteristiche Kali Linux</h3>
+            <ul class="features-list">
+                <li><strong>600+ Tools:</strong> Strumenti preinstallati per sicurezza</li>
+                <li><strong>Penetration Testing:</strong> Test vulnerabilità</li>
+                <li><strong>Forensics:</strong> Analisi digitale</li>
+                <li><strong>Wireless Security:</strong> Test reti Wi-Fi</li>
+                <li><strong>Reverse Engineering:</strong> Analisi malware</li>
+            </ul>
+
+            <h3>6.3 Tools Principali Kali Linux</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Categoria</th>
+                        <th>Tool</th>
+                        <th>Funzione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Reconnaissance</strong></td>
+                        <td>Nmap, Recon-ng</td>
+                        <td>Scansione rete, raccolta info</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Vulnerability Scanning</strong></td>
+                        <td>OpenVAS, Nessus</td>
+                        <td>Scansione vulnerabilità</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Exploitation</strong></td>
+                        <td>Metasploit</td>
+                        <td>Framework exploit</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Password Cracking</strong></td>
+                        <td>John the Ripper, Hashcat</td>
+                        <td>Cracking password</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Wireless</strong></td>
+                        <td>Aircrack-ng, Wireshark</td>
+                        <td>Test reti wireless</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Web App</strong></td>
+                        <td>Burp Suite, OWASP ZAP</td>
+                        <td>Test applicazioni web</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>6.4 Ethical Hacking</h3>
+            <div class="alert alert-warning">
+                <strong>Importante:</strong> Kali Linux e gli strumenti di penetration testing devono essere utilizzati solo su sistemi di cui si ha autorizzazione esplicita. L'uso non autorizzato è illegale.
+            </div>
+
+            <h4>Fasi Penetration Testing</h4>
+            <ol>
+                <li><strong>Reconnaissance:</strong> Raccolta informazioni</li>
+                <li><strong>Scanning:</strong> Identificazione porte e servizi</li>
+                <li><strong>Enumeration:</strong> Raccolta dettagli sistema</li>
+                <li><strong>Vulnerability Assessment:</strong> Identificazione vulnerabilità</li>
+                <li><strong>Exploitation:</strong> Sfruttamento vulnerabilità</li>
+                <li><strong>Post-Exploitation:</strong> Mantenimento accesso</li>
+                <li><strong>Reporting:</strong> Documentazione risultati</li>
+            </ol>
+
+            <h2 class="section-title">7. Sicurezza Rete</h2>
+            
+            <h3>7.1 Network Security</h3>
+            <ul class="features-list">
+                <li><strong>Firewall:</strong> Filtraggio traffico (vedi sezione 5)</li>
+                <li><strong>IDS/IPS:</strong> Rilevamento/prevenzione intrusioni</li>
+                <li><strong>VPN:</strong> Tunnel criptati</li>
+                <li><strong>Network Segmentation:</strong> Isolamento reti</li>
+                <li><strong>Access Control:</strong> Controllo accessi</li>
+            </ul>
+
+            <h3>7.2 IDS vs IPS</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>IDS (Intrusion Detection System)</h4>
+                    <ul>
+                        <li><strong>Funzione:</strong> Rileva intrusioni</li>
+                        <li><strong>Azione:</strong> Allerta, non blocca</li>
+                        <li><strong>Posizione:</strong> Fuori dal percorso traffico</li>
+                        <li><strong>Uso:</strong> Monitoring, analisi</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>IPS (Intrusion Prevention System)</h4>
+                    <ul>
+                        <li><strong>Funzione:</strong> Rileva E previene intrusioni</li>
+                        <li><strong>Azione:</strong> Blocca attivamente</li>
+                        <li><strong>Posizione:</strong> Inline (nel percorso traffico)</li>
+                        <li><strong>Uso:</strong> Protezione attiva</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>7.3 Sicurezza Wireless</h3>
+            <div class="highlight-box">
+                <h5>Best Practices Wi-Fi:</h5>
+                <ul>
+                    <li>Usa WPA3 quando possibile</li>
+                    <li>Password forte (minimo 20 caratteri)</li>
+                    <li>Disabilita WPS</li>
+                    <li>Nascondi SSID se necessario</li>
+                    <li>MAC filtering per reti piccole</li>
+                    <li>Aggiorna firmware router</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">8. Sicurezza Cloud (2026)</h2>
+            
+            <h3>8.1 Shared Responsibility Model</h3>
+            <p>Nel cloud, sicurezza è responsabilità condivisa:</p>
+            <ul class="features-list">
+                <li><strong>Cloud Provider:</strong> Infrastruttura, hypervisor</li>
+                <li><strong>Cliente:</strong> Dati, accessi, configurazione</li>
+            </ul>
+
+            <h3>8.2 Best Practices Cloud Security</h3>
+            <ul class="features-list">
+                <li>Multi-factor authentication (MFA)</li>
+                <li>Encryption at rest e in transit</li>
+                <li>Identity and Access Management (IAM)</li>
+                <li>Monitoring e logging</li>
+                <li>Backup e disaster recovery</li>
+                <li>Compliance e audit</li>
+            </ul>
+
+            <h2 class="section-title">9. Incident Response</h2>
+            
+            <h3>9.1 Fasi Incident Response</h3>
+            <ol>
+                <li><strong>Preparation:</strong> Preparazione team e strumenti</li>
+                <li><strong>Identification:</strong> Rilevamento incidente</li>
+                <li><strong>Containment:</strong> Isolamento minaccia</li>
+                <li><strong>Eradication:</strong> Rimozione minaccia</li>
+                <li><strong>Recovery:</strong> Ripristino sistemi</li>
+                <li><strong>Lessons Learned:</strong> Analisi e miglioramento</li>
+            </ol>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-check-circle"></i> Riepilogo Modulo</h5>
+                <p>Hai completato il modulo su Sicurezza Informatica. Hai appreso:</p>
+                <ul>
+                    <li><strong>Crittografia:</strong> Simmetrica, asimmetrica, applicazioni moderne, post-quantistica</li>
+                    <li><strong>Malware Dettagliato:</strong> Virus, Worm, Trojan, Ransomware, Spyware, Adware, Rootkit, Fileless, Bot, Backdoor</li>
+                    <li><strong>Antivirus:</strong> Metodi di rilevamento (signature, heuristic, behavioral), EDR avanzati</li>
+                    <li><strong>Attacchi Hacker:</strong> Phishing, DDoS, SQL Injection, XSS, MITM, Brute Force, Zero-Day, Credential Stuffing</li>
+                    <li><strong>Firewall Approfondito:</strong> Packet Filtering, Circuit-Level, Stateful, Application/Proxy, NGFW, Cloud Firewall, WAF</li>
+                    <li><strong>Kali Linux:</strong> Penetration testing e ethical hacking</li>
+                    <li><strong>Sicurezza Rete:</strong> IDS/IPS, VPN, network segmentation</li>
+                    <li><strong>Sicurezza Cloud:</strong> Shared responsibility model, best practices</li>
+                    <li><strong>Incident Response:</strong> Fasi di gestione incidenti</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center my-4">
+            <a href="../index.html" class="btn btn-dark">
+                <i class="bi bi-arrow-left"></i> Torna all'Indice
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

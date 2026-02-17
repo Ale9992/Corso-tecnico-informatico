@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fondamenti e Concetti Base - Corso Tecnico Informatico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="module-header">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb text-white">
+                    <li class="breadcrumb-item"><a href="../index.html" class="text-white">Home</a></li>
+                    <li class="breadcrumb-item active text-white" aria-current="page">Fondamenti e Concetti Base</li>
+                </ol>
+            </nav>
+            <h1><i class="bi bi-book"></i> Fondamenti e Concetti Base</h1>
+            <p class="lead">Concetti fondamentali dell'informatica, BIOS/UEFI e sistemi operativi moderni</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="module-content">
+            <h2 class="section-title">1. Concetti Fondamentali dell'Informatica</h2>
+            
+            <h3><i class="bi bi-question-circle text-primary"></i> 1.1 Cos'è l'Informatica (ICT)</h3>
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <p>L'informatica è la scienza che studia l'elaborazione automatica delle informazioni attraverso l'utilizzo di strumenti hardware e software. Si occupa della progettazione, sviluppo e utilizzo di sistemi informatici per la gestione e l'elaborazione di dati.</p>
+                    
+                    <div class="highlight-box">
+                        <h5><i class="bi bi-clock-history text-info"></i> Storia dell'Informatica</h5>
+                        <p>La nascita dell'informatica moderna viene attribuita all'invenzione del primo computer elettronico, l'<strong>ENIAC</strong>, nel 1946. Negli anni '70 l'introduzione dei microprocessori ha permesso la diffusione dei personal computer, mentre negli anni '90 l'avvento di Internet ha portato una rivoluzione digitale.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="card border-primary">
+                        <div class="card-body">
+                            <i class="bi bi-cpu-fill text-primary" style="font-size: 4rem;"></i>
+                            <p class="mt-2 mb-0"><small>Hardware</small></p>
+                        </div>
+                    </div>
+                    <div class="card border-success mt-2">
+                        <div class="card-body">
+                            <i class="bi bi-code-slash text-success" style="font-size: 4rem;"></i>
+                            <p class="mt-2 mb-0"><small>Software</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video Educativo -->
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="bi bi-play-circle"></i> Video Esplicativo: Cos'è l'Informatica</h5>
+                </div>
+                <div class="card-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/SlzwMKcCoMI" title="IT Fundamentals" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-2 text-muted"><small>Video educativo che spiega i concetti fondamentali dell'informatica</small></p>
+                </div>
+            </div>
+
+            <h3><i class="bi bi-pc-display text-primary"></i> 1.2 Hardware e Software</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card h-100 border-primary">
+                        <div class="card-header bg-primary text-white">
+                            <h4 class="mb-0"><i class="bi bi-cpu"></i> Hardware</h4>
+                        </div>
+                        <div class="card-body">
+                            <p>L'hardware si riferisce alle parti fisiche di un sistema informatico:</p>
+                            <ul class="features-list">
+                                <li><i class="bi bi-cpu-fill text-danger"></i> CPU (Central Processing Unit)</li>
+                                <li><i class="bi bi-motherboard text-info"></i> Scheda madre</li>
+                                <li><i class="bi bi-memory text-success"></i> RAM (Random Access Memory)</li>
+                                <li><i class="bi bi-hdd text-warning"></i> Dischi di storage (HDD, SSD, NVMe)</li>
+                                <li><i class="bi bi-gpu-card text-danger"></i> Schede video (GPU)</li>
+                                <li><i class="bi bi-keyboard text-secondary"></i> Periferiche di input/output</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100 border-success">
+                        <div class="card-header bg-success text-white">
+                            <h4 class="mb-0"><i class="bi bi-code-square"></i> Software</h4>
+                        </div>
+                        <div class="card-body">
+                            <p>Il software è l'insieme delle informazioni (programmi e dati) da elaborare:</p>
+                            <ul class="features-list">
+                                <li><i class="bi bi-windows text-primary"></i> Sistema operativo</li>
+                                <li><i class="bi bi-app-indicator text-info"></i> Applicativi</li>
+                                <li><i class="bi bi-gear text-warning"></i> Driver</li>
+                                <li><i class="bi bi-motherboard-fill text-secondary"></i> Firmware</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Diagramma Interattivo -->
+            <div class="card mt-4 mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="bi bi-diagram-3"></i> Architettura Hardware-Software</h5>
+                </div>
+                <div class="card-body">
+                    <div class="text-center">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 mb-3">
+                                <div class="card border-danger">
+                                    <div class="card-body text-center">
+                                        <i class="bi bi-cpu-fill text-danger" style="font-size: 3rem;"></i>
+                                        <p class="mb-0 mt-2"><strong>Hardware</strong></p>
+                                        <small>Componenti Fisici</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-1 text-center">
+                                <i class="bi bi-arrow-right text-primary" style="font-size: 2rem;"></i>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="card border-warning">
+                                    <div class="card-body text-center">
+                                        <i class="bi bi-motherboard-fill text-warning" style="font-size: 3rem;"></i>
+                                        <p class="mb-0 mt-2"><strong>Firmware</strong></p>
+                                        <small>BIOS/UEFI</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-1 text-center">
+                                <i class="bi bi-arrow-right text-primary" style="font-size: 2rem;"></i>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="card border-success">
+                                    <div class="card-body text-center">
+                                        <i class="bi bi-code-slash text-success" style="font-size: 3rem;"></i>
+                                        <p class="mb-0 mt-2"><strong>Software</strong></p>
+                                        <small>OS & Applicazioni</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>1.3 Struttura di un Elaboratore</h3>
+            <div class="highlight-box">
+                <p><strong>CPU (Central Processing Unit):</strong> Esegue le istruzioni e processa i dati</p>
+                <p><strong>Memoria RAM:</strong> Memorizza temporaneamente dati e programmi in esecuzione</p>
+                <p><strong>I/O (Input/Output):</strong> Dispositivi per inserire e visualizzare dati</p>
+            </div>
+
+            <h3>1.4 Unità di Misura (Aggiornato 2026)</h3>
+            <table class="table table-module table-striped">
+                <thead>
+                    <tr>
+                        <th>Unita</th>
+                        <th>Valore</th>
+                        <th>Descrizione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Bit</strong></td>
+                        <td>0 o 1</td>
+                        <td>Minima unità di informazione binaria</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Byte</strong></td>
+                        <td>8 bit</td>
+                        <td>256 configurazioni possibili</td>
+                    </tr>
+                    <tr>
+                        <td><strong>KB (Kilobyte)</strong></td>
+                        <td>1.024 byte</td>
+                        <td>Circa 1.000 byte</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MB (Megabyte)</strong></td>
+                        <td>1.024 KB</td>
+                        <td>Circa 1 milione di byte</td>
+                    </tr>
+                    <tr>
+                        <td><strong>GB (Gigabyte)</strong></td>
+                        <td>1.024 MB</td>
+                        <td>Circa 1 miliardo di byte</td>
+                    </tr>
+                    <tr>
+                        <td><strong>TB (Terabyte)</strong></td>
+                        <td>1.024 GB</td>
+                        <td>Circa 1 trilione di byte</td>
+                    </tr>
+                    <tr>
+                        <td><strong>PB (Petabyte)</strong></td>
+                        <td>1.024 TB</td>
+                        <td>Utilizzato nei data center moderni</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 class="section-title"><i class="bi bi-motherboard-fill"></i> 2. Firmware, BIOS e UEFI</h2>
+            
+            <h3><i class="bi bi-chip text-warning"></i> 2.1 Cos'è il Firmware</h3>
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <p>Il firmware è un tipo di software integrato direttamente nel hardware di un dispositivo. È memorizzato nella memoria non volatile (ROM o flash memory) e non viene perso quando il dispositivo viene spento.</p>
+                    
+                    <div class="highlight-box">
+                        <h5><i class="bi bi-list-check text-info"></i> Caratteristiche del Firmware:</h5>
+                        <ul>
+                            <li><i class="bi bi-arrow-left-right text-primary"></i> Serve come interfaccia tra sistema operativo e hardware</li>
+                            <li><i class="bi bi-power text-success"></i> Gestisce funzioni di base come l'avvio</li>
+                            <li><i class="bi bi-arrow-repeat text-warning"></i> Può essere aggiornato per migliorare prestazioni o sicurezza</li>
+                            <li><i class="bi bi-shield-check text-danger"></i> Critico per la sicurezza del sistema</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-warning">
+                        <div class="card-body text-center">
+                            <i class="bi bi-motherboard-fill text-warning" style="font-size: 5rem;"></i>
+                            <p class="mt-3 mb-0"><strong>Firmware</strong></p>
+                            <small class="text-muted">Integrato nell'Hardware</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video BIOS vs UEFI -->
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0"><i class="bi bi-play-circle"></i> Video: BIOS vs UEFI - Spiegazione Completa</h5>
+                </div>
+                <div class="card-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/zIYkol851dU" title="BIOS vs UEFI" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-2 text-muted"><small>Video che spiega le differenze tra BIOS e UEFI e il processo di boot</small></p>
+                </div>
+            </div>
+
+            <h3>2.2 BIOS (Basic Input/Output System)</h3>
+            <p>Il BIOS è il firmware tradizionale che gestisce l'avvio del computer e l'inizializzazione dell'hardware. Tuttavia, nei computer moderni è stato sostituito dall'UEFI.</p>
+            
+            <h4>Caratteristiche del BIOS:</h4>
+            <ul class="features-list">
+                <li>Interfaccia firmware preinstallata sulla scheda madre</li>
+                <li>Gestisce il processo di avvio (POST - Power-On Self Test)</li>
+                <li>Controlla componenti hardware di base</li>
+                <li>Fornisce interfaccia di configurazione (BIOS Setup)</li>
+                <li>Supporta gestione dell'energia (APM, ACPI)</li>
+                <li>Include funzioni di sicurezza (password, TPM)</li>
+            </ul>
+
+            <h3>2.3 UEFI (Unified Extensible Firmware Interface) - Standard 2026</h3>
+            <p>L'UEFI è l'evoluzione moderna del BIOS, offrendo un'interfaccia più avanzata e funzionalità migliorate.</p>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Vantaggi dell'UEFI:</h4>
+                    <ul class="features-list">
+                        <li>Interfaccia grafica moderna</li>
+                        <li>Supporto per dischi > 2TB</li>
+                        <li>Boot più veloce</li>
+                        <li>Secure Boot integrato</li>
+                        <li>Supporto nativo per GPT</li>
+                        <li>Network boot migliorato</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>Funzionalità Avanzate 2026:</h4>
+                    <ul class="features-list">
+                        <li>TPM 2.0 integrato</li>
+                        <li>Supporto per Windows 11</li>
+                        <li>Gestione avanzata della sicurezza</li>
+                        <li>Compatibilità con ARM64</li>
+                        <li>Firmware aggiornabile via sistema operativo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>2.4 CMOS e Batteria</h3>
+            <p>Il CMOS (Complementary Metal-oxide Semiconductor) è una memoria associata al BIOS/UEFI che mantiene le configurazioni anche quando il computer è spento. Utilizza una batteria tampone (tipicamente CR2032) per mantenere i dati.</p>
+
+            <h2 class="section-title">3. Sistemi Operativi Moderni (2026)</h2>
+            
+            <h3>3.1 Panoramica dei Sistemi Operativi</h3>
+            <p>I sistemi operativi moderni gestiscono le risorse hardware e forniscono un'interfaccia per l'interazione con il computer.</p>
+
+            <h3>3.2 Windows</h3>
+            <div class="highlight-box">
+                <h5>Windows 11 (2021) e Windows 12 (2024-2026)</h5>
+                <ul>
+                    <li><strong>Requisiti minimi:</strong> TPM 2.0, Secure Boot, CPU 64-bit compatibile</li>
+                    <li><strong>Caratteristiche:</strong> Interfaccia Fluent Design, Microsoft Store migliorato</li>
+                    <li><strong>Sicurezza:</strong> Windows Defender integrato, BitLocker avanzato</li>
+                    <li><strong>Produttività:</strong> Widget, Teams integrato, Android App support</li>
+                </ul>
+            </div>
+
+            <h3>3.3 Linux</h3>
+            <p>Linux è un sistema operativo open-source basato su Unix, disponibile in molte distribuzioni:</p>
+            <ul class="features-list">
+                <li><strong>Ubuntu:</strong> La più popolare per desktop</li>
+                <li><strong>Debian:</strong> Stabile e affidabile</li>
+                <li><strong>Fedora:</strong> Innovativa con tecnologie recenti</li>
+                <li><strong>Arch Linux:</strong> Per utenti avanzati</li>
+                <li><strong>Kali Linux:</strong> Per sicurezza e penetration testing</li>
+            </ul>
+
+            <h3>3.4 macOS</h3>
+            <p>macOS è il sistema operativo di Apple per i computer Mac. Le versioni recenti includono:</p>
+            <ul class="features-list">
+                <li><strong>macOS Sequoia (2024):</strong> Integrazione con iPhone, Continuity avanzato</li>
+                <li><strong>Apple Silicon:</strong> Chip M1, M2, M3 con architettura ARM</li>
+                <li><strong>Sicurezza:</strong> Gatekeeper, FileVault, T2 Security Chip</li>
+            </ul>
+
+            <h2 class="section-title">4. Architetture di Sistema (2026)</h2>
+            
+            <h3>4.1 Architettura x86-64</h3>
+            <p>Architettura a 64-bit utilizzata dalla maggior parte dei PC desktop e server.</p>
+
+            <h3>4.2 Architettura ARM</h3>
+            <p>Architettura sempre più diffusa nel 2026:</p>
+            <ul class="features-list">
+                <li>Apple Silicon (M1, M2, M3)</li>
+                <li>Windows on ARM</li>
+                <li>Server ARM (AWS Graviton, Ampere)</li>
+                <li>Efficienza energetica superiore</li>
+            </ul>
+
+            <h3>4.3 Virtualizzazione</h3>
+            <p>La virtualizzazione permette di eseguire più sistemi operativi su un singolo hardware:</p>
+            <ul class="features-list">
+                <li><strong>Hypervisor Type 1:</strong> VMware vSphere, Microsoft Hyper-V</li>
+                <li><strong>Hypervisor Type 2:</strong> VMware Workstation, VirtualBox</li>
+                <li><strong>Container:</strong> Docker, Kubernetes</li>
+            </ul>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-check-circle"></i> Riepilogo Modulo</h5>
+                <p>Hai completato il modulo sui Fondamenti e Concetti Base. Hai appreso:</p>
+                <ul>
+                    <li>Concetti fondamentali di hardware e software</li>
+                    <li>Differenze tra BIOS e UEFI</li>
+                    <li>Panoramica dei sistemi operativi moderni</li>
+                    <li>Architetture di sistema attuali</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center my-4">
+            <a href="../index.html" class="btn btn-primary">
+                <i class="bi bi-arrow-left"></i> Torna all'Indice
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

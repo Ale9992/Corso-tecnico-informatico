@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware e Assemblaggio - Corso Tecnico Informatico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="module-header" style="background: linear-gradient(135deg, #dc3545 0%, #a02633 100%);">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb text-white">
+                    <li class="breadcrumb-item"><a href="../index.html" class="text-white">Home</a></li>
+                    <li class="breadcrumb-item active text-white" aria-current="page">Hardware e Assemblaggio</li>
+                </ol>
+            </nav>
+            <h1><i class="bi bi-cpu"></i> Hardware e Assemblaggio</h1>
+            <p class="lead">Assemblaggio PC, componenti hardware, connettori, GPU, display e notebook</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="module-content">
+            <h2 class="section-title">1. Assemblaggio di un Computer Desktop</h2>
+            
+            <h3><i class="bi bi-tools text-danger"></i> 1.1 Preparazione e Strumenti</h3>
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <div class="highlight-box">
+                        <h5><i class="bi bi-tools"></i> Strumenti Necessari:</h5>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul>
+                                    <li><i class="bi bi-wrench text-primary"></i> Cacciavite a croce (Phillips)</li>
+                                    <li><i class="bi bi-shield-check text-success"></i> Braccialetto antistatico</li>
+                                    <li><i class="bi bi-droplet text-info"></i> Pasta termica</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul>
+                                    <li><i class="bi bi-scissors text-secondary"></i> Pinze (opzionali)</li>
+                                    <li><i class="bi bi-lightbulb text-warning"></i> Superficie di lavoro pulita e ben illuminata</li>
+                                    <li><i class="bi bi-rulers text-danger"></i> Metro per misurazioni</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="alert alert-danger mt-3">
+                            <i class="bi bi-exclamation-triangle"></i> <strong>Importante:</strong> Mettiti sempre a terra prima di lavorare sui componenti per evitare danni elettrostatici!
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-danger">
+                        <div class="card-body text-center">
+                            <i class="bi bi-tool" style="font-size: 4rem; color: #dc3545;"></i>
+                            <p class="mt-2 mb-0"><strong>Toolkit</strong></p>
+                            <small class="text-muted">Strumenti Essenziali</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video Assemblaggio PC -->
+            <div class="card mb-4">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0"><i class="bi bi-play-circle"></i> Video Tutorial: Come Assembrare un PC</h5>
+                </div>
+                <div class="card-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/v7MYOpFONCU" title="PC Assembly Tutorial" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-2 text-muted"><small>Guida completa passo-passo per assemblare un computer desktop</small></p>
+                </div>
+            </div>
+
+            <h3>1.2 Compatibilità Componenti</h3>
+            <p>Prima di iniziare l'assemblaggio, verifica la compatibilità tra i componenti:</p>
+            
+            <table class="table table-module table-striped">
+                <thead>
+                    <tr>
+                        <th>Componente</th>
+                        <th>Verifica Compatibilità</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Scheda Madre</strong></td>
+                        <td>Formato (ATX, microATX, mini-ITX) compatibile con il case</td>
+                    </tr>
+                    <tr>
+                        <td><strong>CPU</strong></td>
+                        <td>Socket compatibile (LGA1700 Intel, AM5 AMD per 2026)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>RAM</strong></td>
+                        <td>DDR5 per sistemi moderni 2026, DDR4 per sistemi più vecchi</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Alimentatore</strong></td>
+                        <td>Wattaggio sufficiente (minimo 650W per sistemi gaming 2026)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>GPU</strong></td>
+                        <td>Spazio nel case e connettori PCIe compatibili</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>1.3 Processo di Assemblaggio</h3>
+            
+            <h4><i class="bi bi-cpu text-primary"></i> Step 1: Installazione CPU sulla Scheda Madre</h4>
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <div class="card border-primary h-100">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0"><i class="bi bi-intel"></i> CPU Intel (LGA1700 - 2026)</h5>
+                        </div>
+                        <div class="card-body">
+                            <ol>
+                                <li><i class="bi bi-arrow-up-circle text-info"></i> Solleva la leva del socket</li>
+                                <li><i class="bi bi-align-center text-success"></i> Allinea il Pin 1 del processore con il Pin 1 del socket</li>
+                                <li><i class="bi bi-check-circle text-warning"></i> Verifica che le tacche siano allineate correttamente</li>
+                                <li><i class="bi bi-arrow-down-circle text-danger"></i> Abbassa delicatamente la CPU nel socket</li>
+                                <li><i class="bi bi-lock text-primary"></i> Chiudi la leva ILM (Independent Loading Mechanism)</li>
+                                <li><i class="bi bi-eye text-info"></i> Verifica che tutti e quattro gli angoli siano a livello</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-danger h-100">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0"><i class="bi bi-cpu-fill"></i> CPU AMD (AM5 - 2026)</h5>
+                        </div>
+                        <div class="card-body">
+                            <ol>
+                                <li><i class="bi bi-arrow-up-circle text-info"></i> Solleva la leva del socket</li>
+                                <li><i class="bi bi-arrow-right-circle text-success"></i> Allinea la freccia dorata sulla CPU con quella sul socket</li>
+                                <li><i class="bi bi-arrow-down-circle text-danger"></i> Inserisci delicatamente la CPU</li>
+                                <li><i class="bi bi-check-circle text-warning"></i> Verifica che sia completamente inserita</li>
+                                <li><i class="bi bi-lock text-primary"></i> Abbassa la leva per bloccare la CPU</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Diagramma CPU Installation -->
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="bi bi-diagram-3"></i> Processo Installazione CPU - Visualizzazione</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row text-center">
+                        <div class="col-md-3 mb-3">
+                            <div class="card border-primary">
+                                <div class="card-body">
+                                    <i class="bi bi-arrow-up-circle-fill text-primary" style="font-size: 3rem;"></i>
+                                    <p class="mt-2 mb-0"><strong>1. Solleva</strong></p>
+                                    <small>Leva Socket</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="card border-success">
+                                <div class="card-body">
+                                    <i class="bi bi-align-center text-success" style="font-size: 3rem;"></i>
+                                    <p class="mt-2 mb-0"><strong>2. Allinea</strong></p>
+                                    <small>Pin/Tacche</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="card border-danger">
+                                <div class="card-body">
+                                    <i class="bi bi-arrow-down-circle-fill text-danger" style="font-size: 3rem;"></i>
+                                    <p class="mt-2 mb-0"><strong>3. Inserisci</strong></p>
+                                    <small>Delicatamente</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="card border-warning">
+                                <div class="card-body">
+                                    <i class="bi bi-lock-fill text-warning" style="font-size: 3rem;"></i>
+                                    <p class="mt-2 mb-0"><strong>4. Blocca</strong></p>
+                                    <small>Chiudi Leva</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h4>Step 2: Applicazione Pasta Termica</h4>
+            <div class="highlight-box">
+                <p><strong>Metodo Consigliato (2026):</strong></p>
+                <ul>
+                    <li>Applica una piccola quantità (grano di riso) al centro della CPU</li>
+                    <li>Il dissipatore distribuirà uniformemente la pasta</li>
+                    <li>Evita di applicare troppo: può causare problemi di temperatura</li>
+                    <li>Paste moderne: Arctic MX-6, Thermal Grizzly Kryonaut</li>
+                </ul>
+            </div>
+
+            <h4>Step 3: Installazione Dissipatore</h4>
+            <ul class="features-list">
+                <li>Dissipatori stock: generalmente sufficienti per uso normale</li>
+                <li>Dissipatori aftermarket: necessari per overclocking</li>
+                <li>Liquid Cooling AIO: popolari per gaming e workstation</li>
+                <li>Verifica compatibilità con il case per altezza/ingombro</li>
+            </ul>
+
+            <h4>Step 4: Installazione RAM</h4>
+            <p>Per sistemi moderni 2026, utilizza DDR5:</p>
+            <ol>
+                <li>Apri i latch agli estremi dello slot</li>
+                <li>Allinea la tacca sulla RAM con quella nello slot</li>
+                <li>Inserisci con pressione uniforme fino a sentire il "click"</li>
+                <li>Verifica che i latch si chiudano automaticamente</li>
+            </ol>
+            <div class="alert alert-info">
+                <strong>Dual Channel:</strong> Installa le RAM in coppia negli slot dello stesso colore per ottenere prestazioni migliori.
+            </div>
+
+            <h4>Step 5: Montaggio Scheda Madre nel Case</h4>
+            <ol>
+                <li>Installa i distanziatori (standoff) nel case</li>
+                <li>Posiziona la scheda madre sui distanziatori</li>
+                <li>Allinea i fori con i distanziatori</li>
+                <li>Avvita con moderazione (non stringere troppo)</li>
+                <li>Collega i cavi frontali (Power, Reset, LED, USB)</li>
+            </ol>
+
+            <h4>Step 6: Installazione Storage</h4>
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>NVMe SSD (2026 Standard)</h5>
+                    <p>Slot M.2 sulla scheda madre, PCIe 4.0/5.0</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>SATA SSD</h5>
+                    <p>Collegamento SATA 3.0, più lento ma compatibile</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>HDD</h5>
+                    <p>Per archiviazione di massa, ancora utilizzati</p>
+                </div>
+            </div>
+
+            <h4>Step 7: Installazione GPU</h4>
+            <ol>
+                <li>Rimuovi le coperture PCIe dal case</li>
+                <li>Inserisci la GPU nello slot PCIe x16</li>
+                <li>Collega i cavi di alimentazione PCIe (6+2 pin)</li>
+                <li>Verifica che sia completamente inserita</li>
+            </ol>
+
+            <h4>Step 8: Collegamento Alimentatore</h4>
+            <ul class="features-list">
+                <li>24-pin ATX per scheda madre</li>
+                <li>8-pin (o 4+4) per CPU</li>
+                <li>PCIe per GPU (6+2 pin)</li>
+                <li>SATA per storage</li>
+                <li>Molex per periferiche (meno comune nel 2026)</li>
+            </ul>
+
+            <h2 class="section-title"><i class="bi bi-cpu-fill"></i> 2. Processori Moderni: Architettura e Funzionamento</h2>
+            
+            <h3><i class="bi bi-cpu text-primary"></i> 2.1 Cos'è un Processore (CPU)</h3>
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <p>Il processore è il "cervello" del computer. Esegue milioni di istruzioni al secondo per far funzionare tutti i programmi.</p>
+                    
+                    <div class="highlight-box">
+                        <h5><i class="bi bi-gear text-info"></i> Funzioni Principali della CPU:</h5>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul>
+                                    <li><i class="bi bi-download text-primary"></i> <strong>Fetch (Prelevare):</strong> Legge le istruzioni dalla memoria</li>
+                                    <li><i class="bi bi-code-slash text-info"></i> <strong>Decode (Decodificare):</strong> Interpreta cosa fare</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul>
+                                    <li><i class="bi bi-play-circle text-success"></i> <strong>Execute (Eseguire):</strong> Esegue l'operazione</li>
+                                    <li><i class="bi bi-upload text-warning"></i> <strong>Write Back (Scrivere):</strong> Salva il risultato</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-primary">
+                        <div class="card-body text-center">
+                            <i class="bi bi-cpu-fill text-primary" style="font-size: 5rem;"></i>
+                            <p class="mt-3 mb-0"><strong>CPU</strong></p>
+                            <small class="text-muted">Il Cervello del Computer</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video Come Funziona una CPU -->
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="bi bi-play-circle"></i> Video: Come Funziona una CPU</h5>
+                </div>
+                <div class="card-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/cNN_tTXABUA" title="How a CPU Works" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-2 text-muted"><small>Spiegazione dettagliata di come funziona un processore e come esegue le istruzioni</small></p>
+                </div>
+            </div>
+            
+            <!-- Video Crash Course CPU -->
+            <div class="card mb-4">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0"><i class="bi bi-play-circle"></i> Video: Crash Course - The CPU</h5>
+                </div>
+                <div class="card-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/FZGugFqdr60" title="Crash Course CPU" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-2 text-muted"><small>Video educativo completo sulla CPU e i suoi componenti</small></p>
+                </div>
+            </div>
+
+            <h3>2.2 Architettura Base di un Processore</h3>
+            <p>Un processore moderno è composto da diverse unità che lavorano insieme:</p>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Componenti Principali:</h4>
+                    <ul class="features-list">
+                        <li><strong>Core (Nucleo):</strong> Unità di elaborazione indipendente</li>
+                        <li><strong>Cache:</strong> Memoria veloce integrata (L1, L2, L3)</li>
+                        <li><strong>ALU (Arithmetic Logic Unit):</strong> Esegue calcoli matematici</li>
+                        <li><strong>Control Unit:</strong> Coordina le operazioni</li>
+                        <li><strong>Registri:</strong> Memoria ultra-veloce per dati temporanei</li>
+                        <li><strong>Bus:</strong> Collegamenti interni per trasferire dati</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>Schema Semplificato CPU:</h4>
+                    <div class="code-block" style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 8px;">
+                        <pre style="margin: 0; font-family: monospace;">
+┌─────────────────────────────┐
+│      CONTROL UNIT           │ ← Coordina tutto
+│  (Unità di Controllo)       │
+└───────────┬─────────────────┘
+            │
+    ┌───────┴───────┐
+    │               │
+┌───▼───┐      ┌───▼───┐
+│  CORE │      │  CORE │ ← Nuclei (multi-core)
+│   1   │      │   2   │
+└───┬───┘      └───┬───┘
+    │               │
+┌───▼───────────────▼───┐
+│    CACHE L3           │ ← Memoria condivisa
+│   (Condivisa)         │
+└───────────────────────┘
+    │
+┌───▼───────────────┐
+│  MEMORY CONTROLLER │ ← Gestisce RAM
+└───────────────────┘
+                        </pre>
+                    </div>
+                </div>
+            </div>
+
+            <h3>2.3 Come Funziona un Processore (Spiegazione Semplice)</h3>
+            
+            <h4>Il Ciclo di Istruzione</h4>
+            <p>Ogni operazione che fa un processore segue questo ciclo, ripetuto miliardi di volte al secondo:</p>
+            
+            <div class="highlight-box">
+                <h5>Esempio Pratico: Somma 2 + 3</h5>
+                <ol>
+                    <li><strong>FETCH:</strong> Il processore legge dalla RAM: "somma 2 e 3"</li>
+                    <li><strong>DECODE:</strong> Capisce che deve fare un'addizione</li>
+                    <li><strong>EXECUTE:</strong> L'ALU calcola: 2 + 3 = 5</li>
+                    <li><strong>WRITE BACK:</strong> Salva il risultato (5) in un registro o in RAM</li>
+                </ol>
+                <p class="mt-2"><strong>Velocità:</strong> Un processore moderno può fare questo ciclo miliardi di volte al secondo!</p>
+            </div>
+
+            <h3>2.4 Cache: Perché è Importante</h3>
+            <p>La cache è memoria velocissima integrata nel processore. Serve a ridurre i tempi di attesa per i dati.</p>
+            
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>L1 Cache</h5>
+                    <ul>
+                        <li><strong>Velocità:</strong> Molto veloce</li>
+                        <li><strong>Dimensione:</strong> 32-64 KB per core</li>
+                        <li><strong>Uso:</strong> Dati usati di frequente</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>L2 Cache</h5>
+                    <ul>
+                        <li><strong>Velocità:</strong> Veloce</li>
+                        <li><strong>Dimensione:</strong> 256 KB - 1 MB per core</li>
+                        <li><strong>Uso:</strong> Backup L1</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>L3 Cache</h5>
+                    <ul>
+                        <li><strong>Velocità:</strong> Media</li>
+                        <li><strong>Dimensione:</strong> 8-32 MB condivisa</li>
+                        <li><strong>Uso:</strong> Condivisa tra tutti i core</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="alert alert-info">
+                <strong>Analogia Semplice:</strong> Immagina la cache come una scrivania (veloce, piccola), la RAM come una libreria (più lenta, più grande), e l'HDD come un magazzino (molto lento, enorme). Il processore tiene sulla scrivania (cache) i libri che usa spesso!
+            </div>
+
+            <h3>2.5 Processori Multi-Core</h3>
+            <p>I processori moderni hanno più "nuclei" (core) che lavorano in parallelo, come avere più lavoratori invece di uno solo.</p>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Single Core (Vecchio)</h4>
+                    <div class="code-block">
+                        ┌─────────┐
+                        │  CORE   │ ← Fa tutto da solo
+                        └─────────┘
+                        Lento con più programmi
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h4>Multi-Core (Moderno)</h4>
+                    <div class="code-block">
+                        ┌─────┐ ┌─────┐ ┌─────┐ ┌─────┐
+                        │CORE1│ │CORE2│ │CORE3│ │CORE4│ ← Lavorano insieme
+                        └─────┘ └─────┘ └─────┘ └─────┘
+                        Molto più veloce!
+                    </div>
+                </div>
+            </div>
+
+            <h3>2.6 Processori Moderni 2026</h3>
+            
+            <h4>Intel - Architettura x86-64</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Generazione</th>
+                        <th>Architettura</th>
+                        <th>Caratteristiche</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>12th/13th Gen</strong><br>(Alder/Raptor Lake)</td>
+                        <td>Hybrid (P-Core + E-Core)</td>
+                        <td>Core performance per gaming, core efficiency per multitasking</td>
+                    </tr>
+                    <tr>
+                        <td><strong>14th Gen</strong><br>(Raptor Lake Refresh)</td>
+                        <td>Hybrid migliorato</td>
+                        <td>Frequenze più alte, più cache</td>
+                    </tr>
+                    <tr>
+                        <td><strong>15th Gen</strong><br>(Arrow Lake - 2026)</td>
+                        <td>Nuova architettura</td>
+                        <td>Processo 20A, AI accelerata</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>AMD - Architettura x86-64</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Serie</th>
+                        <th>Architettura</th>
+                        <th>Caratteristiche</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Ryzen 7000</strong><br>(Zen 4)</td>
+                        <td>Monolitica</td>
+                        <td>5nm, DDR5, PCIe 5.0</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ryzen 8000</strong><br>(Zen 5 - 2026)</td>
+                        <td>Monolitica migliorata</td>
+                        <td>3nm, AI accelerata, più cache</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ryzen 9000</strong><br>(Zen 6 - 2026)</td>
+                        <td>Nuova generazione</td>
+                        <td>Performance e efficienza migliorate</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2.7 Architettura Hybrid (Intel)</h3>
+            <p>Intel ha introdotto un'architettura "ibrida" con due tipi di core:</p>
+            
+            <div class="highlight-box">
+                <h5>P-Core (Performance Core):</h5>
+                <ul>
+                    <li>Core potenti per applicazioni intensive</li>
+                    <li>Gaming, rendering, calcoli complessi</li>
+                    <li>Consumano più energia</li>
+                    <li>Frequenze più alte</li>
+                </ul>
+                
+                <h5 class="mt-3">E-Core (Efficiency Core):</h5>
+                <ul>
+                    <li>Core efficienti per task leggeri</li>
+                    <li>Background tasks, multitasking</li>
+                    <li>Consumano meno energia</li>
+                    <li>Permettono più core totali</li>
+                </ul>
+            </div>
+
+            <div class="code-block">
+                <strong>Esempio Intel Core i9-13900K:</strong><br>
+                - 8 P-Core (performance)<br>
+                - 16 E-Core (efficiency)<br>
+                - Totale: 24 core (32 thread con Hyper-Threading)<br>
+                - Il sistema operativo assegna automaticamente i task ai core giusti
+            </div>
+
+            <h3>2.8 Hyper-Threading e SMT</h3>
+            <p>Una tecnologia che permette a un core fisico di eseguire due thread (flussi di istruzioni) simultaneamente.</p>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Senza Hyper-Threading</h4>
+                    <div class="code-block">
+                        Core Fisico: [Thread 1] ← Un task alla volta
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h4>Con Hyper-Threading</h4>
+                    <div class="code-block">
+                        Core Fisico: [Thread 1 | Thread 2] ← Due task simultanei
+                    </div>
+                </div>
+            </div>
+
+            <p><strong>Vantaggio:</strong> Miglior utilizzo del core quando un thread aspetta dati dalla memoria.</p>
+
+            <h3>2.9 Frequenza e Overclocking</h3>
+            <div class="highlight-box">
+                <h5>Frequenza Base vs Boost:</h5>
+                <ul>
+                    <li><strong>Frequenza Base:</strong> Velocità normale di funzionamento</li>
+                    <li><strong>Frequenza Boost:</strong> Velocità massima quando serve più potenza</li>
+                    <li><strong>Overclocking:</strong> Aumentare manualmente la frequenza oltre le specifiche</li>
+                </ul>
+            </div>
+
+            <div class="alert alert-warning">
+                <strong>Attenzione Overclocking:</strong> Aumenta calore e consumo. Richiede dissipazione adeguata e può ridurre la durata del processore se fatto in modo errato.
+            </div>
+
+            <h3>2.10 Processori ARM (2026)</h3>
+            <p>Architettura sempre più diffusa, specialmente per efficienza energetica:</p>
+            
+            <ul class="features-list">
+                <li><strong>Apple Silicon (M1, M2, M3):</strong> Eccellente efficienza, performance elevate</li>
+                <li><strong>Qualcomm Snapdragon:</strong> Per Windows on ARM</li>
+                <li><strong>Ampere Altra:</strong> Per server cloud</li>
+                <li><strong>Vantaggi:</strong> Meno consumo, meno calore, più batteria</li>
+            </ul>
+
+            <h2 class="section-title">3. Connettori e Cavi</h2>
+            
+            <h3>2.1 Socket CPU (2026)</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Produttore</th>
+                        <th>Socket</th>
+                        <th>CPU Supportate</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Intel</strong></td>
+                        <td>LGA1700</td>
+                        <td>12th, 13th, 14th Gen (Alder Lake, Raptor Lake, Raptor Lake Refresh)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Intel</strong></td>
+                        <td>LGA1851</td>
+                        <td>15th Gen Arrow Lake (2026)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>AMD</strong></td>
+                        <td>AM5</td>
+                        <td>Ryzen 7000, 8000, 9000 series</td>
+                    </tr>
+                    <tr>
+                        <td><strong>AMD</strong></td>
+                        <td>AM4</td>
+                        <td>Ryzen 1000-5000 series (legacy)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2.2 Slot RAM</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>DDR5 (Standard 2026)</h4>
+                    <ul>
+                        <li>Velocità: 4800-8400+ MHz</li>
+                        <li>Voltaggio: 1.1V (più efficiente)</li>
+                        <li>ECC integrato</li>
+                        <li>PMIC (Power Management IC) on-module</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>DDR4 (Legacy)</h4>
+                    <ul>
+                        <li>Velocità: 2133-3600+ MHz</li>
+                        <li>Voltaggio: 1.2V</li>
+                        <li>Ancora utilizzato in sistemi entry-level</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>2.3 Connettori Scheda Madre</h3>
+            <ul class="features-list">
+                <li><strong>USB 3.2 Gen 2x2:</strong> 20 Gbps (Type-C)</li>
+                <li><strong>USB 3.2 Gen 2:</strong> 10 Gbps</li>
+                <li><strong>USB 3.2 Gen 1:</strong> 5 Gbps (USB 3.0)</li>
+                <li><strong>USB 2.0:</strong> 480 Mbps</li>
+                <li><strong>Thunderbolt 4:</strong> 40 Gbps (alcune schede madri)</li>
+                <li><strong>Ethernet:</strong> Gigabit o 2.5/10 Gigabit</li>
+                <li><strong>Wi-Fi 6E/7:</strong> Integrato in molte schede madri moderne</li>
+                <li><strong>Audio:</strong> HD Audio, spesso con amplificatori dedicati</li>
+            </ul>
+
+            <h2 class="section-title">3. GPU (Graphics Processing Unit)</h2>
+            
+            <h3>3.1 GPU vs Scheda Video</h3>
+            <p>La GPU è il chip di elaborazione grafica, mentre la scheda video è il componente completo che include GPU, VRAM, dissipazione e connettori.</p>
+
+            <h3>3.2 Architetture Moderne (2026)</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>NVIDIA</h4>
+                    <ul>
+                        <li><strong>RTX 50 Series:</strong> Architettura Blackwell (2026)</li>
+                        <li><strong>RTX 40 Series:</strong> Ada Lovelace</li>
+                        <li><strong>DLSS 3.5:</strong> Frame generation e upscaling</li>
+                        <li><strong>Ray Tracing:</strong> Hardware accelerato</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>AMD</h4>
+                    <ul>
+                        <li><strong>RX 8000 Series:</strong> RDNA 4 (2026)</li>
+                        <li><strong>RX 7000 Series:</strong> RDNA 3</li>
+                        <li><strong>FSR 3:</strong> Frame generation</li>
+                        <li><strong>Hybrid Ray Tracing:</strong> Migliorato</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>3.3 Connettori Display (2026)</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Connettore</th>
+                        <th>Risoluzione Max</th>
+                        <th>Refresh Rate</th>
+                        <th>Note</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>DisplayPort 2.1</strong></td>
+                        <td>8K @ 60Hz</td>
+                        <td>4K @ 240Hz</td>
+                        <td>Standard 2026</td>
+                    </tr>
+                    <tr>
+                        <td><strong>HDMI 2.1</strong></td>
+                        <td>8K @ 60Hz</td>
+                        <td>4K @ 120Hz</td>
+                        <td>Compatibile TV</td>
+                    </tr>
+                    <tr>
+                        <td><strong>USB-C (DP Alt Mode)</strong></td>
+                        <td>4K @ 60Hz</td>
+                        <td>Variabile</td>
+                        <td>Per laptop</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 class="section-title">4. Display e Monitor</h2>
+            
+            <h3>4.1 Tecnologie Display (2026)</h3>
+            <ul class="features-list">
+                <li><strong>OLED:</strong> Nero perfetto, contrasto infinito, HDR eccellente</li>
+                <li><strong>Mini-LED:</strong> Backlight zonale, alto contrasto</li>
+                <li><strong>IPS:</strong> Colori accurati, angoli di visione ampi</li>
+                <li><strong>VA:</strong> Buon contrasto, costo contenuto</li>
+                <li><strong>TN:</strong> Bassa latenza, per gaming competitivo</li>
+            </ul>
+
+            <h3>4.2 Risoluzioni Standard</h3>
+            <div class="row">
+                <div class="col-md-3">
+                    <strong>1080p (Full HD)</strong><br>
+                    1920x1080
+                </div>
+                <div class="col-md-3">
+                    <strong>1440p (QHD)</strong><br>
+                    2560x1440
+                </div>
+                <div class="col-md-3">
+                    <strong>4K (UHD)</strong><br>
+                    3840x2160
+                </div>
+                <div class="col-md-3">
+                    <strong>8K</strong><br>
+                    7680x4320
+                </div>
+            </div>
+
+            <h3>4.3 Troubleshooting Display</h3>
+            <div class="highlight-box">
+                <h5>Problemi Comuni:</h5>
+                <ul>
+                    <li><strong>Nessun segnale:</strong> Verifica cavi, porta GPU, alimentazione</li>
+                    <li><strong>Risoluzione errata:</strong> Installa driver GPU aggiornati</li>
+                    <li><strong>Flickering:</strong> Prova refresh rate diverso, verifica cavo</li>
+                    <li><strong>Dead pixel:</strong> Test software, spesso non riparabile</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">5. Notebook e Computer Portatili</h2>
+            
+            <h3>5.1 Componenti Specifici Notebook</h3>
+            <ul class="features-list">
+                <li><strong>RAM SODIMM:</strong> Formato compatto per laptop</li>
+                <li><strong>Storage M.2:</strong> Standard per storage moderno</li>
+                <li><strong>Batteria:</strong> Li-ion o Li-polymer, capacità variabile</li>
+                <li><strong>Tastiera integrata:</strong> Layout specifico per modello</li>
+                <li><strong>Trackpad:</strong> Sostituisce mouse esterno</li>
+            </ul>
+
+            <h3>5.2 Upgrade Notebook</h3>
+            <div class="alert alert-warning">
+                <strong>Attenzione:</strong> Molti notebook moderni hanno componenti saldati. Verifica sempre la possibilità di upgrade prima dell'acquisto.
+            </div>
+            <p>Componenti generalmente upgradabili:</p>
+            <ul>
+                <li>RAM (se non saldata)</li>
+                <li>Storage (M.2 o 2.5" SATA)</li>
+                <li>Batteria (sostituzione)</li>
+            </ul>
+
+            <h3>5.3 Manutenzione Notebook</h3>
+            <ul class="features-list">
+                <li>Pulizia ventole e dissipatori regolarmente</li>
+                <li>Sostituzione pasta termica ogni 2-3 anni</li>
+                <li>Calibrazione batteria per massimizzare durata</li>
+                <li>Backup dati prima di interventi</li>
+            </ul>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-check-circle"></i> Riepilogo Modulo</h5>
+                <p>Hai completato il modulo su Hardware e Assemblaggio. Hai appreso:</p>
+                <ul>
+                    <li>Processo completo di assemblaggio PC</li>
+                    <li>Compatibilità componenti</li>
+                    <li>Connettori e standard moderni</li>
+                    <li>GPU e display</li>
+                    <li>Caratteristiche notebook</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center my-4">
+            <a href="../index.html" class="btn btn-danger">
+                <i class="bi bi-arrow-left"></i> Torna all'Indice
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

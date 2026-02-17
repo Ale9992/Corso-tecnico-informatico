@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modulo 20: Accesso Remoto - Corso Tecnico Informatico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="module-header" style="background: linear-gradient(135deg, #198754 0%, #0f5132 100%);">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb text-white">
+                    <li class="breadcrumb-item"><a href="../index.html" class="text-white">Home</a></li>
+                    <li class="breadcrumb-item active text-white" aria-current="page">Modulo 20: Accesso Remoto</li>
+                </ol>
+            </nav>
+            <h1><i class="bi bi-remote"></i> Modulo 20: Accesso Remoto</h1>
+            <p class="lead">Durata: 1-2 ore | RDP, SSH, VNC e soluzioni commerciali per accesso remoto</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="module-content">
+            <div class="alert alert-info">
+                <h5><i class="bi bi-info-circle"></i> Obiettivi del Modulo</h5>
+                <p class="mb-0">Al termine di questo modulo sarai in grado di comprendere i diversi protocolli di accesso remoto, quando utilizzarli e come configurarli base.</p>
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-windows"></i> 1. RDP (Remote Desktop Protocol)</h2>
+            
+            <h3><i class="bi bi-windows text-primary"></i> 1.1 Panoramica RDP</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="bi bi-windows"></i> RDP - Microsoft</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Protocollo:</strong> Microsoft Remote Desktop Protocol</p>
+                    <p><strong>Porta:</strong> 3389 (TCP)</p>
+                    
+                    <h6><i class="bi bi-list-check"></i> Caratteristiche:</h6>
+                    <ul class="features-list">
+                        <li><i class="bi bi-display text-primary"></i> Accesso completo al desktop remoto</li>
+                        <li><i class="bi bi-file-earmark-arrow-up text-success"></i> Trasferimento file integrato</li>
+                        <li><i class="bi bi-speaker text-info"></i> Audio e video remoto</li>
+                        <li><i class="bi bi-lock text-warning"></i> Criptazione disponibile (RDP over SSL)</li>
+                        <li><i class="bi bi-grid-3x3-gap text-danger"></i> Multi-monitor support</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-gear"></i> Requisiti:</h6>
+                    <ul>
+                        <li>Windows Pro/Enterprise/Server</li>
+                        <li>Oppure abilitare RDP su Windows Home (non ufficiale)</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-lightbulb"></i> Uso:</h6>
+                    <p>Accesso remoto a PC Windows, amministrazione server</p>
+                    
+                    <div class="alert alert-warning mt-3">
+                        <i class="bi bi-exclamation-triangle"></i> <strong>Sicurezza:</strong> Cambia sempre la porta di default (3389) e usa autenticazione forte!
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-terminal"></i> 2. SSH (Secure Shell)</h2>
+            
+            <h3><i class="bi bi-terminal text-success"></i> 2.1 Panoramica SSH</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0"><i class="bi bi-terminal"></i> SSH - Standard Linux/Unix</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Protocollo:</strong> Secure Shell</p>
+                    <p><strong>Porta:</strong> 22 (TCP)</p>
+                    
+                    <h6><i class="bi bi-list-check"></i> Caratteristiche:</h6>
+                    <ul class="features-list">
+                        <li><i class="bi bi-code-slash text-primary"></i> Accesso a riga di comando remota</li>
+                        <li><i class="bi bi-shield-lock text-success"></i> Criptazione end-to-end</li>
+                        <li><i class="bi bi-key text-warning"></i> Autenticazione a chiave pubblica (più sicura)</li>
+                        <li><i class="bi bi-arrow-left-right text-info"></i> Port forwarding (tunnel)</li>
+                        <li><i class="bi bi-file-earmark-arrow-up text-danger"></i> File transfer (SFTP, SCP)</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-code"></i> Comando Base:</h6>
+                    <div class="code-block">
+                        ssh username@server-ip<br>
+                        Es: ssh mario@192.168.1.100<br>
+                        Oppure: ssh mario@server.example.com
+                    </div>
+                    
+                    <h6><i class="bi bi-lightbulb"></i> Uso:</h6>
+                    <p>Amministrazione server Linux, accesso remoto sicuro</p>
+                    
+                    <div class="alert alert-info mt-3">
+                        <i class="bi bi-info-circle"></i> <strong>Tip:</strong> Usa chiavi SSH invece di password per maggiore sicurezza!
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-display"></i> 3. Altri Protocolli Accesso Remoto</h2>
+            
+            <h3><i class="bi bi-display text-info"></i> 3.1 VNC (Virtual Network Computing)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="bi bi-display"></i> VNC</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="features-list">
+                        <li><i class="bi bi-windows text-primary"></i> Multi-piattaforma (Windows, Linux, macOS)</li>
+                        <li><i class="bi bi-display text-success"></i> Accesso grafico desktop</li>
+                        <li><i class="bi bi-code-slash text-info"></i> Open source disponibile (TightVNC, RealVNC)</li>
+                        <li><i class="bi bi-exclamation-triangle text-warning"></i> Meno sicuro di RDP/SSH (criptazione opzionale)</li>
+                        <li><i class="bi bi-123 text-danger"></i> Porta: 5900+</li>
+                    </ul>
+                    <p><strong>Uso:</strong> Accesso desktop grafico cross-platform</p>
+                </div>
+            </div>
+
+            <h3><i class="bi bi-cloud text-primary"></i> 3.2 TeamViewer / AnyDesk (2026)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="bi bi-cloud"></i> Soluzioni Commerciali</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="features-list">
+                        <li><i class="bi bi-check-circle text-success"></i> Soluzioni commerciali user-friendly</li>
+                        <li><i class="bi bi-router text-info"></i> NAT traversal automatico (funziona dietro router)</li>
+                        <li><i class="bi bi-file-earmark-arrow-up text-primary"></i> Trasferimento file integrato</li>
+                        <li><i class="bi bi-devices text-warning"></i> Supporto multipli OS</li>
+                        <li><i class="bi bi-gift text-danger"></i> Versioni gratuite per uso personale</li>
+                        <li><i class="bi bi-headset text-success"></i> Ideale per supporto remoto</li>
+                    </ul>
+                    <p><strong>Uso:</strong> Supporto tecnico remoto, accesso facile senza configurazione</p>
+                </div>
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-diagram-3"></i> 4. Confronto Protocolli</h2>
+            
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Protocollo</th>
+                        <th>Piattaforma</th>
+                        <th>Interfaccia</th>
+                        <th>Sicurezza</th>
+                        <th>Uso Principale</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>RDP</strong></td>
+                        <td>Windows</td>
+                        <td>Grafica (Desktop)</td>
+                        <td>Alta (con SSL)</td>
+                        <td>Windows remoto, server</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SSH</strong></td>
+                        <td>Linux/Unix</td>
+                        <td>Testo (CLI)</td>
+                        <td>Molto Alta</td>
+                        <td>Server Linux, amministrazione</td>
+                    </tr>
+                    <tr>
+                        <td><strong>VNC</strong></td>
+                        <td>Multi-platform</td>
+                        <td>Grafica (Desktop)</td>
+                        <td>Media (criptazione opzionale)</td>
+                        <td>Accesso desktop cross-platform</td>
+                    </tr>
+                    <tr>
+                        <td><strong>TeamViewer</strong></td>
+                        <td>Multi-platform</td>
+                        <td>Grafica (Desktop)</td>
+                        <td>Alta</td>
+                        <td>Supporto remoto, accesso facile</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-check-circle"></i> Riepilogo Modulo</h5>
+                <p>Hai completato il Modulo 20: Accesso Remoto. Hai appreso:</p>
+                <ul>
+                    <li>✅ RDP (Remote Desktop Protocol) per Windows</li>
+                    <li>✅ SSH (Secure Shell) per Linux/Unix</li>
+                    <li>✅ VNC per accesso desktop cross-platform</li>
+                    <li>✅ Soluzioni commerciali (TeamViewer, AnyDesk)</li>
+                    <li>✅ Quando utilizzare ciascun protocollo</li>
+                </ul>
+                <p class="mt-2"><strong>Moduli Correlati:</strong> 
+                    <a href="19-vpn.html">Modulo 19: VPN</a> | 
+                    <a href="26-firewall-sicurezza-rete.html">Modulo 26: Firewall e Sicurezza di Rete</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="text-center my-4">
+            <a href="../index.html" class="btn btn-success">
+                <i class="bi bi-arrow-left"></i> Torna all'Indice
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

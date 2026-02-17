@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manutenzione e Troubleshooting - Corso Tecnico Informatico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-warning">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="module-header" style="background: linear-gradient(135deg, #ffc107 0%, #cc9a06 100%); color: #212529;">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb" style="--bs-breadcrumb-divider-color: #212529;">
+                    <li class="breadcrumb-item"><a href="../index.html" style="color: #212529;">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page" style="color: #212529;">Manutenzione e Troubleshooting</li>
+                </ol>
+            </nav>
+            <h1 style="color: #212529;"><i class="bi bi-tools"></i> Manutenzione e Troubleshooting</h1>
+            <p class="lead" style="color: #212529;">Manutenzione PC, diagnostica problemi hardware, BSOD, modalità provvisoria e tools</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="module-content">
+            <h2 class="section-title">1. Manutenzione Preventiva del PC</h2>
+            
+            <h3>1.1 Materiale per Assistenza</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Hardware</h4>
+                    <ul class="features-list">
+                        <li><strong>Multimetro:</strong> Verifica continuità e voltaggio</li>
+                        <li><strong>Cacciaviti:</strong> Set completo (Phillips, Torx, esagonali)</li>
+                        <li><strong>Pasta termica:</strong> Per sostituzione dissipatori</li>
+                        <li><strong>Pulitori:</strong> Aria compressa, alcool isopropilico</li>
+                        <li><strong>Braccialetto antistatico:</strong> Protezione componenti</li>
+                        <li><strong>Pinze:</strong> Per cavi e connettori</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>Software</h4>
+                    <ul class="features-list">
+                        <li><strong>USB Boot:</strong> Windows PE, Linux Live</li>
+                        <li><strong>Diagnostica:</strong> MemTest86, CrystalDiskInfo</li>
+                        <li><strong>Benchmark:</strong> Prime95, FurMark, AIDA64</li>
+                        <li><strong>Recovery:</strong> Windows Recovery, Clonezilla</li>
+                        <li><strong>Antivirus:</strong> Scanner portatili (Malwarebytes)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>1.2 Pulizia e Ottimizzazione</h3>
+            
+            <h4>Pulizia Hardware</h4>
+            <div class="highlight-box">
+                <h5>Procedura Consigliata:</h5>
+                <ol>
+                    <li><strong>Spegnimento completo:</strong> Scollega alimentazione</li>
+                    <li><strong>Apertura case:</strong> Rimuovi pannelli laterali</li>
+                    <li><strong>Pulizia ventole:</strong> Usa aria compressa, rimuovi polvere</li>
+                    <li><strong>Pulizia dissipatori:</strong> Rimuovi accumuli di polvere</li>
+                    <li><strong>Pulizia slot:</strong> RAM, PCIe, connettori</li>
+                    <li><strong>Verifica cavi:</strong> Controlla connessioni allentate</li>
+                </ol>
+                <p class="mt-2"><strong>Frequenza:</strong> Ogni 3-6 mesi, più spesso in ambienti polverosi</p>
+            </div>
+
+            <h4>Ottimizzazione Software</h4>
+            <ul class="features-list">
+                <li><strong>Disinstallazione programmi:</strong> Rimuovi software non utilizzati</li>
+                <li><strong>Pulizia disco:</strong> Strumento integrato Windows, CCleaner</li>
+                <li><strong>Deframmentazione:</strong> Solo per HDD (non necessario per SSD)</li>
+                <li><strong>Ottimizzazione SSD:</strong> TRIM automatico, verifica stato salute</li>
+                <li><strong>Gestione startup:</strong> Disabilita programmi non essenziali</li>
+                <li><strong>Aggiornamenti:</strong> Mantieni OS e driver aggiornati</li>
+            </ul>
+
+            <h2 class="section-title">2. Riconoscimento Guasti Hardware</h2>
+            
+            <h3>2.1 Diagnostica Problemi Hardware</h3>
+            
+            <h4>CPU</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Sintomo</th>
+                        <th>Possibile Causa</th>
+                        <th>Soluzione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PC non si avvia</td>
+                        <td>CPU danneggiata o non compatibile</td>
+                        <td>Verifica compatibilità, test con CPU alternativa</td>
+                    </tr>
+                    <tr>
+                        <td>Overheating</td>
+                        <td>Dissipatore mal montato, pasta termica esaurita</td>
+                        <td>Rimonta dissipatore, applica nuova pasta</td>
+                    </tr>
+                    <tr>
+                        <td>Crash frequenti</td>
+                        <td>Overclock instabile, voltaggio errato</td>
+                        <td>Reset BIOS, verifica impostazioni</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>RAM</h4>
+            <div class="highlight-box">
+                <h5>Sintomi Problemi RAM:</h5>
+                <ul>
+                    <li>BSOD frequenti con codici memoria</li>
+                    <li>Crash durante operazioni intensive</li>
+                    <li>Errori di memoria in applicazioni</li>
+                    <li>PC non si avvia (beep code)</li>
+                </ul>
+                <p class="mt-2"><strong>Test:</strong> Usa MemTest86 per diagnostica completa</p>
+            </div>
+
+            <h4>Storage</h4>
+            <ul class="features-list">
+                <li><strong>HDD:</strong> Rumori strani (click, grinding), errori SMART</li>
+                <li><strong>SSD:</strong> Degrado prestazioni, errori di scrittura</li>
+                <li><strong>Diagnostica:</strong> CrystalDiskInfo, HD Tune, chkdsk</li>
+                <li><strong>Prevenzione:</strong> Backup regolari, monitoraggio SMART</li>
+            </ul>
+
+            <h4>GPU</h4>
+            <ul class="features-list">
+                <li><strong>Artefatti grafici:</strong> GPU surriscaldata o danneggiata</li>
+                <li><strong>Crash durante gaming:</strong> Alimentazione insufficiente</li>
+                <li><strong>Nessun segnale:</strong> Cavo, porta, driver</li>
+                <li><strong>Test:</strong> FurMark, 3DMark, GPU-Z</li>
+            </ul>
+
+            <h4>Alimentatore</h4>
+            <div class="alert alert-danger">
+                <strong>Attenzione:</strong> Un alimentatore difettoso può danneggiare altri componenti!
+            </div>
+            <ul class="features-list">
+                <li>Test con multimetro (solo se esperto)</li>
+                <li>Verifica wattaggio sufficiente</li>
+                <li>Controlla cavi e connettori</li>
+                <li>Sostituisci se sospetto</li>
+            </ul>
+
+            <h2 class="section-title">3. BSOD (Blue Screen of Death)</h2>
+            
+            <h3>3.1 Storia e Evoluzione</h3>
+            <p>Le BSOD sono apparse con Windows NT 3.1 (1993) e sono evolute nel tempo. Windows 11 (2026) presenta messaggi più chiari e informazioni di diagnostica migliorate.</p>
+
+            <h3>3.2 Codici Errore Comuni</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Codice Errore</th>
+                        <th>Descrizione</th>
+                        <th>Possibili Cause</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>SYSTEM_THREAD_EXCEPTION_NOT_HANDLED</strong></td>
+                        <td>Eccezione non gestita</td>
+                        <td>Driver incompatibili, hardware difettoso</td>
+                    </tr>
+                    <tr>
+                        <td><strong>IRQL_NOT_LESS_OR_EQUAL</strong></td>
+                        <td>Accesso memoria non valido</td>
+                        <td>RAM difettosa, driver corrotti</td>
+                    </tr>
+                    <tr>
+                        <td><strong>PAGE_FAULT_IN_NONPAGED_AREA</strong></td>
+                        <td>Errore pagina memoria</td>
+                        <td>RAM, antivirus, driver</td>
+                    </tr>
+                    <tr>
+                        <td><strong>KERNEL_SECURITY_CHECK_FAILURE</strong></td>
+                        <td>Violazione sicurezza kernel</td>
+                        <td>Driver, malware, RAM</td>
+                    </tr>
+                    <tr>
+                        <td><strong>CRITICAL_PROCESS_DIED</strong></td>
+                        <td>Processo critico terminato</td>
+                        <td>File di sistema corrotti, malware</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>3.3 Diagnostica BSOD</h3>
+            <div class="highlight-box">
+                <h5>Strumenti di Diagnostica:</h5>
+                <ul>
+                    <li><strong>BlueScreenView:</strong> Analizza dump file</li>
+                    <li><strong>WhoCrashed:</strong> Identifica driver problematici</li>
+                    <li><strong>Windows Event Viewer:</strong> Log eventi sistema</li>
+                    <li><strong>WinDbg:</strong> Debugger avanzato Microsoft</li>
+                </ul>
+            </div>
+
+            <h3>3.4 Soluzioni Comuni</h3>
+            <ol>
+                <li><strong>Aggiorna driver:</strong> Specialmente GPU e chipset</li>
+                <li><strong>Verifica RAM:</strong> Esegui MemTest86</li>
+                <li><strong>Controlla temperatura:</strong> Monitora con HWMonitor</li>
+                <li><strong>Scansione malware:</strong> Windows Defender, Malwarebytes</li>
+                <li><strong>Ripristino sistema:</strong> Windows Recovery</li>
+                <li><strong>Reinstallazione pulita:</strong> Ultima risorsa</li>
+            </ol>
+
+            <h2 class="section-title">4. Modalità Provvisoria e Ripristino</h2>
+            
+            <h3>4.1 Modalità Provvisoria (Safe Mode)</h3>
+            <p>La modalità provvisoria avvia Windows con driver e servizi minimi, utile per diagnosticare problemi.</p>
+            
+            <h4>Come Accedere (Windows 11 - 2026)</h4>
+            <div class="code-block">
+                <strong>Metodo 1:</strong> Durante l'avvio, tieni premuto Shift e clicca Riavvia<br>
+                <strong>Metodo 2:</strong> Impostazioni → Sistema → Ripristino → Riavvia ora<br>
+                <strong>Metodo 3:</strong> Da CMD: shutdown /r /o
+            </div>
+
+            <h4>Tipi di Modalità Provvisoria</h4>
+            <ul class="features-list">
+                <li><strong>Safe Mode:</strong> Driver e servizi essenziali</li>
+                <li><strong>Safe Mode with Networking:</strong> Include rete</li>
+                <li><strong>Safe Mode with Command Prompt:</strong> Solo CMD</li>
+            </ul>
+
+            <h3>4.2 Ripristino Avvio</h2>
+            
+            <h4>Windows Recovery Environment (WinRE)</h4>
+            <p>Ambiente di ripristino integrato in Windows per risolvere problemi di avvio.</p>
+            
+            <h4>Opzioni Disponibili</h4>
+            <ul class="features-list">
+                <li><strong>Ripristino all'avvio:</strong> Risolve problemi di avvio automaticamente</li>
+                <li><strong>Ripristino configurazione di sistema:</strong> Ripristina punto di ripristino</li>
+                <li><strong>Ripristino immagine del sistema:</strong> Se disponibile backup immagine</li>
+                <li><strong>Prompt dei comandi:</strong> Accesso avanzato per diagnostica</li>
+                <li><strong>Ripristino configurazione di avvio:</strong> Ripara MBR/GPT</li>
+            </ul>
+
+            <h4>Comandi Utili da CMD (WinRE)</h4>
+            <div class="code-block">
+                bootrec /fixmbr          # Ripara Master Boot Record<br>
+                bootrec /fixboot        # Ripara settore di avvio<br>
+                bootrec /rebuildbcd     # Ricostruisce BCD<br>
+                sfc /scannow           # Verifica integrità file sistema<br>
+                chkdsk C: /f /r        # Controlla e ripara disco
+            </div>
+
+            <h2 class="section-title">5. Tools e Software di Diagnostica</h2>
+            
+            <h3>5.1 Tools Hardware</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Tool</th>
+                        <th>Funzione</th>
+                        <th>Uso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>MemTest86</strong></td>
+                        <td>Test RAM</td>
+                        <td>Boot USB, test completo memoria</td>
+                    </tr>
+                    <tr>
+                        <td><strong>CrystalDiskInfo</strong></td>
+                        <td>Monitoraggio storage</td>
+                        <td>SMART, temperatura, salute disco</td>
+                    </tr>
+                    <tr>
+                        <td><strong>HWMonitor</strong></td>
+                        <td>Monitoraggio hardware</td>
+                        <td>Temperatura, voltaggio, velocità ventole</td>
+                    </tr>
+                    <tr>
+                        <td><strong>CPU-Z</strong></td>
+                        <td>Info CPU</td>
+                        <td>Specifiche dettagliate processore</td>
+                    </tr>
+                    <tr>
+                        <td><strong>GPU-Z</strong></td>
+                        <td>Info GPU</td>
+                        <td>Specifiche scheda video</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Prime95</strong></td>
+                        <td>Stress test CPU</td>
+                        <td>Test stabilità e temperatura</td>
+                    </tr>
+                    <tr>
+                        <td><strong>FurMark</strong></td>
+                        <td>Stress test GPU</td>
+                        <td>Test stabilità e temperatura GPU</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>5.2 Tools Software</h3>
+            <ul class="features-list">
+                <li><strong>Windows Event Viewer:</strong> Log eventi sistema</li>
+                <li><strong>Task Manager:</strong> Processi, prestazioni, startup</li>
+                <li><strong>Resource Monitor:</strong> Monitoraggio risorse dettagliato</li>
+                <li><strong>Disk Cleanup:</strong> Pulizia disco integrata</li>
+                <li><strong>Defragmenter:</strong> Deframmentazione HDD</li>
+                <li><strong>System File Checker (sfc):</strong> Verifica integrità file</li>
+                <li><strong>DISM:</strong> Riparazione immagine Windows</li>
+            </ul>
+
+            <h3>5.3 Shell e PowerShell per Diagnostica</h3>
+            <h4>Comandi CMD Utili</h4>
+            <div class="code-block">
+                systeminfo                    # Informazioni sistema<br>
+                wmic cpu get name             # Nome CPU<br>
+                wmic memorychip get capacity  # Capacità RAM<br>
+                diskpart                     # Gestione dischi avanzata<br>
+                ipconfig /all                 # Configurazione rete<br>
+                ping google.com              # Test connettività
+            </div>
+
+            <h4>Comandi PowerShell (2026)</h4>
+            <div class="code-block">
+                Get-ComputerInfo              # Info sistema completa<br>
+                Get-Process                   # Processi in esecuzione<br>
+                Get-Service                   # Servizi Windows<br>
+                Get-EventLog -LogName System  # Log eventi<br>
+                Test-NetConnection google.com # Test rete<br>
+                Get-Disk                      # Info dischi<br>
+                Get-Volume                    # Info volumi
+            </div>
+
+            <h2 class="section-title">6. Procedure di Troubleshooting Sistematico</h2>
+            
+            <h3>6.1 Metodologia</h3>
+            <div class="highlight-box">
+                <h5>Approccio Sistematico:</h5>
+                <ol>
+                    <li><strong>Identifica il problema:</strong> Raccogli informazioni</li>
+                    <li><strong>Riproduci l'errore:</strong> Capisci quando si verifica</li>
+                    <li><strong>Isola la causa:</strong> Elimina variabili</li>
+                    <li><strong>Testa soluzioni:</strong> Una alla volta</li>
+                    <li><strong>Verifica risoluzione:</strong> Conferma che il problema sia risolto</li>
+                    <li><strong>Documenta:</strong> Annota soluzione per futuro</li>
+                </ol>
+            </div>
+
+            <h3>6.2 Checklist Diagnostica</h3>
+            <ul class="features-list">
+                <li>PC si accende? (LED, ventole)</li>
+                <li>POST completo? (Beep, messaggi)</li>
+                <li>BIOS/UEFI accessibile?</li>
+                <li>Sistema operativo si avvia?</li>
+                <li>Driver installati correttamente?</li>
+                <li>Temperatura normale?</li>
+                <li>Rete funzionante?</li>
+                <li>Software aggiornato?</li>
+            </ul>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-check-circle"></i> Riepilogo Modulo</h5>
+                <p>Hai completato il modulo su Manutenzione e Troubleshooting. Hai appreso:</p>
+                <ul>
+                    <li>Manutenzione preventiva hardware e software</li>
+                    <li>Riconoscimento e diagnostica guasti hardware</li>
+                    <li>Gestione BSOD e errori sistema</li>
+                    <li>Utilizzo modalità provvisoria e ripristino</li>
+                    <li>Tools e software di diagnostica</li>
+                    <li>Procedure sistematiche di troubleshooting</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center my-4">
+            <a href="../index.html" class="btn btn-warning text-dark">
+                <i class="bi bi-arrow-left"></i> Torna all'Indice
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

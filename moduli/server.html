@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server e Infrastruttura - Corso Tecnico Informatico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="module-header" style="background: linear-gradient(135deg, #198754 0%, #0f5132 100%);">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb text-white">
+                    <li class="breadcrumb-item"><a href="../index.html" class="text-white">Home</a></li>
+                    <li class="breadcrumb-item active text-white" aria-current="page">Server e Infrastruttura</li>
+                </ol>
+            </nav>
+            <h1><i class="bi bi-server"></i> Server e Infrastruttura</h1>
+            <p class="lead">Windows Server, domini, client, RAID e gestione infrastrutture IT</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="module-content">
+            <h2 class="section-title"><i class="bi bi-server"></i> 1. Windows Server</h2>
+            
+            <h3><i class="bi bi-windows text-primary"></i> 1.1 Panoramica Windows Server</h3>
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <p>Windows Server è la piattaforma Microsoft per creare infrastrutture di applicazioni, reti e servizi Web, dal gruppo di lavoro al datacenter.</p>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-primary">
+                        <div class="card-body text-center">
+                            <i class="bi bi-server text-primary" style="font-size: 5rem;"></i>
+                            <p class="mt-3 mb-0"><strong>Windows Server</strong></p>
+                            <small class="text-muted">Infrastruttura IT</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video Windows Server -->
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="bi bi-play-circle"></i> Video: Introduzione a Windows Server</h5>
+                </div>
+                <div class="card-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/9nP5xGlSMXQ" title="Windows Server Introduction" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-2 text-muted"><small>Panoramica completa di Windows Server e le sue funzionalità</small></p>
+                </div>
+            </div>
+
+            <h3>1.2 Versioni Windows Server (2026)</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Versione</th>
+                        <th>Anno</th>
+                        <th>Caratteristiche Principali</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Windows Server 2025</strong></td>
+                        <td>2025</td>
+                        <td>Ultima versione, miglioramenti sicurezza e performance</td>
+                    </tr>
+                    <tr>
+                        <td>Windows Server 2022</td>
+                        <td>2021</td>
+                        <td>LTS, sicurezza avanzata, Azure integration</td>
+                    </tr>
+                    <tr>
+                        <td>Windows Server 2019</td>
+                        <td>2018</td>
+                        <td>LTS, ancora supportato</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>1.3 Edizioni Windows Server</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Standard Edition</h4>
+                    <ul>
+                        <li>Per piccole e medie imprese</li>
+                        <li>2 VM incluse</li>
+                        <li>Funzionalità base</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>Datacenter Edition</h4>
+                    <ul>
+                        <li>Per grandi organizzazioni</li>
+                        <li>VM illimitate</li>
+                        <li>Funzionalità avanzate</li>
+                        <li>Storage Spaces Direct</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>1.4 Ruoli e Funzionalità</h3>
+            <div class="highlight-box">
+                <h5>Ruoli Comuni:</h5>
+                <ul>
+                    <li><strong>Active Directory Domain Services (AD DS):</strong> Gestione domini</li>
+                    <li><strong>DNS Server:</strong> Risoluzione nomi</li>
+                    <li><strong>DHCP Server:</strong> Assegnazione IP automatica</li>
+                    <li><strong>File Server:</strong> Condivisione file</li>
+                    <li><strong>Web Server (IIS):</strong> Hosting siti web</li>
+                    <li><strong>Hyper-V:</strong> Virtualizzazione</li>
+                    <li><strong>Remote Desktop Services:</strong> Desktop remoto</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">2. Domini e Client</h2>
+            
+            <h3>2.1 Cos'è un Dominio</h3>
+            <p>Un dominio è una rete di computer gestita centralmente tramite Active Directory, dove un server (Domain Controller) autentica utenti e gestisce risorse.</p>
+
+            <h3>2.2 Active Directory Domain Services (AD DS)</h3>
+            <p>AD DS è il servizio directory di Microsoft che gestisce:</p>
+            <ul class="features-list">
+                <li><strong>Utenti e Gruppi:</strong> Gestione centralizzata account</li>
+                <li><strong>Computer:</strong> Registrazione e gestione PC</li>
+                <li><strong>Politiche:</strong> Group Policy per configurazione</li>
+                <li><strong>Risorse:</strong> Condivisioni, stampanti, applicazioni</li>
+            </ul>
+
+            <h3>2.3 Componenti Active Directory</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Componente</th>
+                        <th>Descrizione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Domain Controller (DC)</strong></td>
+                        <td>Server che gestisce il dominio</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Forest</strong></td>
+                        <td>Raccolta di domini correlati</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Domain</strong></td>
+                        <td>Raggruppamento logico di oggetti</td>
+                    </tr>
+                    <tr>
+                        <td><strong>OU (Organizational Unit)</strong></td>
+                        <td>Contenitore per organizzare oggetti</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Group Policy</strong></td>
+                        <td>Politiche di configurazione centralizzate</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2.4 Client Windows e Join al Dominio</h3>
+            <h4>Processo di Join</h4>
+            <ol>
+                <li>Verifica connettività al Domain Controller</li>
+                <li>Accesso con credenziali amministratore dominio</li>
+                <li>Configurazione DNS per risolvere nome dominio</li>
+                <li>Join tramite Impostazioni → Sistema → Informazioni</li>
+                <li>Riavvio richiesto</li>
+            </ol>
+
+            <h4>Vantaggi del Join al Dominio</h4>
+            <ul class="features-list">
+                <li>Accesso centralizzato con credenziali dominio</li>
+                <li>Applicazione automatica Group Policy</li>
+                <li>Accesso a risorse condivise</li>
+                <li>Gestione centralizzata software</li>
+                <li>Sicurezza migliorata</li>
+            </ul>
+
+            <h3>2.5 Group Policy</h3>
+            <p>Le Group Policy permettono di configurare centralmente computer e utenti nel dominio:</p>
+            <div class="highlight-box">
+                <h5>Esempi di Policy Comuni:</h5>
+                <ul>
+                    <li>Password policies (lunghezza, complessità)</li>
+                    <li>Restrizioni software</li>
+                    <li>Configurazione desktop</li>
+                    <li>Mappatura unità di rete</li>
+                    <li>Installazione software automatica</li>
+                    <li>Configurazione firewall</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">3. RAID (Redundant Array of Independent Disks)</h2>
+            
+            <h3>3.1 Cos'è il RAID</h3>
+            <p>Il RAID combina più dischi fisici in un'unica unità logica per migliorare prestazioni, affidabilità o entrambe.</p>
+
+            <h3>3.2 Livelli RAID Comuni</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Livello</th>
+                        <th>Dischi Min</th>
+                        <th>Ridondanza</th>
+                        <th>Prestazioni</th>
+                        <th>Uso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>RAID 0</strong></td>
+                        <td>2</td>
+                        <td>Nessuna</td>
+                        <td>Massima</td>
+                        <td>Gaming, editing (non critico)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>RAID 1</strong></td>
+                        <td>2</td>
+                        <td>Mirroring</td>
+                        <td>Media</td>
+                        <td>Backup, sistemi critici</td>
+                    </tr>
+                    <tr>
+                        <td><strong>RAID 5</strong></td>
+                        <td>3</td>
+                        <td>Parity distribuita</td>
+                        <td>Buona</td>
+                        <td>File server, database</td>
+                    </tr>
+                    <tr>
+                        <td><strong>RAID 6</strong></td>
+                        <td>4</td>
+                        <td>Doppia parity</td>
+                        <td>Buona</td>
+                        <td>Ambienti critici</td>
+                    </tr>
+                    <tr>
+                        <td><strong>RAID 10</strong></td>
+                        <td>4</td>
+                        <td>Mirroring + Stripe</td>
+                        <td>Eccellente</td>
+                        <td>Database, applicazioni critiche</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>3.3 RAID Hardware vs Software</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>RAID Hardware</h4>
+                    <ul>
+                        <li>Controller dedicato</li>
+                        <li>Migliori prestazioni</li>
+                        <li>Costo maggiore</li>
+                        <li>Cache dedicata</li>
+                        <li>Hot-swap supportato</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>RAID Software</h4>
+                    <ul>
+                        <li>Gestito da OS</li>
+                        <li>Costo contenuto</li>
+                        <li>Prestazioni inferiori</li>
+                        <li>Windows Storage Spaces</li>
+                        <li>Linux mdadm</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>3.4 Storage Spaces (Windows)</h3>
+            <p>Storage Spaces è la tecnologia Microsoft per creare array di storage virtualizzati:</p>
+            <ul class="features-list">
+                <li>Creazione pool di storage</li>
+                <li>Spazi virtuali con resilienza</li>
+                <li>Mirroring e parity</li>
+                <li>Thin provisioning</li>
+                <li>Integrazione con Windows Server</li>
+            </ul>
+
+            <h2 class="section-title">4. Virtualizzazione Server</h2>
+            
+            <h3>4.1 Hyper-V</h3>
+            <p>Hyper-V è l'hypervisor di Microsoft integrato in Windows Server:</p>
+            
+            <h4>Caratteristiche Hyper-V</h4>
+            <ul class="features-list">
+                <li>Virtualizzazione Type 1 (bare metal)</li>
+                <li>Supporto fino a 2048 VM per host</li>
+                <li>Live Migration</li>
+                <li>Storage Migration</li>
+                <li>Replica Hyper-V</li>
+                <li>Nested Virtualization</li>
+            </ul>
+
+            <h3>4.2 VMware vSphere</h3>
+            <p>vSphere è la piattaforma di virtualizzazione enterprise di VMware:</p>
+            <ul class="features-list">
+                <li><strong>ESXi:</strong> Hypervisor Type 1</li>
+                <li><strong>vCenter:</strong> Gestione centralizzata</li>
+                <li><strong>vMotion:</strong> Live migration</li>
+                <li><strong>HA (High Availability):</strong> Ridondanza automatica</li>
+                <li><strong>DRS:</strong> Distribuzione automatica risorse</li>
+            </ul>
+
+            <h3>4.3 Container e Orchestrazione</h3>
+            <h4>Docker</h4>
+            <p>Piattaforma container per applicazioni:</p>
+            <ul class="features-list">
+                <li>Più leggero delle VM</li>
+                <li>Avvio rapido</li>
+                <li>Isolamento applicazioni</li>
+                <li>Portabilità cross-platform</li>
+            </ul>
+
+            <h4>Kubernetes (2026)</h4>
+            <p>Sistema di orchestrazione container:</p>
+            <ul class="features-list">
+                <li>Gestione automatica container</li>
+                <li>Scaling automatico</li>
+                <li>Load balancing</li>
+                <li>Self-healing</li>
+                <li>Standard de facto per container</li>
+            </ul>
+
+            <h2 class="section-title">5. Backup e Disaster Recovery</h2>
+            
+            <h3>5.1 Strategie di Backup</h3>
+            <div class="highlight-box">
+                <h5>Regola 3-2-1:</h5>
+                <ul>
+                    <li><strong>3 copie</strong> dei dati (originale + 2 backup)</li>
+                    <li><strong>2 supporti</strong> diversi (es. disco + cloud)</li>
+                    <li><strong>1 copia</strong> off-site</li>
+                </ul>
+            </div>
+
+            <h3>5.2 Tipi di Backup</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Descrizione</th>
+                        <th>Vantaggi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Full</strong></td>
+                        <td>Backup completo</td>
+                        <td>Ripristino rapido</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Incremental</strong></td>
+                        <td>Solo modifiche dall'ultimo backup</td>
+                        <td>Velocità, spazio</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Differential</strong></td>
+                        <td>Modifiche dall'ultimo full</td>
+                        <td>Bilanciamento</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Snapshot</strong></td>
+                        <td>Istantanea punto nel tempo</td>
+                        <td>Rapido, frequente</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>5.3 Soluzioni Backup (2026)</h3>
+            <ul class="features-list">
+                <li><strong>Windows Server Backup:</strong> Integrato Windows Server</li>
+                <li><strong>Veeam Backup:</strong> Soluzione enterprise</li>
+                <li><strong>Acronis:</strong> Backup completo sistema</li>
+                <li><strong>Azure Backup:</strong> Cloud backup Microsoft</li>
+                <li><strong>Bacula:</strong> Open source enterprise</li>
+            </ul>
+
+            <h2 class="section-title">6. Monitoring e Gestione</h2>
+            
+            <h3>6.1 Strumenti di Monitoring</h3>
+            <ul class="features-list">
+                <li><strong>Windows Admin Center:</strong> Gestione moderna server</li>
+                <li><strong>System Center:</strong> Suite gestione Microsoft</li>
+                <li><strong>Nagios:</strong> Monitoring open source</li>
+                <li><strong>PRTG:</strong> Monitoring rete e server</li>
+                <li><strong>Zabbix:</strong> Monitoring enterprise</li>
+            </ul>
+
+            <h3>6.2 Performance Tuning</h3>
+            <div class="highlight-box">
+                <h5>Ottimizzazioni Comuni:</h5>
+                <ul>
+                    <li>Monitoraggio CPU, RAM, disco, rete</li>
+                    <li>Ottimizzazione database</li>
+                    <li>Gestione memoria virtuale</li>
+                    <li>Disabilitazione servizi non necessari</li>
+                    <li>Aggiornamenti regolari</li>
+                </ul>
+            </div>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-check-circle"></i> Riepilogo Modulo</h5>
+                <p>Hai completato il modulo su Server e Infrastruttura. Hai appreso:</p>
+                <ul>
+                    <li>Windows Server e ruoli</li>
+                    <li>Active Directory e domini</li>
+                    <li>Gestione client nel dominio</li>
+                    <li>RAID e storage</li>
+                    <li>Virtualizzazione server</li>
+                    <li>Backup e disaster recovery</li>
+                    <li>Monitoring e gestione infrastruttura</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center my-4">
+            <a href="../index.html" class="btn btn-success">
+                <i class="bi bi-arrow-left"></i> Torna all'Indice
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

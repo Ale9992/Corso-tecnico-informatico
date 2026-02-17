@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Device Management - Corso Tecnico Informatico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #6f42c1;">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="module-header" style="background: linear-gradient(135deg, #6f42c1 0%, #5a32a3 100%);">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb text-white">
+                    <li class="breadcrumb-item"><a href="../index.html" class="text-white">Home</a></li>
+                    <li class="breadcrumb-item active text-white" aria-current="page">Mobile Device Management</li>
+                </ol>
+            </nav>
+            <h1><i class="bi bi-phone"></i> Mobile Device Management</h1>
+            <p class="lead">Gestione e supporto di dispositivi mobili iOS, Android e Windows Mobile</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="module-content">
+            <div class="alert alert-info">
+                <h5><i class="bi bi-info-circle"></i> Modulo Nuovo 2026</h5>
+                <p>Questo modulo è stato aggiunto per rispondere alle esigenze del mercato moderno dove il supporto IT include sempre più dispositivi mobili oltre ai PC tradizionali.</p>
+            </div>
+
+            <h2 class="section-title">1. Introduzione al Mobile Device Management</h2>
+            
+            <h3>1.1 Cos'è il MDM</h3>
+            <p>Il Mobile Device Management (MDM) è una soluzione software che permette di gestire, monitorare e proteggere dispositivi mobili utilizzati in ambiente aziendale.</p>
+            
+            <div class="highlight-box">
+                <h5>Vantaggi del MDM:</h5>
+                <ul>
+                    <li><strong>Sicurezza:</strong> Applicazione policy di sicurezza centralizzate</li>
+                    <li><strong>Conformità:</strong> Garantisce conformità alle policy aziendali</li>
+                    <li><strong>Gestione remota:</strong> Configurazione e aggiornamento da remoto</li>
+                    <li><strong>Inventario:</strong> Tracciamento di tutti i dispositivi</li>
+                    <li><strong>Supporto:</strong> Troubleshooting e assistenza remota</li>
+                </ul>
+            </div>
+
+            <h3>1.2 Modelli di Gestione</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Modello</th>
+                        <th>Descrizione</th>
+                        <th>Uso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Corporate Owned</strong></td>
+                        <td>Dispositivi di proprietà aziendale</td>
+                        <td>Controllo completo</td>
+                    </tr>
+                    <tr>
+                        <td><strong>BYOD</strong><br>(Bring Your Own Device)</td>
+                        <td>Dispositivi personali utilizzati per lavoro</td>
+                        <td>Separazione dati personali/lavoro</td>
+                    </tr>
+                    <tr>
+                        <td><strong>COPE</strong><br>(Corporate Owned, Personally Enabled)</td>
+                        <td>Dispositivi aziendali con uso personale limitato</td>
+                        <td>Bilanciamento controllo/flessibilità</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 class="section-title">2. Gestione Dispositivi iOS</h2>
+            
+            <h3>2.1 Apple Business Manager</h3>
+            <p>Piattaforma Apple per gestione dispositivi aziendali:</p>
+            <ul class="features-list">
+                <li>Registrazione dispositivi Apple</li>
+                <li>Assegnazione a utenti o gruppi</li>
+                <li>Gestione app e licenze</li>
+                <li>Configurazione automatica</li>
+            </ul>
+
+            <h3>2.2 Configurazione Profili iOS</h3>
+            <h4>Tipi di Profili:</h4>
+            <ul class="features-list">
+                <li><strong>Configuration Profiles:</strong> Impostazioni sistema e app</li>
+                <li><strong>Enrollment Profiles:</strong> Registrazione dispositivi</li>
+                <li><strong>App Configuration:</strong> Configurazione app specifiche</li>
+                <li><strong>Restrictions:</strong> Limitazioni sicurezza</li>
+            </ul>
+
+            <h3>2.3 Jamf Pro / Jamf Now</h3>
+            <p>Soluzione MDM leader per dispositivi Apple:</p>
+            <div class="highlight-box">
+                <h5>Funzionalità Jamf:</h5>
+                <ul>
+                    <li>Deployment automatico app</li>
+                    <li>Configurazione remota</li>
+                    <li>Inventory management</li>
+                    <li>Security policies</li>
+                    <li>Remote wipe</li>
+                </ul>
+            </div>
+
+            <h3>2.4 Troubleshooting iOS</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Problema</th>
+                        <th>Causa Possibile</th>
+                        <th>Soluzione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Profilo non installa</td>
+                        <td>Certificato scaduto, dispositivo non registrato</td>
+                        <td>Verifica certificati, re-registrazione</td>
+                    </tr>
+                    <tr>
+                        <td>App non si installa</td>
+                        <td>Licenza mancante, VPP non configurato</td>
+                        <td>Verifica licenze VPP</td>
+                    </tr>
+                    <tr>
+                        <td>Wi-Fi non si connette</td>
+                        <td>Profilo Wi-Fi errato</td>
+                        <td>Ricreare profilo Wi-Fi</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 class="section-title">3. Gestione Dispositivi Android</h2>
+            
+            <h3>3.1 Android Enterprise</h3>
+            <p>Programma Google per gestione dispositivi Android aziendali:</p>
+            <ul class="features-list">
+                <li><strong>Android Enterprise Recommended:</strong> Dispositivi certificati</li>
+                <li><strong>Work Profile:</strong> Separazione dati personali/lavoro</li>
+                <li><strong>Fully Managed:</strong> Controllo completo dispositivo</li>
+                <li><strong>Dedicated Devices:</strong> Dispositivi per uso specifico</li>
+            </ul>
+
+            <h3>3.2 Google Workspace (ex G Suite)</h3>
+            <p>Suite Google per gestione dispositivi Android:</p>
+            <div class="highlight-box">
+                <h5>Funzionalità:</h5>
+                <ul>
+                    <li>Mobile Device Management integrato</li>
+                    <li>Policy sicurezza</li>
+                    <li>App management</li>
+                    <li>Remote wipe</li>
+                    <li>Location tracking</li>
+                </ul>
+            </div>
+
+            <h3>3.3 Microsoft Intune per Android</h3>
+            <p>Soluzione Microsoft per gestione Android:</p>
+            <ul class="features-list">
+                <li>Integrazione con Azure AD</li>
+                <li>Conditional Access</li>
+                <li>App protection policies</li>
+                <li>Compliance policies</li>
+            </ul>
+
+            <h3>3.4 Troubleshooting Android</h3>
+            <ul class="features-list">
+                <li><strong>Device non si registra:</strong> Verifica account Google Workspace</li>
+                <li><strong>Work Profile non appare:</strong> Reinstallare app Android Enterprise</li>
+                <li><strong>App non installa:</strong> Verifica Google Play for Work</li>
+                <li><strong>Policy non applicate:</strong> Verifica compliance device</li>
+            </ul>
+
+            <h2 class="section-title">4. Microsoft Intune (MDM Unificato)</h2>
+            
+            <h3>4.1 Panoramica Intune</h3>
+            <p>Microsoft Intune è una soluzione MDM cloud-based che gestisce dispositivi Windows, iOS, Android e macOS.</p>
+
+            <h3>4.2 Funzionalità Principali</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Funzionalità</th>
+                        <th>Descrizione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Device Enrollment</strong></td>
+                        <td>Registrazione dispositivi automatica o manuale</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Compliance Policies</strong></td>
+                        <td>Policy per garantire conformità dispositivi</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Configuration Profiles</strong></td>
+                        <td>Configurazione impostazioni dispositivo</td>
+                    </tr>
+                    <tr>
+                        <td><strong>App Protection Policies</strong></td>
+                        <td>Protezione dati app senza gestire dispositivo</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Conditional Access</strong></td>
+                        <td>Accesso condizionale basato su compliance</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>4.3 Configurazione Base Intune</h3>
+            <div class="code-block">
+                <strong>Passi Base:</strong><br>
+                1. Configurare Azure AD<br>
+                2. Abilitare Intune in Azure Portal<br>
+                3. Creare gruppi di utenti<br>
+                4. Configurare enrollment<br>
+                5. Creare compliance policies<br>
+                6. Creare configuration profiles<br>
+                7. Assegnare a gruppi
+            </div>
+
+            <h2 class="section-title">5. BYOD (Bring Your Own Device)</h2>
+            
+            <h3>5.1 Sfide BYOD</h3>
+            <ul class="features-list">
+                <li>Separazione dati personali e aziendali</li>
+                <li>Sicurezza su dispositivi non aziendali</li>
+                <li>Compliance e regolamentazioni</li>
+                <li>Supporto varietà dispositivi</li>
+            </ul>
+
+            <h3>5.2 Best Practices BYOD</h3>
+            <div class="highlight-box">
+                <h5>Raccomandazioni:</h5>
+                <ul>
+                    <li>Implementare Work Profile separato</li>
+                    <li>Richiedere autenticazione forte (MFA)</li>
+                    <li>App protection policies</li>
+                    <li>Acceptable Use Policy chiara</li>
+                    <li>Remote wipe solo dati aziendali</li>
+                    <li>Monitoring e auditing</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">6. App Management</h2>
+            
+            <h3>6.1 Distribuzione App</h3>
+            <p>Metodi per distribuire app aziendali:</p>
+            <ul class="features-list">
+                <li><strong>Public App Stores:</strong> App Store, Google Play</li>
+                <li><strong>Volume Purchase Programs:</strong> VPP Apple, Google Play for Work</li>
+                <li><strong>Enterprise App Stores:</strong> Store aziendali privati</li>
+                <li><strong>Side-loading:</strong> Installazione diretta APK/IPA</li>
+            </ul>
+
+            <h3>6.2 App Wrapping</h3>
+            <p>Tecnologia per aggiungere policy sicurezza a app esistenti senza modificare codice:</p>
+            <ul class="features-list">
+                <li>Microsoft Intune App Wrapping Tool</li>
+                <li>VMware Workspace ONE</li>
+                <li>Protezione dati app</li>
+                <li>Prevenzione copia/incolla</li>
+            </ul>
+
+            <h2 class="section-title">7. Sicurezza Mobile</h2>
+            
+            <h3>7.1 Threat Landscape Mobile</h3>
+            <ul class="features-list">
+                <li>Malware mobile</li>
+                <li>Phishing via SMS/Email</li>
+                <li>App malicious</li>
+                <li>Jailbreak/Root detection</li>
+                <li>Data leakage</li>
+            </ul>
+
+            <h3>7.2 Security Policies</h3>
+            <div class="highlight-box">
+                <h5>Policy Essenziali:</h5>
+                <ul>
+                    <li><strong>Password Policy:</strong> Complessità, scadenza</li>
+                    <li><strong>Biometric Authentication:</strong> Face ID, Touch ID, Fingerprint</li>
+                    <li><strong>Encryption:</strong> Dati at rest e in transit</li>
+                    <li><strong>Jailbreak/Root Detection:</strong> Blocca dispositivi compromessi</li>
+                    <li><strong>App Restrictions:</strong> Blacklist/Whitelist app</li>
+                    <li><strong>Network Restrictions:</strong> VPN obbligatoria</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">8. Troubleshooting Comune</h2>
+            
+            <h3>8.1 Problemi Comuni</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Problema</th>
+                        <th>Piattaforma</th>
+                        <th>Soluzione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Dispositivo non si registra</td>
+                        <td>Tutte</td>
+                        <td>Verifica account, rete, certificati</td>
+                    </tr>
+                    <tr>
+                        <td>Policy non applicate</td>
+                        <td>Tutte</td>
+                        <td>Sync forzato, re-registrazione</td>
+                    </tr>
+                    <tr>
+                        <td>App non si installa</td>
+                        <td>iOS</td>
+                        <td>Verifica VPP, licenze</td>
+                    </tr>
+                    <tr>
+                        <td>Work Profile non appare</td>
+                        <td>Android</td>
+                        <td>Reinstallare Android Enterprise</td>
+                    </tr>
+                    <tr>
+                        <td>Email non si configura</td>
+                        <td>Tutte</td>
+                        <td>Verifica profilo email, autenticazione</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>8.2 Strumenti Diagnostica</h3>
+            <ul class="features-list">
+                <li><strong>Intune Troubleshooting:</strong> Logs e report Intune</li>
+                <li><strong>Apple Configurator:</strong> Per iOS</li>
+                <li><strong>ADB (Android Debug Bridge):</strong> Per Android</li>
+                <li><strong>MDM Logs:</strong> Log specifici piattaforma</li>
+            </ul>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-check-circle"></i> Riepilogo Modulo</h5>
+                <p>Hai completato il modulo su Mobile Device Management. Hai appreso:</p>
+                <ul>
+                    <li>Fondamenti MDM e modelli di gestione</li>
+                    <li>Gestione dispositivi iOS con Jamf e Apple Business Manager</li>
+                    <li>Gestione dispositivi Android con Android Enterprise</li>
+                    <li>Microsoft Intune per gestione unificata</li>
+                    <li>BYOD e best practices</li>
+                    <li>App management e distribuzione</li>
+                    <li>Sicurezza mobile</li>
+                    <li>Troubleshooting comune</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center my-4">
+            <a href="../index.html" class="btn" style="background-color: #6f42c1; color: white;">
+                <i class="bi bi-arrow-left"></i> Torna all'Indice
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

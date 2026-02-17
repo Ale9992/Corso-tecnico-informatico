@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modulo 26: Firewall e Sicurezza di Rete - Corso Tecnico Informatico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="module-header" style="background: linear-gradient(135deg, #dc3545 0%, #a02636 100%);">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb text-white">
+                    <li class="breadcrumb-item"><a href="../index.html" class="text-white">Home</a></li>
+                    <li class="breadcrumb-item active text-white" aria-current="page">Modulo 26: Firewall e Sicurezza di Rete</li>
+                </ol>
+            </nav>
+            <h1><i class="bi bi-shield-fill-check"></i> Modulo 26: Firewall e Sicurezza di Rete</h1>
+            <p class="lead">Durata: 2-3 ore | Tipologie firewall, ACL, minacce di rete e best practices</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="module-content">
+            <div class="alert alert-info">
+                <h5><i class="bi bi-info-circle"></i> Obiettivi del Modulo</h5>
+                <p class="mb-0">Al termine di questo modulo sarai in grado di comprendere le diverse tipologie di firewall, le minacce di rete, le ACL e le best practices per la sicurezza di rete.</p>
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-exclamation-triangle"></i> 1. Minacce di Rete</h2>
+            
+            <h3><i class="bi bi-shield-x text-danger"></i> 1.1 Minacce Esterne</h3>
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <div class="card border-danger h-100">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0"><i class="bi bi-bug"></i> Minacce Esterne</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul class="features-list">
+                                <li><strong>Malware:</strong> Virus, trojan, ransomware</li>
+                                <li><strong>Phishing:</strong> Email/SMS fraudolenti</li>
+                                <li><strong>DDoS:</strong> Attacchi denial of service</li>
+                                <li><strong>Man-in-the-Middle:</strong> Intercettazione traffico</li>
+                                <li><strong>Password Attacks:</strong> Brute force, dictionary</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-warning h-100">
+                        <div class="card-header bg-warning text-dark">
+                            <h5 class="mb-0"><i class="bi bi-person-badge"></i> Minacce Interne</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul class="features-list">
+                                <li><strong>Accesso non autorizzato:</strong> Credenziali compromesse</li>
+                                <li><strong>Data leakage:</strong> Fuga dati</li>
+                                <li><strong>Dispositivi non autorizzati:</strong> BYOD non gestiti</li>
+                                <li><strong>Errori umani:</strong> Configurazioni errate</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-shield-check"></i> 2. Best Practices Sicurezza di Rete</h2>
+            
+            <div class="highlight-box">
+                <h5><i class="bi bi-list-check"></i> Principi Base Sicurezza Rete:</h5>
+                <ul>
+                    <li><strong>Defense in Depth:</strong> Multipli livelli di sicurezza</li>
+                    <li><strong>Least Privilege:</strong> Accesso minimo necessario</li>
+                    <li><strong>Network Segmentation:</strong> Dividere rete in zone</li>
+                    <li><strong>Access Control:</strong> Controllo accessi rigoroso</li>
+                    <li><strong>Monitoring:</strong> Monitoraggio continuo</li>
+                    <li><strong>Updates:</strong> Aggiornamenti regolari</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-fire"></i> 3. Firewall: Tipologie Approfondite</h2>
+            
+            <h3><i class="bi bi-info-circle text-primary"></i> 3.1 Panoramica Firewall</h3>
+            <p>I firewall sono dispositivi o software che filtrano il traffico di rete basandosi su regole di sicurezza. Hanno evoluto attraverso diverse generazioni.</p>
+
+            <h3><i class="bi bi-1-circle text-primary"></i> 3.2 Packet Filtering Firewall (Prima Generazione)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="bi bi-filter"></i> Packet Filtering</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Il tipo più basilare di firewall, esamina ogni pacchetto individualmente.</p>
+                    
+                    <h6><i class="bi bi-gear"></i> Come Funziona:</h6>
+                    <ul>
+                        <li>Analizza header pacchetti (IP sorgente/destinazione, porta, protocollo)</li>
+                        <li>Applica regole stateless (non ricorda connessioni precedenti)</li>
+                        <li>Permette o nega basandosi su regole</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-check-circle text-success"></i> Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Molto veloce</li>
+                        <li>✅ Basso overhead</li>
+                        <li>✅ Economico</li>
+                        <li>✅ Trasparente agli utenti</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-exclamation-triangle text-warning"></i> Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Non ispeziona contenuto pacchetti</li>
+                        <li>⚠️ Vulnerabile a IP spoofing</li>
+                        <li>⚠️ Non tiene traccia dello stato connessioni</li>
+                        <li>⚠️ Difficile configurare regole complesse</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-lightbulb"></i> Uso:</h6>
+                    <p>Router base, prima linea di difesa, reti semplici</p>
+                </div>
+            </div>
+
+            <h3><i class="bi bi-2-circle text-info"></i> 3.3 Circuit-Level Gateway (Seconda Generazione)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="bi bi-diagram-2"></i> Circuit-Level Gateway</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Opera a livello sessione, verifica validità connessioni TCP.</p>
+                    
+                    <h6><i class="bi bi-gear"></i> Come Funziona:</h6>
+                    <ul>
+                        <li>Monitora handshake TCP (SYN, SYN-ACK, ACK)</li>
+                        <li>Verifica che la sessione sia legittima</li>
+                        <li>Permette traffico solo se sessione valida</li>
+                        <li>Non ispeziona contenuto dati</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-check-circle text-success"></i> Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Nasconde informazioni di rete</li>
+                        <li>✅ Più sicuro di packet filtering</li>
+                        <li>✅ Efficace per connessioni outbound</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-exclamation-triangle text-warning"></i> Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Non ispeziona contenuto</li>
+                        <li>⚠️ Può permettere traffico dannoso</li>
+                        <li>⚠️ Meno comune oggi</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3><i class="bi bi-3-circle text-success"></i> 3.4 Stateful Inspection Firewall (Terza Generazione)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0"><i class="bi bi-diagram-3"></i> Stateful Inspection</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall che tiene traccia dello stato delle connessioni di rete.</p>
+                    
+                    <h6><i class="bi bi-gear"></i> Come Funziona:</h6>
+                    <ul>
+                        <li>Mantiene tabella stato connessioni attive</li>
+                        <li>Ricorda connessioni stabilite</li>
+                        <li>Permette risposte a connessioni outbound senza regole esplicite</li>
+                        <li>Blocca traffico non correlato a connessioni esistenti</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-check-circle text-success"></i> Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Più sicuro di packet filtering</li>
+                        <li>✅ Migliore performance di proxy</li>
+                        <li>✅ Gestisce connessioni dinamiche (FTP, VoIP)</li>
+                        <li>✅ Meno regole necessarie</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-exclamation-triangle text-warning"></i> Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Più lento di packet filtering</li>
+                        <li>⚠️ Consuma più risorse (memoria)</li>
+                        <li>⚠️ Vulnerabile a DoS (troppe connessioni)</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-lightbulb"></i> Uso:</h6>
+                    <p>Standard per firewall moderni, reti aziendali</p>
+                    
+                    <h6><i class="bi bi-code-square"></i> Esempio:</h6>
+                    <div class="code-block">
+                        PC interno → Firewall → Internet<br>
+                        Firewall ricorda: "PC ha fatto richiesta a server web"<br>
+                        Risposta server → Firewall la permette automaticamente<br>
+                        Traffico non correlato → Bloccato
+                    </div>
+                </div>
+            </div>
+
+            <h3><i class="bi bi-4-circle text-warning"></i> 3.5 Application Layer Firewall / Proxy Firewall</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0"><i class="bi bi-layers"></i> Application Layer / Proxy</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall che opera a livello applicazione, agisce come intermediario tra client e server.</p>
+                    
+                    <h6><i class="bi bi-gear"></i> Come Funziona:</h6>
+                    <ul>
+                        <li>Termina connessioni (client si connette a proxy, proxy si connette a server)</li>
+                        <li>Ispeziona contenuto completo (non solo header)</li>
+                        <li>Può filtrare contenuto specifico applicazioni</li>
+                        <li>Può cacheare contenuti</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-list"></i> Tipi:</h6>
+                    <ul>
+                        <li><strong>Forward Proxy:</strong> Per client (outbound)</li>
+                        <li><strong>Reverse Proxy:</strong> Per server (inbound)</li>
+                        <li><strong>Application-Specific:</strong> HTTP proxy, FTP proxy, etc.</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-check-circle text-success"></i> Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Ispezione approfondita contenuto</li>
+                        <li>✅ Nasconde IP interni</li>
+                        <li>✅ Filtraggio granulare applicazioni</li>
+                        <li>✅ Può bloccare contenuti specifici</li>
+                        <li>✅ Logging dettagliato</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-exclamation-triangle text-warning"></i> Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Più lento (processa ogni pacchetto)</li>
+                        <li>⚠️ Maggiore overhead</li>
+                        <li>⚠️ Può essere bottleneck</li>
+                        <li>⚠️ Non supporta tutte le applicazioni</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-lightbulb"></i> Uso:</h6>
+                    <p>Ambienti che richiedono controllo granulare, web filtering, caching</p>
+                </div>
+            </div>
+
+            <h3><i class="bi bi-5-circle text-danger"></i> 3.6 Next-Generation Firewall (NGFW) - Quarta Generazione</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0"><i class="bi bi-shield-fill"></i> Next-Generation Firewall (NGFW)</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall avanzato che combina funzionalità tradizionali con tecnologie moderne (2026 standard).</p>
+                    
+                    <h6><i class="bi bi-list-check"></i> Funzionalità Avanzate:</h6>
+                    <ul>
+                        <li><strong>Deep Packet Inspection (DPI):</strong> Ispezione approfondita contenuto</li>
+                        <li><strong>Intrusion Prevention System (IPS):</strong> Blocca attacchi attivamente</li>
+                        <li><strong>Application Awareness:</strong> Identifica applicazioni specifiche</li>
+                        <li><strong>SSL/TLS Inspection:</strong> Decripta e ispeziona traffico criptato</li>
+                        <li><strong>Threat Intelligence:</strong> Integrazione con feed minacce</li>
+                        <li><strong>Identity Awareness:</strong> Filtraggio basato su utente</li>
+                        <li><strong>URL Filtering:</strong> Blocca categorie siti web</li>
+                        <li><strong>Antivirus Integration:</strong> Scansione malware integrata</li>
+                        <li><strong>Sandboxing:</strong> Test file sospetti in ambiente isolato</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-check-circle text-success"></i> Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Protezione completa e integrata</li>
+                        <li>✅ Gestione centralizzata sicurezza</li>
+                        <li>✅ Visibilità completa traffico</li>
+                        <li>✅ Protezione avanzata minacce</li>
+                        <li>✅ Compliance facilitata</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-exclamation-triangle text-warning"></i> Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Costoso</li>
+                        <li>⚠️ Complesso da configurare</li>
+                        <li>⚠️ Richiede competenze avanzate</li>
+                        <li>⚠️ Può impattare performance</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-building"></i> Vendor Principali (2026):</h6>
+                    <ul>
+                        <li><strong>Palo Alto Networks:</strong> Leader NGFW</li>
+                        <li><strong>Fortinet FortiGate:</strong> Unified Threat Management</li>
+                        <li><strong>Cisco ASA/Firepower:</strong> Soluzione enterprise</li>
+                        <li><strong>Check Point:</strong> NGFW avanzato</li>
+                        <li><strong>SonicWall:</strong> SMB e enterprise</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3><i class="bi bi-cloud text-secondary"></i> 3.7 Cloud Firewall / Firewall-as-a-Service (FaaS)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-secondary text-white">
+                    <h5 class="mb-0"><i class="bi bi-cloud"></i> Cloud Firewall</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall ospitato nel cloud, gestito come servizio.</p>
+                    
+                    <h6><i class="bi bi-list-check"></i> Caratteristiche:</h6>
+                    <ul>
+                        <li>Scalabilità automatica</li>
+                        <li>Gestione centralizzata</li>
+                        <li>Protezione distribuita</li>
+                        <li>Pay-per-use</li>
+                        <li>Aggiornamenti automatici</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-lightbulb"></i> Uso:</h6>
+                    <p>Protezione cloud resources, filiali remote, SD-WAN</p>
+                    
+                    <h6><i class="bi bi-building"></i> Esempi:</h6>
+                    <ul>
+                        <li>AWS Network Firewall</li>
+                        <li>Azure Firewall</li>
+                        <li>Google Cloud Firewall</li>
+                        <li>Zscaler Cloud Firewall</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3><i class="bi bi-globe text-dark"></i> 3.8 Web Application Firewall (WAF)</h3>
+            <div class="card mb-4">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0"><i class="bi bi-globe"></i> WAF</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Definizione:</strong> Firewall specializzato per proteggere applicazioni web.</p>
+                    
+                    <h6><i class="bi bi-shield-exclamation"></i> Protegge da:</h6>
+                    <ul>
+                        <li>SQL Injection</li>
+                        <li>Cross-Site Scripting (XSS)</li>
+                        <li>Cross-Site Request Forgery (CSRF)</li>
+                        <li>DDoS applicazione</li>
+                        <li>Bot maliziosi</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-list"></i> Tipi:</h6>
+                    <ul>
+                        <li><strong>Network-based WAF:</strong> Hardware appliance</li>
+                        <li><strong>Host-based WAF:</strong> Software sul server</li>
+                        <li><strong>Cloud-based WAF:</strong> Servizio cloud</li>
+                    </ul>
+                    
+                    <h6><i class="bi bi-building"></i> Esempi:</h6>
+                    <ul>
+                        <li>Cloudflare WAF</li>
+                        <li>AWS WAF</li>
+                        <li>Imperva WAF</li>
+                        <li>ModSecurity (open source)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-list-check"></i> 4. Regole Firewall Base</h2>
+            
+            <div class="code-block">
+                <strong>Esempio Regole Base:</strong><br><br>
+                
+                1. <strong>Default Deny:</strong> Blocca tutto di default<br>
+                2. <strong>Permetti HTTP/HTTPS:</strong> Porta 80, 443 in uscita<br>
+                3. <strong>Permetti DNS:</strong> Porta 53 UDP/TCP<br>
+                4. <strong>Blocca porte comuni:</strong> 23 (Telnet), 135-139 (NetBIOS)<br>
+                5. <strong>Permetti SSH:</strong> Porta 22 (solo da IP autorizzati)<br>
+                6. <strong>Blocca ICMP:</strong> Ping da esterni (opzionale)
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-clipboard-check"></i> 5. Access Control Lists (ACL) Base</h2>
+            
+            <p>Le ACL sono liste di regole che controllano il traffico di rete. <strong>Nota:</strong> Configurazione avanzata ACL è argomento CCNA, qui solo concetti base.</p>
+            
+            <div class="highlight-box">
+                <h5><i class="bi bi-list"></i> Tipi ACL:</h5>
+                <ul>
+                    <li><strong>Standard ACL:</strong> Filtra solo su IP sorgente</li>
+                    <li><strong>Extended ACL:</strong> Filtra su IP sorgente/destinazione, porta, protocollo</li>
+                </ul>
+                
+                <h5 class="mt-3"><i class="bi bi-diagram-3"></i> Logica ACL:</h5>
+                <ul>
+                    <li>Le regole sono processate in ordine</li>
+                    <li>Prima corrispondenza vince</li>
+                    <li>Se nessuna corrispondenza: deny (implicito)</li>
+                </ul>
+            </div>
+
+            <div class="alert alert-info">
+                <strong><i class="bi bi-info-circle"></i> Esempio Concettuale ACL:</strong><br>
+                Se ACL dice: "Permetti 192.168.1.0/24, nega tutto il resto"<br>
+                Il traffico da 192.168.1.x passa, tutto il resto è bloccato.
+            </div>
+
+            <h2 class="section-title"><i class="bi bi-table"></i> 6. Confronto Tipologie Firewall</h2>
+            
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Livello OSI</th>
+                        <th>Sicurezza</th>
+                        <th>Performance</th>
+                        <th>Costo</th>
+                        <th>Uso Tipico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Packet Filtering</strong></td>
+                        <td>3 (Rete)</td>
+                        <td>Bassa</td>
+                        <td>Molto Alta</td>
+                        <td>Basso</td>
+                        <td>Router base, prima linea</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Circuit-Level</strong></td>
+                        <td>5 (Sessione)</td>
+                        <td>Media</td>
+                        <td>Alta</td>
+                        <td>Basso</td>
+                        <td>Legacy, meno comune</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Stateful</strong></td>
+                        <td>3-4 (Rete-Trasporto)</td>
+                        <td>Media-Alta</td>
+                        <td>Alta</td>
+                        <td>Medio</td>
+                        <td>Standard moderno</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Application/Proxy</strong></td>
+                        <td>7 (Applicazione)</td>
+                        <td>Alta</td>
+                        <td>Media</td>
+                        <td>Medio-Alto</td>
+                        <td>Controllo granulare</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NGFW</strong></td>
+                        <td>Multi-livello</td>
+                        <td>Molto Alta</td>
+                        <td>Media-Alta</td>
+                        <td>Alto</td>
+                        <td>Enterprise, protezione avanzata</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cloud Firewall</strong></td>
+                        <td>Multi-livello</td>
+                        <td>Alta</td>
+                        <td>Alta</td>
+                        <td>Variabile</td>
+                        <td>Cloud, distribuito</td>
+                    </tr>
+                    <tr>
+                        <td><strong>WAF</strong></td>
+                        <td>7 (Applicazione)</td>
+                        <td>Alta (web)</td>
+                        <td>Media-Alta</td>
+                        <td>Medio-Alto</td>
+                        <td>Applicazioni web</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-check-circle"></i> Riepilogo Modulo</h5>
+                <p>Hai completato il Modulo 26: Firewall e Sicurezza di Rete. Hai appreso:</p>
+                <ul>
+                    <li>✅ Minacce di rete (esterne e interne)</li>
+                    <li>✅ Best practices sicurezza di rete</li>
+                    <li>✅ Tipologie firewall approfondite (Packet Filtering, Circuit-Level, Stateful, Application/Proxy, NGFW, Cloud, WAF)</li>
+                    <li>✅ Regole firewall base</li>
+                    <li>✅ Access Control Lists (ACL) base</li>
+                    <li>✅ Confronto tra tipologie firewall</li>
+                </ul>
+                <p class="mt-2"><strong>Moduli Correlati:</strong> 
+                    <a href="19-vpn.html">Modulo 19: VPN</a> | 
+                    <a href="20-accesso-remoto.html">Modulo 20: Accesso Remoto</a> | 
+                    <a href="reti.html">Modulo Reti</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="text-center my-4">
+            <a href="../index.html" class="btn btn-danger">
+                <i class="bi bi-arrow-left"></i> Torna all'Indice
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

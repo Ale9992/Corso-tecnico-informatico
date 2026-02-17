@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corso Tecnico Informatico - Indice Moduli</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="glossario.html">
+                            <i class="bi bi-book"></i> Glossario
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row mb-4">
+            <div class="col-12 text-center">
+                <h1 class="display-4 mb-3">Corso Tecnico Informatico</h1>
+                <p class="lead">Un modulo per argomento — struttura allineata alla documentazione (40 ore)</p>
+                
+                <div class="row justify-content-center mb-4">
+                    <div class="col-md-8">
+                        <div class="input-group input-group-lg">
+                            <span class="input-group-text"><i class="bi bi-search"></i></span>
+                            <input type="text" class="form-control" id="searchInput" placeholder="Cerca nel corso...">
+                            <button class="btn btn-primary" type="button" id="searchBtn">Cerca</button>
+                        </div>
+                        <div id="searchResults" class="mt-3"></div>
+                    </div>
+                </div>
+
+                <div class="row justify-content-center mb-4">
+                    <div class="col-md-10">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-graph-up"></i> Il Tuo Progresso
+                                </h5>
+                                <div class="progress mb-2" style="height: 25px;">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated" 
+                                         role="progressbar" id="courseProgress" style="width: 0%">
+                                        <span id="progressText">0%</span>
+                                    </div>
+                                </div>
+                                <small class="text-muted">
+                                    Moduli completati: <span id="completedModules">0</span> / 24
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <hr class="my-4">
+            </div>
+        </div>
+
+        <!-- PARTE 1 — FONDAMENTI -->
+        <h2 class="h4 text-primary border-bottom border-primary pb-2 mb-3">
+            <i class="bi bi-1-circle"></i> PARTE 1 — FONDAMENTI
+        </h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="concetti-fondamentali">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-book fs-1 text-primary me-3"></i>
+                            <h5 class="card-title mb-0">Concetti Fondamentali</h5>
+                        </div>
+                        <p class="card-text small">Informatica, hardware/software, unità di misura, architettura del calcolatore.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/fondamenti.html" class="btn btn-primary w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="bios-uefi-sistemi-operativi">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-hdd-stack fs-1 text-primary me-3"></i>
+                            <h5 class="card-title mb-0">BIOS, UEFI e Sistemi Operativi</h5>
+                        </div>
+                        <p class="card-text small">Firmware, boot, Windows, Linux, macOS.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/fondamenti.html" class="btn btn-primary w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARTE 2 — HARDWARE E ASSEMBLAGGIO -->
+        <h2 class="h4 text-danger border-bottom border-danger pb-2 mb-3">
+            <i class="bi bi-2-circle"></i> PARTE 2 — HARDWARE E ASSEMBLAGGIO
+        </h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="assemblaggio-computer">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-cpu fs-1 text-danger me-3"></i>
+                            <h5 class="card-title mb-0">Assemblaggio Computer</h5>
+                        </div>
+                        <p class="card-text small">Montaggio PC, componenti, compatibilità, primo avvio.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/hardware.html" class="btn btn-danger w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="connettori-cavi">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-usb-symbol fs-1 text-danger me-3"></i>
+                            <h5 class="card-title mb-0">Connettori e Cavi</h5>
+                        </div>
+                        <p class="card-text small">SATA, PCIe, USB, HDMI, DisplayPort, cavi.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/hardware.html" class="btn btn-danger w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="gpu">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-gpu-card fs-1 text-danger me-3"></i>
+                            <h5 class="card-title mb-0">GPU (Schede Video)</h5>
+                        </div>
+                        <p class="card-text small">Schede grafiche, tipologie, installazione.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/hardware.html" class="btn btn-danger w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="display">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-display fs-1 text-danger me-3"></i>
+                            <h5 class="card-title mb-0">Display e Monitor</h5>
+                        </div>
+                        <p class="card-text small">Tipi di display, connettori video, multi-monitor.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/hardware.html" class="btn btn-danger w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="notebook">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-laptop fs-1 text-danger me-3"></i>
+                            <h5 class="card-title mb-0">Notebook e Portatili</h5>
+                        </div>
+                        <p class="card-text small">Componenti portatili, manutenzione, differenze dal desktop.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/hardware.html" class="btn btn-danger w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARTE 3 — MANUTENZIONE E TROUBLESHOOTING -->
+        <h2 class="h4 text-warning border-bottom border-warning pb-2 mb-3">
+            <i class="bi bi-3-circle"></i> PARTE 3 — MANUTENZIONE E TROUBLESHOOTING
+        </h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="manutenzione-pc">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-tools fs-1 text-warning me-3"></i>
+                            <h5 class="card-title mb-0">Manutenzione PC</h5>
+                        </div>
+                        <p class="card-text small">Pulizia, manutenzione preventiva, backup.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/manutenzione.html" class="btn btn-warning w-100 text-dark"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="problemi-hardware">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-exclamation-triangle fs-1 text-warning me-3"></i>
+                            <h5 class="card-title mb-0">Problemi Hardware</h5>
+                        </div>
+                        <p class="card-text small">Diagnostica componenti, problemi comuni, sostituzione.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/manutenzione.html" class="btn btn-warning w-100 text-dark"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="bsod">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-bug fs-1 text-warning me-3"></i>
+                            <h5 class="card-title mb-0">BSOD (Blue Screen)</h5>
+                        </div>
+                        <p class="card-text small">Cause, codici errore, risoluzione.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/manutenzione.html" class="btn btn-warning w-100 text-dark"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="modalita-provvisoria">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-gear fs-1 text-warning me-3"></i>
+                            <h5 class="card-title mb-0">Modalità Provvisoria</h5>
+                        </div>
+                        <p class="card-text small">Avvio in safe mode, utilizzo per diagnostica.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/manutenzione.html" class="btn btn-warning w-100 text-dark"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="ripristino-avvio">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-arrow-counterclockwise fs-1 text-warning me-3"></i>
+                            <h5 class="card-title mb-0">Ripristino Avvio</h5>
+                        </div>
+                        <p class="card-text small">Ripristino sistema, recovery, ripristino avvio Windows.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/manutenzione.html" class="btn btn-warning w-100 text-dark"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="tools">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-wrench fs-1 text-warning me-3"></i>
+                            <h5 class="card-title mb-0">Tools di Diagnostica e Ripristino</h5>
+                        </div>
+                        <p class="card-text small">Strumenti Windows, diagnostica, ripristino.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/manutenzione.html" class="btn btn-warning w-100 text-dark"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARTE 4 — RETI -->
+        <h2 class="h4 text-info border-bottom border-info pb-2 mb-3">
+            <i class="bi bi-4-circle"></i> PARTE 4 — RETI
+        </h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="reti">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-router fs-1 text-info me-3"></i>
+                            <h5 class="card-title mb-0">Le Reti</h5>
+                        </div>
+                        <p class="card-text small">OSI, TCP/IP, protocolli, dispositivi, indirizzamento, subnetting.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/reti.html" class="btn btn-info w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="connessioni-fttc-ftth">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-broadcast fs-1 text-info me-3"></i>
+                            <h5 class="card-title mb-0">Connessioni FTTC e FTTH</h5>
+                        </div>
+                        <p class="card-text small">Fibra, FTTC, FTTH, modem, router, ONT.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/reti.html#connessioni" class="btn btn-info w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="vpn">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-shield-lock fs-1 text-info me-3"></i>
+                            <h5 class="card-title mb-0">VPN</h5>
+                        </div>
+                        <p class="card-text small">Virtual Private Network, protocolli, utilizzi.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/19-vpn.html" class="btn btn-info w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="firewall">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-shield-fill-check fs-1 text-info me-3"></i>
+                            <h5 class="card-title mb-0">Firewall</h5>
+                        </div>
+                        <p class="card-text small">Tipologie firewall, ACL, sicurezza di rete.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/26-firewall-sicurezza-rete.html" class="btn btn-info w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="accesso-remoto-virtuali">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-remote fs-1 text-info me-3"></i>
+                            <h5 class="card-title mb-0">Accesso Remoto e Macchine Virtuali</h5>
+                        </div>
+                        <p class="card-text small">RDP, SSH, VNC, TeamViewer, virtualizzazione base.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/20-accesso-remoto.html" class="btn btn-info w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARTE 5 — SERVER E INFRASTRUTTURA -->
+        <h2 class="h4 text-success border-bottom border-success pb-2 mb-3">
+            <i class="bi bi-5-circle"></i> PARTE 5 — SERVER E INFRASTRUTTURA
+        </h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="server">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-server fs-1 text-success me-3"></i>
+                            <h5 class="card-title mb-0">Server</h5>
+                        </div>
+                        <p class="card-text small">Windows Server, ruoli, funzionalità, gestione.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/server.html" class="btn btn-success w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="domini-client">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-people fs-1 text-success me-3"></i>
+                            <h5 class="card-title mb-0">Domini e Client</h5>
+                        </div>
+                        <p class="card-text small">Active Directory, domini, client, utenti e gruppi.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/server.html" class="btn btn-success w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="raid">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-hdd-rack fs-1 text-success me-3"></i>
+                            <h5 class="card-title mb-0">RAID</h5>
+                        </div>
+                        <p class="card-text small">Configurazioni RAID, ridondanza, storage.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/server.html" class="btn btn-success w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARTE 6 — SICUREZZA -->
+        <h2 class="h4 text-dark border-bottom border-dark pb-2 mb-3">
+            <i class="bi bi-6-circle"></i> PARTE 6 — SICUREZZA
+        </h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="crittografia">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-key fs-1 text-dark me-3"></i>
+                            <h5 class="card-title mb-0">Crittografia</h5>
+                        </div>
+                        <p class="card-text small">Simmetrica, asimmetrica, applicazioni, post-quantistica.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/sicurezza.html" class="btn btn-dark w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="virus-antivirus">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-shield-exclamation fs-1 text-dark me-3"></i>
+                            <h5 class="card-title mb-0">Virus e Antivirus</h5>
+                        </div>
+                        <p class="card-text small">Malware, antivirus, EDR, best practices.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/sicurezza.html" class="btn btn-dark w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="kali-linux">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-terminal fs-1 text-dark me-3"></i>
+                            <h5 class="card-title mb-0">Kali Linux</h5>
+                        </div>
+                        <p class="card-text small">Penetration testing, ethical hacking, tools.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/sicurezza.html" class="btn btn-dark w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARTE 7 — CLOUD -->
+        <h2 class="h4 text-secondary border-bottom border-secondary pb-2 mb-3">
+            <i class="bi bi-7-circle"></i> PARTE 7 — CLOUD
+        </h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm module-card" data-module="saas-cloud">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-cloud fs-1 text-secondary me-3"></i>
+                            <h5 class="card-title mb-0">SaaS e Cloud</h5>
+                        </div>
+                        <p class="card-text small">Cloud computing, IaaS, PaaS, SaaS, provider, use cases.</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a href="moduli/cloud.html" class="btn btn-secondary w-100"><i class="bi bi-arrow-right-circle"></i> Accedi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="alert alert-info">
+                    <h5><i class="bi bi-info-circle"></i> Struttura del corso</h5>
+                    <p class="mb-0">La struttura segue la separazione della documentazione: <strong>un modulo per argomento</strong> (come nei PDF). Le 7 parti raggruppano argomenti correlati. Dettagli in <a href="MAPPA_PDF_MODULI.md" class="alert-link">MAPPA_PDF_MODULI.md</a>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/progress.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>

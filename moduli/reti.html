@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reti e Connettività - Corso Tecnico Informatico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-info">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-laptop"></i> Corso Tecnico Informatico
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="module-header" style="background: linear-gradient(135deg, #0dcaf0 0%, #0a9bc2 100%);">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb text-white">
+                    <li class="breadcrumb-item"><a href="../index.html" class="text-white">Home</a></li>
+                    <li class="breadcrumb-item active text-white" aria-current="page">Reti e Connettività</li>
+                </ol>
+            </nav>
+            <h1><i class="bi bi-router"></i> Reti e Connettività</h1>
+            <p class="lead">Reti informatiche, modelli OSI/TCP-IP, connessioni FTTC/FTTH, troubleshooting e Wi-Fi</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="module-content">
+            <h2 class="section-title"><i class="bi bi-diagram-3-fill"></i> 1. Fondamenti delle Reti Informatiche</h2>
+            
+            <h3><i class="bi bi-layers text-primary"></i> 1.1 Modello OSI (ISO/OSI) - Spiegazione Dettagliata</h3>
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <p>Il modello OSI (Open Systems Interconnection) è uno standard teorico che divide la comunicazione di rete in 7 livelli. Ogni livello ha una funzione specifica e comunica solo con i livelli adiacenti.</p>
+                    
+                    <div class="alert alert-info">
+                        <i class="bi bi-question-circle"></i> <strong>Perché 7 livelli?</strong> Ogni livello si occupa di un aspetto specifico della comunicazione, permettendo di modificare o migliorare un livello senza toccare gli altri. È come un'azienda con diversi reparti!
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-primary">
+                        <div class="card-body text-center">
+                            <i class="bi bi-stack text-primary" style="font-size: 5rem;"></i>
+                            <p class="mt-3 mb-0"><strong>Modello OSI</strong></p>
+                            <small class="text-muted">7 Livelli</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video Modello OSI -->
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="bi bi-play-circle"></i> Video: Modello OSI Spiegato</h5>
+                </div>
+                <div class="card-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/LANW3m7UgWs" title="OSI Model Explained" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-2 text-muted"><small>Spiegazione completa del modello OSI con esempi pratici</small></p>
+                </div>
+            </div>
+            
+            <!-- Video OSI Application Transport Layers -->
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="bi bi-play-circle"></i> Video: Come Funziona il Modello OSI (CCNA)</h5>
+                </div>
+                <div class="card-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/oIRkXulqJA4" title="OSI Model CCNA" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-2 text-muted"><small>Tutorial CCNA gratuito sul modello OSI e i suoi livelli</small></p>
+                </div>
+            </div>
+
+            <h4>Modello OSI - Dettaglio Completo</h4>
+            
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0"><i class="bi bi-app-indicator"></i> Livello 7 - Applicazione (Application Layer)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Cosa fa:</strong> Interfaccia tra utente e rete. È il livello che vediamo e usiamo direttamente.</p>
+                            <p><strong>Esempi:</strong></p>
+                            <ul>
+                                <li><strong>HTTP/HTTPS:</strong> Navigazione web (browser)</li>
+                                <li><strong>FTP:</strong> Trasferimento file</li>
+                                <li><strong>SMTP:</strong> Invio email</li>
+                                <li><strong>DNS:</strong> Risoluzione nomi (google.com → IP)</li>
+                                <li><strong>SSH:</strong> Accesso remoto sicuro</li>
+                            </ul>
+                            <div class="highlight-box mt-3">
+                                <strong>Analogia:</strong> Quando apri il browser e vai su google.com, stai usando il livello Applicazione!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-header bg-info text-white">
+                            <h5 class="mb-0"><i class="bi bi-file-earmark-code"></i> Livello 6 - Presentazione (Presentation Layer)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Cosa fa:</strong> Traduce, formatta e codifica i dati per la presentazione.</p>
+                            <p><strong>Funzioni:</strong></p>
+                            <ul>
+                                <li><strong>Codifica:</strong> ASCII, Unicode, EBCDIC</li>
+                                <li><strong>Compressione:</strong> Riduce dimensione dati (ZIP, JPEG)</li>
+                                <li><strong>Crittografia:</strong> Cripta dati per sicurezza (SSL/TLS)</li>
+                                <li><strong>Conversione:</strong> Traduce tra formati diversi</li>
+                            </ul>
+                            <div class="highlight-box mt-3">
+                                <strong>Esempio:</strong> Quando invii una foto, questo livello la comprime (JPEG) prima di inviarla!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-header bg-success text-white">
+                            <h5 class="mb-0"><i class="bi bi-chat-dots"></i> Livello 5 - Sessione (Session Layer)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Cosa fa:</strong> Gestisce le sessioni di comunicazione tra applicazioni.</p>
+                            <p><strong>Funzioni:</strong></p>
+                            <ul>
+                                <li><strong>Apertura sessione:</strong> Stabilisce connessione</li>
+                                <li><strong>Gestione sessione:</strong> Mantiene connessione attiva</li>
+                                <li><strong>Chiusura sessione:</strong> Termina connessione correttamente</li>
+                                <li><strong>Sincronizzazione:</strong> Gestisce checkpoint per recovery</li>
+                            </ul>
+                            <div class="highlight-box mt-3">
+                                <strong>Esempio:</strong> Quando fai login su un sito, questo livello mantiene la sessione attiva finché non fai logout!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-header bg-warning text-dark">
+                            <h5 class="mb-0"><i class="bi bi-send"></i> Livello 4 - Trasporto (Transport Layer)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Cosa fa:</strong> Garantisce la consegna affidabile dei dati tra host.</p>
+                            <p><strong>Protocolli principali:</strong></p>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h6>TCP (Transmission Control Protocol)</h6>
+                                    <ul>
+                                        <li>✅ <strong>Affidabile:</strong> Garantisce consegna</li>
+                                        <li>✅ <strong>Connessione:</strong> Stabilisce connessione prima</li>
+                                        <li>✅ <strong>Controllo flusso:</strong> Gestisce velocità</li>
+                                        <li>✅ <strong>Controllo errori:</strong> Verifica integrità</li>
+                                        <li>⚠️ Più lento di UDP</li>
+                                    </ul>
+                                    <p><strong>Uso:</strong> Web browsing, email, file transfer</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6>UDP (User Datagram Protocol)</h6>
+                                    <ul>
+                                        <li>⚡ <strong>Veloce:</strong> Nessun overhead</li>
+                                        <li>⚡ <strong>Connectionless:</strong> Nessuna connessione</li>
+                                        <li>⚡ <strong>Basso ritardo:</strong> Ideale per tempo reale</li>
+                                        <li>⚠️ Non garantisce consegna</li>
+                                        <li>⚠️ Nessun controllo errori</li>
+                                    </ul>
+                                    <p><strong>Uso:</strong> Video streaming, gaming online, DNS</p>
+                                </div>
+                            </div>
+                            <div class="highlight-box mt-3">
+                                <strong>Analogia TCP vs UDP:</strong><br>
+                                <strong>TCP</strong> = Posta raccomandata (garantisce consegna, più lenta)<br>
+                                <strong>UDP</strong> = Cartolina (veloce, ma potrebbe perdersi)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0"><i class="bi bi-router"></i> Livello 3 - Rete (Network Layer)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Cosa fa:</strong> Instrada i pacchetti attraverso la rete usando indirizzi logici (IP).</p>
+                            <p><strong>Funzioni:</strong></p>
+                            <ul>
+                                <li><strong>Routing:</strong> Trova il percorso migliore</li>
+                                <li><strong>Indirizzamento logico:</strong> Usa indirizzi IP</li>
+                                <li><strong>Fragmentazione:</strong> Divide pacchetti se troppo grandi</li>
+                            </ul>
+                            <p><strong>Protocolli:</strong></p>
+                            <ul>
+                                <li><strong>IP (Internet Protocol):</strong> IPv4 e IPv6</li>
+                                <li><strong>ICMP:</strong> Messaggi di controllo (ping)</li>
+                                <li><strong>ARP:</strong> Risolve IP → MAC address</li>
+                            </ul>
+                            <div class="highlight-box mt-3">
+                                <strong>Esempio:</strong> Quando invii un pacchetto, questo livello decide se passare per Router A o Router B per raggiungere la destinazione!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-header bg-secondary text-white">
+                            <h5 class="mb-0"><i class="bi bi-hdd-network"></i> Livello 2 - Data Link</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Cosa fa:</strong> Gestisce la comunicazione tra dispositivi sulla stessa rete locale (LAN).</p>
+                            <p><strong>Sottolivelli:</strong></p>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h6>LLC (Logical Link Control)</h6>
+                                    <ul>
+                                        <li>Gestisce frame</li>
+                                        <li>Controllo errori</li>
+                                        <li>Controllo flusso</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6>MAC (Media Access Control)</h6>
+                                    <ul>
+                                        <li>Indirizzo MAC (fisico)</li>
+                                        <li>Accesso al mezzo</li>
+                                        <li>Ethernet, Wi-Fi</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <p><strong>Protocolli:</strong> Ethernet, Wi-Fi (802.11), PPP</p>
+                            <div class="highlight-box mt-3">
+                                <strong>Esempio:</strong> Quando due PC nella stessa rete comunicano, questo livello usa l'indirizzo MAC per identificare i dispositivi!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-header bg-dark text-white">
+                            <h5 class="mb-0"><i class="bi bi-ethernet"></i> Livello 1 - Fisico (Physical Layer)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Cosa fa:</strong> Trasmette i bit grezzi attraverso il mezzo fisico.</p>
+                            <p><strong>Funzioni:</strong></p>
+                            <ul>
+                                <li><strong>Trasmissione bit:</strong> 0 e 1 come segnali elettrici/ottici</li>
+                                <li><strong>Specifiche hardware:</strong> Cavi, connettori, pin</li>
+                                <li><strong>Velocità:</strong> Bit rate (bps)</li>
+                                <li><strong>Topologia:</strong> Come sono collegati i dispositivi</li>
+                            </ul>
+                            <p><strong>Mezzi trasmissivi:</strong></p>
+                            <ul>
+                                <li>Cavi Ethernet (rame)</li>
+                                <li>Fibra ottica</li>
+                                <li>Onde radio (Wi-Fi)</li>
+                                <li>Onde luminose (Li-Fi)</li>
+                            </ul>
+                            <div class="highlight-box mt-3">
+                                <strong>Esempio:</strong> Questo livello converte i bit (0 e 1) in impulsi elettrici sul cavo Ethernet!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h4>Come Funziona la Comunicazione OSI (Esempio Pratico)</h4>
+            <p>Quando invii un'email, ecco cosa succede a ogni livello:</p>
+            
+            <div class="code-block" style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 8px;">
+                <strong>Esempio: Invio Email</strong><br><br>
+                
+                <strong>Livello 7 (Applicazione):</strong> Scrivi email in Outlook<br>
+                ↓<br>
+                <strong>Livello 6 (Presentazione):</strong> Email codificata in formato MIME<br>
+                ↓<br>
+                <strong>Livello 5 (Sessione):</strong> Stabilisce sessione con server email<br>
+                ↓<br>
+                <strong>Livello 4 (Trasporto):</strong> Divide in segmenti TCP, aggiunge numeri di sequenza<br>
+                ↓<br>
+                <strong>Livello 3 (Rete):</strong> Aggiunge indirizzo IP sorgente/destinazione (pacchetti)<br>
+                ↓<br>
+                <strong>Livello 2 (Data Link):</strong> Aggiunge indirizzo MAC, crea frame Ethernet<br>
+                ↓<br>
+                <strong>Livello 1 (Fisico):</strong> Trasmette bit come segnali elettrici sul cavo<br>
+                <br>
+                <strong>Ricezione (processo inverso):</strong><br>
+                Livello 1 → 2 → 3 → 4 → 5 → 6 → 7<br>
+                Il destinatario riceve l'email!
+            </div>
+
+            <h3>1.2 Modello TCP/IP - Spiegazione Dettagliata</h3>
+            <p>Il modello TCP/IP è il modello pratico usato su Internet. È più semplice del OSI (4 livelli invece di 7) ma copre le stesse funzionalità.</p>
+            
+            <div class="alert alert-success">
+                <strong>Perché TCP/IP?</strong> È il modello realmente usato su Internet. Il modello OSI è più teorico, TCP/IP è pratico e reale!
+            </div>
+
+            <h4>Confronto OSI vs TCP/IP</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Livelli OSI</th>
+                        <th>Livelli TCP/IP</th>
+                        <th>Protocolli TCP/IP</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>7. Applicazione<br>6. Presentazione<br>5. Sessione</td>
+                        <td rowspan="1"><strong>Applicazione</strong></td>
+                        <td>HTTP, HTTPS, FTP, SMTP, DNS, SSH, Telnet</td>
+                    </tr>
+                    <tr>
+                        <td>4. Trasporto</td>
+                        <td><strong>Trasporto</strong></td>
+                        <td>TCP, UDP</td>
+                    </tr>
+                    <tr>
+                        <td>3. Rete</td>
+                        <td><strong>Internet</strong></td>
+                        <td>IP (IPv4, IPv6), ICMP, ARP</td>
+                    </tr>
+                    <tr>
+                        <td>2. Data Link<br>1. Fisico</td>
+                        <td><strong>Accesso Rete</strong></td>
+                        <td>Ethernet, Wi-Fi, PPP, Frame Relay</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Livello Applicazione TCP/IP</h4>
+            <p>Combina i livelli 5, 6 e 7 del modello OSI. Include tutti i protocolli che le applicazioni usano per comunicare.</p>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Protocolli Principali:</h5>
+                    <ul class="features-list">
+                        <li><strong>HTTP/HTTPS:</strong> Web (porta 80/443)</li>
+                        <li><strong>FTP:</strong> File transfer (porta 21)</li>
+                        <li><strong>SMTP:</strong> Email invio (porta 25)</li>
+                        <li><strong>POP3/IMAP:</strong> Email ricezione (110/143)</li>
+                        <li><strong>DNS:</strong> Risoluzione nomi (porta 53)</li>
+                        <li><strong>SSH:</strong> Accesso remoto sicuro (porta 22)</li>
+                        <li><strong>Telnet:</strong> Accesso remoto (porta 23)</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Come Funziona:</h5>
+                    <div class="highlight-box">
+                        <p>Quando apri un sito web:</p>
+                        <ol>
+                            <li>Browser (applicazione) usa HTTP</li>
+                            <li>HTTP crea richiesta</li>
+                            <li>Richiesta passa al livello Trasporto</li>
+                            <li>TCP la incapsula</li>
+                            <li>IP la instrada</li>
+                            <li>Ethernet la trasmette</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <h4>Livello Trasporto TCP/IP</h4>
+            <p>Garantisce la consegna dei dati tra applicazioni su host diversi.</p>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>TCP (Transmission Control Protocol)</h5>
+                    <div class="highlight-box">
+                        <p><strong>Caratteristiche:</strong></p>
+                        <ul>
+                            <li>✅ Connessione orientata</li>
+                            <li>✅ Affidabile (ACK)</li>
+                            <li>✅ Controllo flusso</li>
+                            <li>✅ Controllo congestione</li>
+                            <li>✅ Riordinamento pacchetti</li>
+                        </ul>
+                        <p><strong>Header TCP include:</strong></p>
+                        <ul>
+                            <li>Porta sorgente</li>
+                            <li>Porta destinazione</li>
+                            <li>Numero sequenza</li>
+                            <li>ACK number</li>
+                            <li>Flag (SYN, ACK, FIN)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h5>UDP (User Datagram Protocol)</h5>
+                    <div class="highlight-box">
+                        <p><strong>Caratteristiche:</strong></p>
+                        <ul>
+                            <li>⚡ Connectionless</li>
+                            <li>⚡ Veloce</li>
+                            <li>⚡ Basso overhead</li>
+                            <li>⚠️ Non affidabile</li>
+                            <li>⚠️ Nessun controllo flusso</li>
+                        </ul>
+                        <p><strong>Header UDP include:</strong></p>
+                        <ul>
+                            <li>Porta sorgente</li>
+                            <li>Porta destinazione</li>
+                            <li>Lunghezza</li>
+                            <li>Checksum</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <h4>Handshake TCP (Three-Way Handshake)</h4>
+            <p>Come TCP stabilisce una connessione affidabile:</p>
+            
+            <div class="code-block" style="background-color: #e7f3ff; padding: 1.5rem; border-left: 4px solid #0d6efd;">
+                <strong>Esempio: Client vuole connettersi a Server</strong><br><br>
+                
+                <strong>1. SYN (Synchronize):</strong><br>
+                Client → Server: "Voglio connettermi, seq=100"<br><br>
+                
+                <strong>2. SYN-ACK:</strong><br>
+                Server → Client: "OK, seq=200, ACK=101"<br><br>
+                
+                <strong>3. ACK (Acknowledge):</strong><br>
+                Client → Server: "Ricevuto, ACK=201"<br><br>
+                
+                ✅ <strong>Connessione stabilita!</strong> Ora possono scambiare dati.
+            </div>
+
+            <h4>Livello Internet TCP/IP</h4>
+            <p>Responsabile dell'instradamento dei pacchetti attraverso reti multiple.</p>
+            
+            <div class="highlight-box">
+                <h5>Protocollo IP (Internet Protocol):</h5>
+                <ul>
+                    <li><strong>Indirizzamento:</strong> Assegna indirizzi logici (IP)</li>
+                    <li><strong>Routing:</strong> Instrada pacchetti verso destinazione</li>
+                    <li><strong>Fragmentazione:</strong> Divide pacchetti se necessario</li>
+                    <li><strong>Best Effort:</strong> Non garantisce consegna</li>
+                </ul>
+                
+                <h5 class="mt-3">Header IP include:</h5>
+                <ul>
+                    <li>IP sorgente (32 bit IPv4)</li>
+                    <li>IP destinazione (32 bit IPv4)</li>
+                    <li>TTL (Time To Live) - evita loop infiniti</li>
+                    <li>Protocol (TCP=6, UDP=17)</li>
+                    <li>Checksum header</li>
+                </ul>
+            </div>
+
+            <h4>Livello Accesso Rete TCP/IP</h4>
+            <p>Combina Data Link e Fisico del modello OSI. Gestisce la comunicazione sul mezzo fisico.</p>
+            
+            <ul class="features-list">
+                <li><strong>Ethernet:</strong> Standard per LAN cablate</li>
+                <li><strong>Wi-Fi (802.11):</strong> Standard per LAN wireless</li>
+                <li><strong>PPP:</strong> Connessioni punto-punto</li>
+                <li><strong>Frame Relay:</strong> Reti WAN (meno comune oggi)</li>
+            </ul>
+
+            <h4>Incapsulamento TCP/IP (Come i Dati Viaggiano)</h4>
+            <p>Quando invii dati, ogni livello aggiunge le sue informazioni (header):</p>
+            
+            <div class="code-block" style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 8px;">
+                <strong>Esempio: Invio pagina web</strong><br><br>
+                
+                <strong>1. Applicazione:</strong><br>
+                [Dati HTTP: "GET /index.html"]<br><br>
+                
+                <strong>2. Trasporto (TCP):</strong><br>
+                [TCP Header] + [Dati HTTP]<br>
+                (Aggiunge: porta sorgente, porta destinazione, seq, ACK)<br><br>
+                
+                <strong>3. Internet (IP):</strong><br>
+                [IP Header] + [TCP Header] + [Dati HTTP]<br>
+                (Aggiunge: IP sorgente, IP destinazione, TTL)<br><br>
+                
+                <strong>4. Accesso Rete (Ethernet):</strong><br>
+                [Ethernet Header] + [IP Header] + [TCP Header] + [Dati HTTP] + [Trailer]<br>
+                (Aggiunge: MAC sorgente, MAC destinazione, checksum)<br><br>
+                
+                <strong>Trasmissione fisica:</strong> Bit sul cavo!<br><br>
+                
+                <strong>Ricezione (decapsulamento):</strong><br>
+                Ogni livello rimuove il suo header e passa al livello superiore
+            </div>
+
+            <h4>Differenze Chiave: OSI vs TCP/IP</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Aspetto</th>
+                        <th>OSI</th>
+                        <th>TCP/IP</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Livelli</strong></td>
+                        <td>7 livelli</td>
+                        <td>4 livelli</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Uso</strong></td>
+                        <td>Teorico, educativo</td>
+                        <td>Pratico, reale (Internet)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Complessità</strong></td>
+                        <td>Più dettagliato</td>
+                        <td>Più semplice</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Adozione</strong></td>
+                        <td>Standard di riferimento</td>
+                        <td>Standard de facto</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-lightbulb"></i> Riassunto Semplice</h5>
+                <p><strong>OSI:</strong> Modello teorico con 7 livelli - utile per capire come funziona la rete</p>
+                <p><strong>TCP/IP:</strong> Modello pratico con 4 livelli - quello realmente usato su Internet</p>
+                <p><strong>Entrambi:</strong> Servono a organizzare la comunicazione di rete in livelli logici!</p>
+            </div>
+
+
+            <h2 class="section-title">2. Architetture di Rete</h2>
+            
+            <div class="alert alert-info">
+                <h5><i class="bi bi-info-circle"></i> Approccio Cisco Academy</h5>
+                <p>Questa sezione segue i principi di Cisco Networking Academy per comprendere le architetture di rete moderne.</p>
+            </div>
+
+            <h3>2.1 Tipi di Reti - Spiegazione Dettagliata</h3>
+            <p>Le reti possono essere classificate in base alla loro dimensione e scopo:</p>
+            
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card mb-3">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">LAN (Local Area Network)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Copertura:</strong> Area limitata (casa, ufficio, edificio)</p>
+                            <p><strong>Caratteristiche:</strong></p>
+                            <ul>
+                                <li>Alta velocità</li>
+                                <li>Basso costo</li>
+                                <li>Gestione locale</li>
+                            </ul>
+                            <p><strong>Esempi:</strong> Rete casa, rete ufficio</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card mb-3">
+                        <div class="card-header bg-success text-white">
+                            <h5 class="mb-0">WAN (Wide Area Network)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Copertura:</strong> Area geografica estesa (città, nazione, mondo)</p>
+                            <p><strong>Caratteristiche:</strong></p>
+                            <ul>
+                                <li>Collega LAN distanti</li>
+                                <li>Usa provider ISP</li>
+                                <li>Velocità variabile</li>
+                            </ul>
+                            <p><strong>Esempi:</strong> Internet, reti aziendali geografiche</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card mb-3">
+                        <div class="card-header bg-warning text-dark">
+                            <h5 class="mb-0">MAN (Metropolitan Area Network)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Copertura:</strong> Area metropolitana (città)</p>
+                            <p><strong>Caratteristiche:</strong></p>
+                            <ul>
+                                <li>Intermedia tra LAN e WAN</li>
+                                <li>Collega edifici in città</li>
+                                <li>Fibra ottica comune</li>
+                            </ul>
+                            <p><strong>Esempi:</strong> Rete universitaria cittadina</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>2.2 Topologie di Rete</h3>
+            <p>La topologia descrive come i dispositivi sono collegati fisicamente o logicamente:</p>
+            
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Topologia</th>
+                        <th>Descrizione</th>
+                        <th>Vantaggi</th>
+                        <th>Svantaggi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Bus</strong></td>
+                        <td>Tutti i dispositivi su un cavo condiviso</td>
+                        <td>Semplice, economica</td>
+                        <td>Un guasto blocca tutta la rete</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Star (Stella)</strong></td>
+                        <td>Tutti collegati a un hub/switch centrale</td>
+                        <td>Facile troubleshooting, scalabile</td>
+                        <td>Hub centrale è punto di guasto</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ring (Anello)</strong></td>
+                        <td>Dispositivi collegati in cerchio</td>
+                        <td>Ordine di trasmissione controllato</td>
+                        <td>Un guasto può bloccare la rete</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mesh</strong></td>
+                        <td>Ogni dispositivo collegato a tutti gli altri</td>
+                        <td>Alta ridondanza, affidabilità</td>
+                        <td>Molto costosa, complessa</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2.3 Dispositivi di Rete (Cisco Academy Approach)</h3>
+            
+            <h4>Dispositivi End-User</h4>
+            <ul class="features-list">
+                <li><strong>PC/Workstation:</strong> Computer che usano la rete</li>
+                <li><strong>Server:</strong> Fornisce servizi alla rete</li>
+                <li><strong>Printer:</strong> Stampanti di rete</li>
+                <li><strong>IP Phone:</strong> Telefoni VoIP</li>
+            </ul>
+
+            <h4>Dispositivi di Interconnessione</h4>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Hub</h5>
+                    <ul>
+                        <li>Livello 1 (Fisico)</li>
+                        <li>Ripete segnali a tutte le porte</li>
+                        <li>Non intelligente</li>
+                        <li>Obsoleto, sostituito da switch</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Switch</h5>
+                    <ul>
+                        <li>Livello 2 (Data Link)</li>
+                        <li>Intelligente, usa indirizzi MAC</li>
+                        <li>Inoltra solo al destinatario</li>
+                        <li>Standard per LAN moderne</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row mt-3">
+                <div class="col-md-6">
+                    <h5>Router</h5>
+                    <ul>
+                        <li>Livello 3 (Rete)</li>
+                        <li>Instrada pacchetti tra reti</li>
+                        <li>Usa indirizzi IP</li>
+                        <li>Collega LAN a WAN</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Access Point (AP)</h5>
+                    <ul>
+                        <li>Livello 2</li>
+                        <li>Collega dispositivi wireless</li>
+                        <li>Bridge tra Wi-Fi ed Ethernet</li>
+                        <li>Essenziale per reti wireless</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>2.4 Dispositivi di Rete - Funzionamento Dettagliato</h3>
+            
+            <h4>Hub (Obsoleto ma Importante Capire)</h4>
+            <div class="card mb-4">
+                <div class="card-header bg-secondary text-white">
+                    <h5 class="mb-0">Hub - Livello 1 (Fisico)</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Come Funziona:</strong></p>
+                    <ol>
+                        <li>Riceve segnale elettrico su una porta</li>
+                        <li>Amplifica il segnale</li>
+                        <li>Ripete il segnale a <strong>TUTTE</strong> le altre porte</li>
+                        <li>Non guarda indirizzi, non è intelligente</li>
+                    </ol>
+                    
+                    <h6>Problemi:</h6>
+                    <ul>
+                        <li>Collisioni: più dispositivi possono trasmettere insieme</li>
+                        <li>Traffico inutile: tutti vedono tutto</li>
+                        <li>Banda condivisa: se 10 porte, ogni porta ha 1/10 della banda</li>
+                        <li>Sicurezza: tutti vedono tutto il traffico</li>
+                    </ul>
+                    
+                    <p><strong>Uso Oggi:</strong> Obsoleto, sostituito da switch</p>
+                </div>
+            </div>
+
+            <h4>Switch - Livello 2 (Data Link)</h4>
+            <div class="card mb-4">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">Switch - Intelligente</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Come Funziona:</strong></p>
+                    <ol>
+                        <li>Impara indirizzi MAC guardando il traffico</li>
+                        <li>Costruisce tabella MAC (quale MAC su quale porta)</li>
+                        <li>Quando riceve frame, guarda MAC destinazione</li>
+                        <li>Inoltra <strong>SOLO</strong> alla porta corretta</li>
+                        <li>Se MAC sconosciuto: broadcast a tutte le porte</li>
+                    </ol>
+                    
+                    <h6>Vantaggi rispetto Hub:</h6>
+                    <ul>
+                        <li>✅ Niente collisioni (full duplex)</li>
+                        <li>✅ Banda dedicata per porta</li>
+                        <li>✅ Più sicuro (traffico isolato)</li>
+                        <li>✅ Più efficiente</li>
+                    </ul>
+                    
+                    <h6>Tabella MAC Address (Esempio):</h6>
+                    <div class="code-block">
+                        Porta    MAC Address<br>
+                        ──────────────────────<br>
+                        Fa0/1    AA:BB:CC:DD:EE:01<br>
+                        Fa0/2    AA:BB:CC:DD:EE:02<br>
+                        Fa0/3    AA:BB:CC:DD:EE:03<br>
+                        Fa0/4    (vuota - nessun dispositivo)
+                    </div>
+                    
+                    <h6>Tipi Switch:</h6>
+                    <ul>
+                        <li><strong>Unmanaged:</strong> Plug & play, nessuna configurazione</li>
+                        <li><strong>Managed:</strong> Configurabile, VLAN, SNMP</li>
+                        <li><strong>Layer 3 Switch:</strong> Funzionalità routing integrate</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h4>Router - Livello 3 (Rete)</h4>
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">Router - Instradamento</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Come Funziona:</strong></p>
+                    <ol>
+                        <li>Riceve pacchetto IP</li>
+                        <li>Guarda indirizzo IP destinazione</li>
+                        <li>Consulta tabella di routing</li>
+                        <li>Decide su quale interfaccia inoltrare</li>
+                        <li>Cambia MAC sorgente/destinazione (nuovo frame)</li>
+                        <li>Inoltra al prossimo hop</li>
+                    </ol>
+                    
+                    <h6>Tabella di Routing (Esempio):</h6>
+                    <div class="code-block">
+                        Rete Destinazione    Gateway        Interfaccia<br>
+                        ──────────────────────────────────────────────<br>
+                        192.168.1.0/24      direttamente   Gi0/0<br>
+                        10.0.0.0/8          192.168.1.1    Gi0/0<br>
+                        0.0.0.0/0           192.168.1.1    Gi0/0 (default route)
+                    </div>
+                    
+                    <h6>Funzioni Router:</h6>
+                    <ul>
+                        <li><strong>Routing:</strong> Instrada pacchetti tra reti</li>
+                        <li><strong>NAT:</strong> Traduce indirizzi privati/pubblici</li>
+                        <li><strong>Firewall:</strong> Filtraggio traffico</li>
+                        <li><strong>DHCP:</strong> Assegnazione IP (opzionale)</li>
+                        <li><strong>DNS Forwarding:</strong> Inoltra query DNS</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h4>Access Point (AP) - Livello 2</h4>
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0">Access Point - Bridge Wireless</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Come Funziona:</strong></p>
+                    <ol>
+                        <li>Collega dispositivi wireless (Wi-Fi) a rete cablata (Ethernet)</li>
+                        <li>Trasmette/riceve onde radio</li>
+                        <li>Converte segnali wireless ↔ Ethernet</li>
+                        <li>Gestisce autenticazione Wi-Fi</li>
+                        <li>Può avere funzioni router (router wireless)</li>
+                    </ol>
+                    
+                    <h6>Modalità AP:</h6>
+                    <ul>
+                        <li><strong>Access Point Mode:</strong> Solo Wi-Fi → Ethernet</li>
+                        <li><strong>Router Mode:</strong> AP + routing + NAT + firewall</li>
+                        <li><strong>Repeater Mode:</strong> Estende segnale Wi-Fi</li>
+                        <li><strong>Bridge Mode:</strong> Collega due reti wireless</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>2.6 Configurazione Base Router e Switch (Cisco Academy Basics)</h3>
+            <p><strong>Nota:</strong> Questa è una panoramica introduttiva, non configurazione avanzata CCNA.</p>
+            
+            <h4>Modalità Router Cisco</h4>
+            <div class="code-block">
+                <strong>User EXEC Mode:</strong><br>
+                Router&gt; ← Modalità base, comandi limitati<br><br>
+                
+                <strong>Privileged EXEC Mode:</strong><br>
+                Router&gt; enable<br>
+                Router# ← Modalità privilegiata, più comandi<br><br>
+                
+                <strong>Global Configuration Mode:</strong><br>
+                Router# configure terminal<br>
+                Router(config)# ← Modalità configurazione globale<br><br>
+                
+                <strong>Interface Configuration Mode:</strong><br>
+                Router(config)# interface gigabitethernet 0/0<br>
+                Router(config-if)# ← Configurazione interfaccia specifica
+            </div>
+
+            <h4>Comandi Base Router</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Comando</th>
+                        <th>Funzione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>show ip interface brief</code></td>
+                        <td>Mostra stato interfacce e IP</td>
+                    </tr>
+                    <tr>
+                        <td><code>show ip route</code></td>
+                        <td>Mostra tabella di routing</td>
+                    </tr>
+                    <tr>
+                        <td><code>ping [indirizzo]</code></td>
+                        <td>Test connettività</td>
+                    </tr>
+                    <tr>
+                        <td><code>traceroute [indirizzo]</code></td>
+                        <td>Traccia percorso verso destinazione</td>
+                    </tr>
+                    <tr>
+                        <td><code>show running-config</code></td>
+                        <td>Mostra configurazione corrente</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Configurazione Base Interfaccia Router</h4>
+            <div class="code-block">
+                Router&gt; enable<br>
+                Router# configure terminal<br>
+                Router(config)# interface gigabitethernet 0/0<br>
+                Router(config-if)# ip address 192.168.1.1 255.255.255.0<br>
+                Router(config-if)# no shutdown<br>
+                Router(config-if)# exit<br>
+                Router(config)# exit<br>
+                Router# copy running-config startup-config
+            </div>
+
+            <h4>Comandi Base Switch</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Comando</th>
+                        <th>Funzione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>show mac-address-table</code></td>
+                        <td>Mostra tabella MAC address</td>
+                    </tr>
+                    <tr>
+                        <td><code>show vlan brief</code></td>
+                        <td>Mostra VLAN configurate</td>
+                    </tr>
+                    <tr>
+                        <td><code>show interfaces status</code></td>
+                        <td>Mostra stato porte switch</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-warning">
+                <strong>Nota Importante:</strong> Questi sono comandi base introduttivi. La certificazione CCNA richiede conoscenze molto più approfondite di configurazione avanzata, routing protocols, switching avanzato, e troubleshooting complesso. Questo corso fornisce solo le basi.
+            </div>
+
+            <h3>2.7 VLAN Basics (Virtual LAN)</h3>
+            <p>Le VLAN permettono di dividere logicamente una rete fisica in reti virtuali separate.</p>
+            
+            <div class="highlight-box">
+                <h5>Vantaggi VLAN:</h5>
+                <ul>
+                    <li><strong>Sicurezza:</strong> Isola traffico tra gruppi</li>
+                    <li><strong>Performance:</strong> Riduce broadcast domain</li>
+                    <li><strong>Flessibilità:</strong> Dispositivi possono essere spostati logicamente</li>
+                    <li><strong>Organizzazione:</strong> Raggruppa dispositivi per funzione</li>
+                </ul>
+            </div>
+
+            <h4>Esempio Pratico VLAN</h4>
+            <div class="code-block">
+                <strong>Scenario:</strong> Ufficio con 3 dipartimenti<br><br>
+                
+                <strong>VLAN 10 - Vendite:</strong><br>
+                - PC vendite: 192.168.10.x<br>
+                - Isolati da altri dipartimenti<br><br>
+                
+                <strong>VLAN 20 - IT:</strong><br>
+                - PC IT: 192.168.20.x<br>
+                - Accesso a server<br><br>
+                
+                <strong>VLAN 30 - Amministrazione:</strong><br>
+                - PC admin: 192.168.30.x<br>
+                - Accesso privilegiato<br><br>
+                
+                Tutti sulla stessa infrastruttura fisica, ma logicamente separati!
+            </div>
+
+            <h3>2.8 DHCP (Dynamic Host Configuration Protocol)</h3>
+            <p>DHCP assegna automaticamente indirizzi IP e configurazioni di rete ai dispositivi.</p>
+            
+            <h4>Processo DHCP (DORA)</h4>
+            <div class="code-block" style="background-color: #e7f3ff; padding: 1.5rem; border-left: 4px solid #0d6efd;">
+                <strong>1. DISCOVER:</strong><br>
+                Client → Broadcast: "Chi è il server DHCP?"<br><br>
+                
+                <strong>2. OFFER:</strong><br>
+                Server DHCP → Client: "Ecco un IP disponibile: 192.168.1.100"<br><br>
+                
+                <strong>3. REQUEST:</strong><br>
+                Client → Server: "Accetto 192.168.1.100"<br><br>
+                
+                <strong>4. ACKNOWLEDGE:</strong><br>
+                Server → Client: "OK, IP 192.168.1.100 assegnato per X ore"<br><br>
+                
+                ✅ Client configurato automaticamente!
+            </div>
+
+            <h4>Informazioni Fornite da DHCP</h4>
+            <ul class="features-list">
+                <li>Indirizzo IP</li>
+                <li>Subnet Mask</li>
+                <li>Default Gateway (router)</li>
+                <li>Server DNS</li>
+                <li>Lease time (durata assegnazione)</li>
+            </ul>
+
+            <h2 class="section-title">3. Indirizzamento IP Approfondito</h2>
+            
+            <h3>3.1 IPv4 Dettagliato</h3>
+            <p>L'indirizzamento IPv4 è fondamentale per comprendere come funzionano le reti. Ogni dispositivo su una rete IP deve avere un indirizzo univoco.</p>
+            
+            <h4>Struttura Indirizzo IPv4</h4>
+            <p>Un indirizzo IPv4 è composto da <strong>32 bit</strong> divisi in <strong>4 ottetti</strong> (ogni ottetto = 8 bit):</p>
+            
+            <div class="code-block" style="background-color: #e7f3ff; padding: 1.5rem; border-left: 4px solid #0d6efd;">
+                <strong>Esempio: 192.168.1.100</strong><br><br>
+                
+                <strong>Rappresentazione Decimale:</strong><br>
+                192 . 168 . 1 . 100<br>
+                ↓    ↓    ↓    ↓<br>
+                <strong>Rappresentazione Binaria:</strong><br>
+                11000000 . 10101000 . 00000001 . 01100100<br><br>
+                
+                <strong>Calcolo:</strong><br>
+                Ottetto 1: 192 = 128 + 64 = 11000000<br>
+                Ottetto 2: 168 = 128 + 32 + 8 = 10101000<br>
+                Ottetto 3: 1 = 00000001<br>
+                Ottetto 4: 100 = 64 + 32 + 4 = 01100100<br><br>
+                
+                <strong>Range valori per ottetto:</strong> 0 - 255 (2^8 = 256 valori)<br>
+                <strong>Range indirizzi IPv4:</strong> 0.0.0.0 - 255.255.255.255<br>
+                <strong>Totale indirizzi possibili:</strong> 4.294.967.296 (circa 4.3 miliardi)
+            </div>
+
+            <h4>Parti di un Indirizzo IP</h4>
+            <p>Ogni indirizzo IP è diviso in due parti:</p>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Network ID (ID di Rete)</h5>
+                    <ul>
+                        <li>Identifica la rete</li>
+                        <li>Uguale per tutti i dispositivi nella stessa rete</li>
+                        <li>Determinato dalla subnet mask</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Host ID (ID Host)</h5>
+                    <ul>
+                        <li>Identifica il dispositivo specifico</li>
+                        <li>Univoco nella rete</li>
+                        <li>Non può essere tutto 0 o tutto 1</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h5>Esempio Pratico: 192.168.1.100 con subnet mask 255.255.255.0</h5>
+                <p><strong>Network ID:</strong> 192.168.1.0 (tutti i dispositivi nella rete)</p>
+                <p><strong>Host ID:</strong> 100 (questo dispositivo specifico)</p>
+                <p><strong>Altri dispositivi nella stessa rete:</strong> 192.168.1.1, 192.168.1.2, ..., 192.168.1.254</p>
+            </div>
+
+            <h4>Subnet Mask Spiegata</h4>
+            <p>La subnet mask determina quale parte dell'indirizzo IP è Network ID e quale è Host ID:</p>
+            
+            <div class="code-block">
+                <strong>Esempio: 192.168.1.100 / 255.255.255.0</strong><br><br>
+                
+                <strong>Indirizzo IP:</strong>   192.168.1.100<br>
+                <strong>Subnet Mask:</strong>    255.255.255.0<br>
+                <strong>In binario:</strong><br>
+                IP:     11000000.10101000.00000001.01100100<br>
+                Mask:   11111111.11111111.11111111.00000000<br>
+                ──────────────────────────────────────────────<br>
+                Network: 11000000.10101000.00000001.00000000 = 192.168.1.0<br>
+                Host:                                   01100100 = 100<br><br>
+                
+                <strong>Regola:</strong> Dove la mask è 1 = Network ID, dove è 0 = Host ID
+            </div>
+
+            <h4>Notazione CIDR</h4>
+            <p>La notazione CIDR è più compatta della subnet mask. Il numero dopo "/" indica quanti bit sono per la rete:</p>
+            
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Notazione CIDR</th>
+                        <th>Subnet Mask</th>
+                        <th>Bit Rete</th>
+                        <th>Bit Host</th>
+                        <th>Host Possibili</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>/24</td>
+                        <td>255.255.255.0</td>
+                        <td>24</td>
+                        <td>8</td>
+                        <td>254 (2^8 - 2)</td>
+                    </tr>
+                    <tr>
+                        <td>/25</td>
+                        <td>255.255.255.128</td>
+                        <td>25</td>
+                        <td>7</td>
+                        <td>126 (2^7 - 2)</td>
+                    </tr>
+                    <tr>
+                        <td>/26</td>
+                        <td>255.255.255.192</td>
+                        <td>26</td>
+                        <td>6</td>
+                        <td>62 (2^6 - 2)</td>
+                    </tr>
+                    <tr>
+                        <td>/28</td>
+                        <td>255.255.255.240</td>
+                        <td>28</td>
+                        <td>4</td>
+                        <td>14 (2^4 - 2)</td>
+                    </tr>
+                    <tr>
+                        <td>/30</td>
+                        <td>255.255.255.252</td>
+                        <td>30</td>
+                        <td>2</td>
+                        <td>2 (2^2 - 2)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-info">
+                <strong>Perché sottraiamo 2?</strong><br>
+                - L'indirizzo con tutti 0 nell'host è l'<strong>indirizzo di rete</strong> (es. 192.168.1.0)<br>
+                - L'indirizzo con tutti 1 nell'host è l'<strong>indirizzo broadcast</strong> (es. 192.168.1.255)<br>
+                Questi non possono essere assegnati a dispositivi!
+            </div>
+
+            <h3>3.2 Indirizzi Speciali IPv4</h3>
+            
+            <h4>Indirizzi Riservati</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Indirizzo</th>
+                        <th>Nome</th>
+                        <th>Uso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>127.0.0.1</td>
+                        <td>Localhost / Loopback</td>
+                        <td>Riferimento al PC stesso (test locale)</td>
+                    </tr>
+                    <tr>
+                        <td>0.0.0.0</td>
+                        <td>Indefinito</td>
+                        <td>Indica "qualsiasi indirizzo" o "nessun indirizzo"</td>
+                    </tr>
+                    <tr>
+                        <td>255.255.255.255</td>
+                        <td>Broadcast Limitato</td>
+                        <td>Broadcast sulla rete locale</td>
+                    </tr>
+                    <tr>
+                        <td>169.254.x.x</td>
+                        <td>APIPA</td>
+                        <td>Auto-assigned quando DHCP non disponibile</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>3.3 Indirizzi Privati vs Pubblici</h3>
+            
+            <h4>Indirizzi Privati (RFC 1918)</h4>
+            <p>Indirizzi che possono essere usati liberamente nelle reti locali, ma <strong>NON sono instradabili su Internet</strong>:</p>
+            
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Range</th>
+                        <th>CIDR</th>
+                        <th>Uso Tipico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>10.0.0.0 - 10.255.255.255</td>
+                        <td>10.0.0.0/8</td>
+                        <td>Grandi reti aziendali</td>
+                    </tr>
+                    <tr>
+                        <td>172.16.0.0 - 172.31.255.255</td>
+                        <td>172.16.0.0/12</td>
+                        <td>Reti aziendali medie</td>
+                    </tr>
+                    <tr>
+                        <td>192.168.0.0 - 192.168.255.255</td>
+                        <td>192.168.0.0/16</td>
+                        <td>Reti domestiche e piccole aziende</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Indirizzi Pubblici</h4>
+            <p>Indirizzi univoci globalmente, assegnati da IANA/ISP, instradabili su Internet.</p>
+            
+            <div class="highlight-box">
+                <h5>Come Funziona NAT (Network Address Translation):</h5>
+                <p>Il router traduce indirizzi privati in indirizzo pubblico per accedere a Internet:</p>
+                <ol>
+                    <li>PC interno (192.168.1.100) vuole accedere a google.com</li>
+                    <li>Router riceve richiesta con IP privato</li>
+                    <li>Router sostituisce IP privato con IP pubblico (es. 85.123.45.67)</li>
+                    <li>Richiesta va su Internet</li>
+                    <li>Risposta torna al router</li>
+                    <li>Router traduce indirizzo pubblico → privato</li>
+                    <li>PC riceve risposta</li>
+                </ol>
+            </div>
+
+            <h3>3.4 Subnetting Pratico - Esempi Step-by-Step</h3>
+            
+            <h4>Esempio 1: Dividere Rete /24 in 4 Subnet</h4>
+            <div class="code-block" style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 8px;">
+                <strong>Rete originale:</strong> 192.168.1.0/24 (254 host)<br>
+                <strong>Obiettivo:</strong> Creare 4 subnet più piccole<br><br>
+                
+                <strong>Calcolo:</strong><br>
+                - Serve 1 bit in più per la subnet (2^1 = 2 subnet, non basta)<br>
+                - Serve 2 bit in più (2^2 = 4 subnet) ✓<br>
+                - Nuova subnet mask: /26 (24 + 2 = 26)<br>
+                - Host per subnet: 2^6 - 2 = 62 host<br><br>
+                
+                <strong>Le 4 subnet:</strong><br>
+                1. 192.168.1.0/26   → Host: 192.168.1.1 - 192.168.1.62<br>
+                2. 192.168.1.64/26  → Host: 192.168.1.65 - 192.168.1.126<br>
+                3. 192.168.1.128/26 → Host: 192.168.1.129 - 192.168.1.190<br>
+                4. 192.168.1.192/26 → Host: 192.168.1.193 - 192.168.1.254
+            </div>
+
+            <h4>Esempio 2: Calcolare Subnet da CIDR</h4>
+            <div class="code-block">
+                <strong>Domanda:</strong> Quali sono gli host disponibili in 10.0.0.0/28?<br><br>
+                
+                <strong>Soluzione:</strong><br>
+                1. /28 significa 28 bit per rete, 4 bit per host<br>
+                2. Host possibili: 2^4 = 16 indirizzi totali<br>
+                3. Host utilizzabili: 16 - 2 = 14 host<br>
+                4. Indirizzo rete: 10.0.0.0<br>
+                5. Indirizzo broadcast: 10.0.0.15 (ultimo indirizzo)<br>
+                6. Range host: 10.0.0.1 - 10.0.0.14<br><br>
+                
+                <strong>Verifica:</strong><br>
+                Subnet mask: 255.255.255.240<br>
+                In binario: 11111111.11111111.11111111.11110000
+            </div>
+
+            <h3>3.5 IPv6 - Il Futuro (2026)</h3>
+            
+            <h4>Perché IPv6?</h4>
+            <p>IPv4 ha solo ~4.3 miliardi di indirizzi. Con miliardi di dispositivi connessi, IPv4 si è esaurito. IPv6 risolve questo problema.</p>
+            
+            <h4>Struttura IPv6</h4>
+            <div class="code-block">
+                <strong>IPv6 ha 128 bit (vs 32 di IPv4)</strong><br>
+                <strong>Formato:</strong> 8 gruppi di 4 cifre esadecimali separati da ":"<br><br>
+                
+                <strong>Esempio completo:</strong><br>
+                2001:0db8:85a3:0000:0000:8a2e:0370:7334<br><br>
+                
+                <strong>Forma abbreviata (zeri omessi):</strong><br>
+                2001:db8:85a3::8a2e:370:7334<br>
+                (:: significa una sequenza di zeri)<br><br>
+                
+                <strong>Totale indirizzi IPv6:</strong> 340.282.366.920.938.463.463.374.607.431.768.211.456<br>
+                (340 undecillion - praticamente infiniti!)
+            </div>
+
+            <h4>Tipi di Indirizzi IPv6</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Prefisso</th>
+                        <th>Uso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Global Unicast</strong></td>
+                        <td>2000::/3</td>
+                        <td>Indirizzi pubblici globali</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Link-Local</strong></td>
+                        <td>fe80::/10</td>
+                        <td>Comunicazione sulla stessa rete locale</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Unique Local</strong></td>
+                        <td>fc00::/7</td>
+                        <td>Equivalente IPv4 privato</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Multicast</strong></td>
+                        <td>ff00::/8</td>
+                        <td>Comunicazione multicast</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Loopback</strong></td>
+                        <td>::1</td>
+                        <td>Equivalente 127.0.0.1 IPv4</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Vantaggi IPv6</h4>
+            <ul class="features-list">
+                <li>Spazio indirizzi enorme</li>
+                <li>Autoconfigurazione (SLAAC)</li>
+                <li>IPsec integrato (sicurezza)</li>
+                <li>Header semplificato</li>
+                <li>Migliori performance</li>
+                <li>NAT non necessario</li>
+            </ul>
+
+            <h2 class="section-title">4. Protocolli di Rete Dettagliati</h2>
+            
+            <h3>4.1 DNS (Domain Name System) - Spiegazione Completa</h3>
+            <p>DNS traduce nomi di dominio leggibili (google.com) in indirizzi IP numerici (142.250.191.14).</p>
+            
+            <h4>Come Funziona DNS - Step by Step</h4>
+            <div class="code-block" style="background-color: #e7f3ff; padding: 1.5rem; border-left: 4px solid #0d6efd;">
+                <strong>Esempio: Vai su google.com</strong><br><br>
+                
+                <strong>1. Query Locale:</strong><br>
+                Browser → Cache locale: "Hai google.com?"<br>
+                Se presente: ritorna IP immediatamente ✓<br><br>
+                
+                <strong>2. Query DNS Server:</strong><br>
+                PC → DNS Server (es. 8.8.8.8): "Qual è l'IP di google.com?"<br><br>
+                
+                <strong>3. Ricorsione DNS:</strong><br>
+                DNS Server → Root Server: "Dove trovo .com?"<br>
+                Root Server → TLD Server (.com): "Dove trovo google.com?"<br>
+                TLD Server → Authoritative Server: "IP di google.com è 142.250.191.14"<br><br>
+                
+                <strong>4. Risposta:</strong><br>
+                DNS Server → PC: "google.com = 142.250.191.14"<br>
+                PC salva in cache<br>
+                Browser si connette a 142.250.191.14
+            </div>
+
+            <h4>Tipi di Record DNS</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Tipo Record</th>
+                        <th>Funzione</th>
+                        <th>Esempio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>A</strong></td>
+                        <td>Mappa dominio → IPv4</td>
+                        <td>google.com → 142.250.191.14</td>
+                    </tr>
+                    <tr>
+                        <td><strong>AAAA</strong></td>
+                        <td>Mappa dominio → IPv6</td>
+                        <td>google.com → 2001:4860:4860::8888</td>
+                    </tr>
+                    <tr>
+                        <td><strong>CNAME</strong></td>
+                        <td>Alias (sinonimo)</td>
+                        <td>www.google.com → google.com</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MX</strong></td>
+                        <td>Server email</td>
+                        <td>gmail.com → mail.google.com</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NS</strong></td>
+                        <td>Name Server</td>
+                        <td>Indica server DNS autoritativi</td>
+                    </tr>
+                    <tr>
+                        <td><strong>PTR</strong></td>
+                        <td>Reverse DNS (IP → nome)</td>
+                        <td>142.250.191.14 → google.com</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>4.2 DHCP Dettagliato</h3>
+            <p>DHCP (Dynamic Host Configuration Protocol) assegna automaticamente configurazioni di rete ai dispositivi.</p>
+            
+            <h4>Processo DORA Completo</h4>
+            <div class="code-block" style="background-color: #fff3cd; padding: 1.5rem; border-left: 4px solid #ffc107;">
+                <strong>Scenario: PC si accende e si connette alla rete</strong><br><br>
+                
+                <strong>1. DISCOVER (Broadcast):</strong><br>
+                PC → Broadcast (255.255.255.255):<br>
+                "Ciao! Sono nuovo, qualcuno può darmi un IP?"<br>
+                Porta: UDP 67 (server), 68 (client)<br><br>
+                
+                <strong>2. OFFER (Unicast):</strong><br>
+                Server DHCP → PC (192.168.1.100):<br>
+                "Ecco un IP disponibile: 192.168.1.100<br>
+                Subnet: 255.255.255.0<br>
+                Gateway: 192.168.1.1<br>
+                DNS: 8.8.8.8<br>
+                Lease: 24 ore"<br><br>
+                
+                <strong>3. REQUEST (Broadcast):</strong><br>
+                PC → Broadcast:<br>
+                "Accetto 192.168.1.100!"<br>
+                (Broadcast per informare altri server DHCP)<br><br>
+                
+                <strong>4. ACKNOWLEDGE (Unicast):</strong><br>
+                Server DHCP → PC:<br>
+                "Confermato! IP 192.168.1.100 assegnato fino a [data]"<br><br>
+                
+                ✅ <strong>PC configurato e connesso!</strong>
+            </div>
+
+            <h4>Informazioni Fornite da DHCP</h4>
+            <ul class="features-list">
+                <li><strong>Indirizzo IP:</strong> Assegnato dinamicamente</li>
+                <li><strong>Subnet Mask:</strong> Definisce la rete</li>
+                <li><strong>Default Gateway:</strong> Router per uscire dalla rete</li>
+                <li><strong>DNS Server:</strong> Per risolvere nomi</li>
+                <li><strong>Lease Time:</strong> Durata assegnazione (es. 24 ore)</li>
+                <li><strong>Domain Name:</strong> Nome dominio (opzionale)</li>
+            </ul>
+
+            <h4>Rinnovo Lease DHCP</h4>
+            <p>Prima che il lease scada, il PC richiede il rinnovo:</p>
+            <ol>
+                <li>A metà lease time: PC chiede rinnovo (REQUEST)</li>
+                <li>Server conferma (ACK) o nega</li>
+                <li>Se confermato: lease esteso</li>
+                <li>Se negato: PC deve richiedere nuovo IP (DORA)</li>
+            </ol>
+
+            <h3>4.3 ARP (Address Resolution Protocol)</h3>
+            <p>ARP risolve indirizzi IP in indirizzi MAC (fisici) sulla stessa rete locale.</p>
+            
+            <h4>Come Funziona ARP</h4>
+            <div class="code-block">
+                <strong>Scenario: PC A (192.168.1.10) vuole comunicare con PC B (192.168.1.20)</strong><br><br>
+                
+                <strong>1. PC A controlla cache ARP:</strong><br>
+                "Conosco già il MAC di 192.168.1.20?"<br>
+                Se sì: usa MAC dalla cache ✓<br><br>
+                
+                <strong>2. Se non in cache, ARP Request (Broadcast):</strong><br>
+                PC A → Broadcast (FF:FF:FF:FF:FF:FF):<br>
+                "Chi ha l'IP 192.168.1.20? Dimmi il tuo MAC!"<br><br>
+                
+                <strong>3. ARP Reply (Unicast):</strong><br>
+                PC B → PC A:<br>
+                "Sono io! Il mio MAC è AA:BB:CC:DD:EE:FF"<br><br>
+                
+                <strong>4. PC A salva in cache ARP:</strong><br>
+                192.168.1.20 → AA:BB:CC:DD:EE:FF<br><br>
+                
+                ✅ Ora PC A può inviare frame Ethernet a PC B!
+            </div>
+
+            <h4>Tabella ARP</h4>
+            <p>Ogni dispositivo mantiene una tabella ARP con mapping IP → MAC:</p>
+            <div class="code-block">
+                <strong>Visualizzare tabella ARP:</strong><br>
+                Windows: arp -a<br>
+                Linux: arp -a o ip neigh<br><br>
+                
+                <strong>Esempio output:</strong><br>
+                Indirizzo IP        Indirizzo MAC        Tipo<br>
+                192.168.1.1        aa-bb-cc-dd-ee-ff    dinamico<br>
+                192.168.1.20       bb-cc-dd-ee-ff-aa    dinamico<br>
+                192.168.1.100      cc-dd-ee-ff-aa-bb    dinamico
+            </div>
+
+            <h2 class="section-title" id="connessioni">5. Connessioni Internet: FTTC e FTTH</h2>
+            
+            <h3>5.1 Tecnologie di Connessione</h3>
+            
+            <h4>FTTC (Fiber To The Cabinet)</h4>
+            <div class="highlight-box">
+                <p><strong>Caratteristiche:</strong></p>
+                <ul>
+                    <li>Fibra ottica fino al cabinet stradale</li>
+                    <li>Ultimo miglio in rame (VDSL)</li>
+                    <li>Velocità: fino a 100 Mbps in download</li>
+                    <li>Distanza critica: qualità degrada oltre 1-2 km</li>
+                </ul>
+            </div>
+
+            <h4>FTTH (Fiber To The Home) - Standard 2026</h4>
+            <div class="highlight-box">
+                <p><strong>Caratteristiche:</strong></p>
+                <ul>
+                    <li>Fibra ottica fino all'abitazione</li>
+                    <li>Velocità simmetrica: fino a 10 Gbps</li>
+                    <li>Latenza minima</li>
+                    <li>Nessuna degradazione con distanza</li>
+                    <li>Standard futuro per connettività</li>
+                </ul>
+            </div>
+
+            <h3>2.2 Confronto Tecnologie</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Tecnologia</th>
+                        <th>Download Max</th>
+                        <th>Upload Max</th>
+                        <th>Latenza</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>ADSL</td><td>20 Mbps</td><td>1 Mbps</td><td>Alta</td></tr>
+                    <tr><td>VDSL (FTTC)</td><td>100 Mbps</td><td>20 Mbps</td><td>Media</td></tr>
+                    <tr><td>FTTH</td><td>10 Gbps</td><td>10 Gbps</td><td>Bassa</td></tr>
+                    <tr><td>5G</td><td>1-10 Gbps</td><td>100+ Mbps</td><td>Molto bassa</td></tr>
+                </tbody>
+            </table>
+
+            <h2 class="section-title">5. Connessioni Internet: FTTC e FTTH (continua)</h2>
+            
+            <h3>5.1 Tecnologie di Connessione Dettagliate</h3>
+            
+            <h4>ADSL (Asymmetric Digital Subscriber Line)</h4>
+            <div class="card mb-4">
+                <div class="card-header bg-secondary text-white">
+                    <h5 class="mb-0">ADSL - Tecnologia Legacy</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Come Funziona:</strong></p>
+                    <ul>
+                        <li>Usa linea telefonica tradizionale (rame)</li>
+                        <li>Frequenze diverse per voce e dati</li>
+                        <li>Asimmetrica: download più veloce di upload</li>
+                        <li>Velocità dipende da distanza centrale</li>
+                    </ul>
+                    <p><strong>Velocità:</strong> Fino a 20 Mbps download, 1 Mbps upload</p>
+                    <p><strong>Uso:</strong> Ancora presente in zone remote, in fase di sostituzione</p>
+                </div>
+            </div>
+
+            <h4>FTTC (Fiber To The Cabinet)</h4>
+            <div class="card mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0">FTTC - Fibra fino al Cabinet</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Architettura:</strong></p>
+                    <div class="code-block">
+                        Centrale ISP → Fibra Ottica → Cabinet Stradale → Rame (VDSL) → Casa<br>
+                        ──────────────────────────────────────────────────────────────<br>
+                        Fibra (veloce)              Ultimo miglio (degradazione)
+                    </div>
+                    
+                    <h6>Caratteristiche:</h6>
+                    <ul>
+                        <li>Fibra ottica fino al cabinet (armadio stradale)</li>
+                        <li>Ultimo miglio in rame (VDSL2)</li>
+                        <li>Velocità: fino a 100 Mbps download, 20 Mbps upload</li>
+                        <li>Distanza critica: qualità degrada oltre 1-2 km dal cabinet</li>
+                        <li>Costo: Intermedio</li>
+                    </ul>
+                    
+                    <h6>Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Più veloce di ADSL</li>
+                        <li>✅ Costo infrastruttura contenuto</li>
+                        <li>✅ Copertura più rapida</li>
+                    </ul>
+                    
+                    <h6>Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Degradazione con distanza</li>
+                        <li>⚠️ Upload limitato</li>
+                        <li>⚠️ Non simmetrica</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h4>FTTH (Fiber To The Home) - Standard 2026</h4>
+            <div class="card mb-4">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">FTTH - Fibra fino a Casa</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Architettura:</strong></p>
+                    <div class="code-block">
+                        Centrale ISP → Fibra Ottica → Casa<br>
+                        ──────────────────────────────────<br>
+                        Fibra per tutto il percorso (nessun rame)
+                    </div>
+                    
+                    <h6>Caratteristiche:</h6>
+                    <ul>
+                        <li>Fibra ottica fino all'abitazione</li>
+                        <li>Velocità simmetrica: fino a 10 Gbps download/upload</li>
+                        <li>Latenza minima (1-5 ms)</li>
+                        <li>Nessuna degradazione con distanza</li>
+                        <li>Standard futuro per connettività</li>
+                    </ul>
+                    
+                    <h6>Vantaggi:</h6>
+                    <ul>
+                        <li>✅ Velocità massima</li>
+                        <li>✅ Simmetrica (upload = download)</li>
+                        <li>✅ Latenza bassissima</li>
+                        <li>✅ Stabile, nessuna degradazione</li>
+                        <li>✅ Futuro-proof</li>
+                    </ul>
+                    
+                    <h6>Svantaggi:</h6>
+                    <ul>
+                        <li>⚠️ Costo infrastruttura alto</li>
+                        <li>⚠️ Tempi di installazione più lunghi</li>
+                        <li>⚠️ Non disponibile ovunque</li>
+                    </ul>
+                    
+                    <h6>Tipi FTTH:</h6>
+                    <ul>
+                        <li><strong>GPON (Gigabit Passive Optical Network):</strong> Più comune</li>
+                        <li><strong>EPON:</strong> Standard alternativo</li>
+                        <li><strong>XG-PON:</strong> 10 Gbps</li>
+                        <li><strong>XGS-PON:</strong> 10 Gbps simmetrica</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>5.2 Confronto Tecnologie Connessione</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Tecnologia</th>
+                        <th>Download Max</th>
+                        <th>Upload Max</th>
+                        <th>Latenza</th>
+                        <th>Mezzo</th>
+                        <th>Uso 2026</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ADSL</strong></td>
+                        <td>20 Mbps</td>
+                        <td>1 Mbps</td>
+                        <td>Alta (20-50ms)</td>
+                        <td>Rame</td>
+                        <td>Legacy, zone remote</td>
+                    </tr>
+                    <tr>
+                        <td><strong>VDSL (FTTC)</strong></td>
+                        <td>100 Mbps</td>
+                        <td>20 Mbps</td>
+                        <td>Media (10-30ms)</td>
+                        <td>Fibra + Rame</td>
+                        <td>Comune, in sostituzione</td>
+                    </tr>
+                    <tr>
+                        <td><strong>FTTH</strong></td>
+                        <td>10 Gbps</td>
+                        <td>10 Gbps</td>
+                        <td>Bassa (1-5ms)</td>
+                        <td>Fibra</td>
+                        <td>Standard futuro</td>
+                    </tr>
+                    <tr>
+                        <td><strong>5G FWA</strong></td>
+                        <td>1-10 Gbps</td>
+                        <td>100+ Mbps</td>
+                        <td>Molto bassa (&lt;10ms)</td>
+                        <td>Wireless</td>
+                        <td>Alternativa mobile</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cavo Coassiale</strong></td>
+                        <td>1 Gbps</td>
+                        <td>50 Mbps</td>
+                        <td>Media</td>
+                        <td>Coassiale</td>
+                        <td>USA principalmente</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>5.3 Componenti Connessione Internet</h3>
+            
+            <h4>ONT (Optical Network Terminal) - Per FTTH</h4>
+            <div class="highlight-box">
+                <p><strong>Funzione:</strong> Converte segnali ottici (fibra) in segnali elettrici (Ethernet)</p>
+                <p><strong>Posizione:</strong> Dentro casa, collegato alla fibra</p>
+                <p><strong>Uscite:</strong> Porte Ethernet per router/PC</p>
+            </div>
+
+            <h4>Modem vs Router</h4>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Modem</h5>
+                    <ul>
+                        <li>Converte segnali (analogico ↔ digitale)</li>
+                        <li>Collega a ISP</li>
+                        <li>Un solo dispositivo</li>
+                        <li>Esempi: Modem ADSL, Modem Cable</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Router</h5>
+                    <ul>
+                        <li>Instrada traffico tra reti</li>
+                        <li>NAT, firewall, DHCP</li>
+                        <li>Collega più dispositivi</li>
+                        <li>Esempi: Router Wi-Fi, Router aziendale</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="alert alert-info">
+                <strong>Nota:</strong> I dispositivi moderni sono spesso <strong>Router-Modem combinati</strong> che fanno entrambe le funzioni.
+            </div>
+
+            <div class="alert alert-warning">
+                <h5><i class="bi bi-info-circle"></i> Moduli Specializzati</h5>
+                <p class="mb-0">Gli argomenti VPN, Accesso Remoto e Firewall/Sicurezza di Rete sono stati spostati in moduli specializzati:</p>
+                <ul class="mb-0 mt-2">
+                    <li><a href="19-vpn.html"><strong>Modulo 19: VPN</strong></a> - Tunnel criptati e protocolli VPN</li>
+                    <li><a href="20-accesso-remoto.html"><strong>Modulo 20: Accesso Remoto</strong></a> - RDP, SSH, VNC e soluzioni commerciali</li>
+                    <li><a href="26-firewall-sicurezza-rete.html"><strong>Modulo 26: Firewall e Sicurezza di Rete</strong></a> - Tipologie firewall, ACL e best practices</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">6. Troubleshooting di Rete (Cisco Academy Approach)</h2>
+            
+            <h3>8.1 Metodologia di Troubleshooting</h3>
+            <p>Cisco Academy insegna un approccio sistematico al troubleshooting di rete:</p>
+            
+            <div class="highlight-box">
+                <h5>Processo di Troubleshooting:</h5>
+                <ol>
+                    <li><strong>Identificare il Problema:</strong> Raccogliere informazioni</li>
+                    <li><strong>Stabilire Teoria:</strong> Formulare ipotesi sulla causa</li>
+                    <li><strong>Test Teoria:</strong> Verificare l'ipotesi</li>
+                    <li><strong>Piano d'Azione:</strong> Creare piano risoluzione</li>
+                    <li><strong>Implementare Soluzione:</strong> Applicare fix</li>
+                    <li><strong>Verificare Risoluzione:</strong> Testare che funzioni</li>
+                    <li><strong>Documentare:</strong> Annotare soluzione per futuro</li>
+                </ol>
+            </div>
+
+            <h3>6.2 Strumenti di Troubleshooting</h3>
+            
+            <h4>Comandi di Diagnostica</h4>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Comando</th>
+                        <th>Piattaforma</th>
+                        <th>Funzione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>ping</code></td>
+                        <td>Tutte</td>
+                        <td>Test connettività base (ICMP echo)</td>
+                    </tr>
+                    <tr>
+                        <td><code>traceroute</code> / <code>tracert</code></td>
+                        <td>Linux/Windows</td>
+                        <td>Traccia percorso verso destinazione</td>
+                    </tr>
+                    <tr>
+                        <td><code>ipconfig</code> / <code>ifconfig</code></td>
+                        <td>Windows/Linux</td>
+                        <td>Mostra configurazione IP</td>
+                    </tr>
+                    <tr>
+                        <td><code>arp -a</code></td>
+                        <td>Tutte</td>
+                        <td>Mostra tabella ARP (IP → MAC)</td>
+                    </tr>
+                    <tr>
+                        <td><code>nslookup</code> / <code>dig</code></td>
+                        <td>Tutte</td>
+                        <td>Test risoluzione DNS</td>
+                    </tr>
+                    <tr>
+                        <td><code>netstat</code></td>
+                        <td>Tutte</td>
+                        <td>Mostra connessioni di rete attive</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Esempi Pratici Troubleshooting</h4>
+            
+            <div class="card mb-3">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0">Problema: "Non riesco a connettermi a Internet"</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Step 1 - Verifica Configurazione Locale:</strong></p>
+                    <div class="code-block">
+                        Windows: ipconfig<br>
+                        Linux: ifconfig o ip addr<br><br>
+                        Verifica: IP assegnato? Subnet mask corretta? Gateway presente?
+                    </div>
+                    
+                    <p class="mt-3"><strong>Step 2 - Test Gateway:</strong></p>
+                    <div class="code-block">
+                        ping [gateway IP]<br>
+                        Es: ping 192.168.1.1<br><br>
+                        Se fallisce: problema connessione locale o gateway
+                    </div>
+                    
+                    <p class="mt-3"><strong>Step 3 - Test DNS:</strong></p>
+                    <div class="code-block">
+                        ping google.com<br>
+                        nslookup google.com<br><br>
+                        Se fallisce: problema DNS
+                    </div>
+                    
+                    <p class="mt-3"><strong>Step 4 - Test Connettività Esterna:</strong></p>
+                    <div class="code-block">
+                        ping 8.8.8.8<br>
+                        traceroute 8.8.8.8<br><br>
+                        Testa connettività bypassando DNS
+                    </div>
+                </div>
+            </div>
+
+            <h3>8.3 Problemi Comuni e Soluzioni</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Problema</th>
+                        <th>Possibili Cause</th>
+                        <th>Soluzione</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nessun IP assegnato</td>
+                        <td>DHCP non funziona, cavo scollegato</td>
+                        <td>Verifica cavo, riavvia DHCP client, IP statico temporaneo</td>
+                    </tr>
+                    <tr>
+                        <td>IP 169.254.x.x</td>
+                        <td>APIPA - DHCP non raggiungibile</td>
+                        <td>Verifica connessione a switch/router, DHCP server</td>
+                    </tr>
+                    <tr>
+                        <td>Ping gateway OK, ma no Internet</td>
+                        <td>Problema router o ISP</td>
+                        <td>Verifica router, chiama ISP</td>
+                    </tr>
+                    <tr>
+                        <td>DNS non risolve</td>
+                        <td>Server DNS non raggiungibile</td>
+                        <td>Cambia DNS (8.8.8.8, 1.1.1.1), verifica firewall</td>
+                    </tr>
+                    <tr>
+                        <td>Lento ma funziona</td>
+                        <td>Congestione, interferenze, cavo danneggiato</td>
+                        <td>Verifica cavo, test velocità, controlla interferenze Wi-Fi</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 class="section-title">7. Wi-Fi e Reti Wireless (2026)</h2>
+            
+            <h3>7.1 Standard Wi-Fi</h3>
+            <table class="table table-module">
+                <thead>
+                    <tr>
+                        <th>Standard</th>
+                        <th>Frequenza</th>
+                        <th>Velocità Max</th>
+                        <th>Note</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>802.11n (Wi-Fi 4)</td><td>2.4/5 GHz</td><td>600 Mbps</td><td>Legacy</td></tr>
+                    <tr><td>802.11ac (Wi-Fi 5)</td><td>5 GHz</td><td>3.5 Gbps</td><td>Comune</td></tr>
+                    <tr><td>802.11ax (Wi-Fi 6)</td><td>2.4/5 GHz</td><td>9.6 Gbps</td><td>Standard 2024</td></tr>
+                    <tr><td>802.11be (Wi-Fi 7)</td><td>2.4/5/6 GHz</td><td>46 Gbps</td><td>Emergente 2026</td></tr>
+                </tbody>
+            </table>
+
+            <h3>7.2 Sicurezza Wi-Fi</h3>
+            <ul class="features-list">
+                <li><strong>WPA3:</strong> Standard 2026, più sicuro</li>
+                <li><strong>WPA2:</strong> Ancora utilizzato, sicuro se configurato correttamente</li>
+                <li><strong>WPA:</strong> Obsoleto, non utilizzare</li>
+                <li><strong>WEP:</strong> Completamente insicuro</li>
+            </ul>
+
+            <div class="alert alert-success mt-4">
+                <h5><i class="bi bi-check-circle"></i> Riepilogo Modulo</h5>
+                <p>Hai completato il modulo su Reti e Connettività (basato su principi Cisco Academy). Hai appreso:</p>
+                <ul>
+                    <li><strong>1. Fondamenti delle Reti:</strong> Modelli OSI (7 livelli) e TCP/IP (4 livelli) spiegati in dettaglio con esempi pratici, incapsulamento dati, protocolli comuni</li>
+                    <li><strong>2. Architetture di Rete:</strong> Tipi di reti (LAN, WAN, MAN), topologie (Bus, Star, Ring, Mesh), dispositivi di rete dettagliati (Hub, Switch, Router, AP) con funzionamento</li>
+                    <li><strong>3. Indirizzamento IP Approfondito:</strong> Struttura IPv4 (32 bit, 4 ottetti), subnet mask, notazione CIDR, subnetting pratico con esempi step-by-step, IPv6 (128 bit), indirizzi privati vs pubblici, NAT</li>
+                    <li><strong>4. Protocolli di Rete Dettagliati:</strong> DNS (risoluzione nomi, record types, processo completo), DHCP (processo DORA), ARP (risoluzione IP→MAC), protocolli comuni (HTTP, HTTPS, SSH, FTP, SMTP)</li>
+                    <li><strong>5. Connessioni Internet:</strong> ADSL, FTTC (architettura, vantaggi/svantaggi), FTTH (standard 2026, GPON/EPON), confronto tecnologie, componenti (ONT, Modem vs Router)</li>
+                    <li><strong>6. Troubleshooting di Rete:</strong> Metodologia sistematica Cisco Academy (7 step), strumenti diagnostici (ping, traceroute, ipconfig, arp, nslookup, netstat), problemi comuni e soluzioni</li>
+                    <li><strong>7. Wi-Fi e Reti Wireless:</strong> Standard Wi-Fi (802.11n/ac/ax/be), sicurezza Wi-Fi (WPA3, WPA2, WEP), frequenze (2.4 GHz, 5 GHz, 6 GHz)</li>
+                </ul>
+                <p class="mt-2"><strong>Moduli Correlati:</strong> 
+                    <a href="19-vpn.html">Modulo 19: VPN</a> | 
+                    <a href="20-accesso-remoto.html">Modulo 20: Accesso Remoto</a> | 
+                    <a href="26-firewall-sicurezza-rete.html">Modulo 26: Firewall e Sicurezza di Rete</a>
+                </p>
+                <p class="mt-2"><strong>Nota:</strong> Questo modulo fornisce le basi seguendo l'approccio Cisco Academy. Per certificazione CCNA sono necessari approfondimenti avanzati su routing protocols (OSPF, EIGRP), switching avanzato (STP, EtherChannel), e configurazioni complesse.</p>
+            </div>
+        </div>
+
+        <div class="text-center my-4">
+            <a href="../index.html" class="btn btn-info">
+                <i class="bi bi-arrow-left"></i> Torna all'Indice
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Corso Tecnico Informatico. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
